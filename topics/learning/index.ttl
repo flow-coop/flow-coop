@@ -1,0 +1,10 @@
+@prefix schema: <https://schema.org/> .
+
+<#it> schema:name "Learning" ;
+    schema:description "Ask questions, check sources, and keep what you learn so you can build on it." ;
+    schema:creativeWorkStatus "draft" ;
+    schema:mentions </flows/find-saved-information/index.ttl#it>,
+                    </flows/save-a-note-or-task/index.ttl#it>,
+                    </flows/reuse-a-saved-procedure/index.ttl#it>,
+                    </topics/personal_knowledge/index.ttl#it>,
+                    </topics/creative_work/index.ttl#it> .

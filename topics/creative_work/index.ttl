@@ -1,0 +1,10 @@
+@prefix schema: <https://schema.org/> .
+
+<#it> schema:name "Creative work" ;
+    schema:description "Develop an idea, shape a draft, and keep the choices that matter to your work." ;
+    schema:creativeWorkStatus "draft" ;
+    schema:mentions </flows/find-saved-information/index.ttl#it>,
+                    </flows/revise-a-document/index.ttl#it>,
+                    </flows/pick-up-a-project/index.ttl#it>,
+                    </topics/learning/index.ttl#it>,
+                    </topics/personal_knowledge/index.ttl#it> .

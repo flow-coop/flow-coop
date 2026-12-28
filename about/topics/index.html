@@ -73,6 +73,13 @@
                 <pos-label></pos-label>
               </strong>
               <pos-description></pos-description>
+              <pos-switch>
+                <pos-case if-property="https://schema.org/url">
+                  <template>
+                    <pos-rich-link rel="https://schema.org/url">Read draft</pos-rich-link>
+                  </template>
+                </pos-case>
+              </pos-switch>
             </li>
           </template>
         </pos-list>
