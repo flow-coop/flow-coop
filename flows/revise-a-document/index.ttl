@@ -1,7 +1,7 @@
 @prefix schema: <https://schema.org/> .
 
-<#it> schema:name "Revise a document" ;
-    schema:description "Decide what a document needs to do better, make a revision, and choose what to keep." ;
+<#it> schema:name "Revise a document with its sources and feedback" ;
+    schema:description "Bring the draft, its purpose, and the feedback together so you can choose a revision and keep track of why it changed." ;
     schema:mainEntityOfPage <./> ;
     schema:creativeWorkStatus "draft" ;
     schema:isPartOf </topics/personal_knowledge/index.ttl#it> ;

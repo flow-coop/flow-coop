@@ -1,7 +1,7 @@
 @prefix schema: <https://schema.org/> .
 
 <#it> schema:name "Keep a recurring responsibility going" ;
-    schema:description "Keep the records, instructions, and choices that let you or someone else carry a recurring responsibility forward." ;
+    schema:description "Give ongoing work a place to live with its brief, records, and decisions so the next cycle can build on what happened last time." ;
     schema:mainEntityOfPage <./> ;
     schema:creativeWorkStatus "draft" ;
     schema:isPartOf </topics/personal_knowledge/index.ttl#it> ;

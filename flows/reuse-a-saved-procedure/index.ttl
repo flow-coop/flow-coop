@@ -1,7 +1,7 @@
 @prefix schema: <https://schema.org/> .
 
-<#it> schema:name "Reuse a saved procedure" ;
-    schema:description "Start from instructions you’ve saved for something you do more than once. Choose which steps apply this time." ;
+<#it> schema:name "Turn a recurring job into a reusable procedure" ;
+    schema:description "Keep the steps, records, and judgement calls that make a job repeatable, then improve the procedure as you learn what works." ;
     schema:mainEntityOfPage <./> ;
     schema:creativeWorkStatus "draft" ;
     schema:isPartOf </topics/personal_knowledge/index.ttl#it> ;

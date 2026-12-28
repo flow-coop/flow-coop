@@ -1,7 +1,7 @@
 @prefix schema: <https://schema.org/> .
 
-<#it> schema:name "Save a note or task" ;
-    schema:description "Keep an idea you want to recall or an action you intend to take. Choose where to put it so you can find it when it matters." ;
+<#it> schema:name "Turn incoming information into records you can use" ;
+    schema:description "Choose what to keep from a message, document, or other source and give it a form you can act on, connect to other records, or use in another app." ;
     schema:mainEntityOfPage <./> ;
     schema:creativeWorkStatus "draft" ;
     schema:isPartOf </topics/agency/index.ttl#it> ;

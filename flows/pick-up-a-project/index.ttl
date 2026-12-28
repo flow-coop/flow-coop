@@ -1,7 +1,7 @@
 @prefix schema: <https://schema.org/> .
 
 <#it> schema:name "Pick up a project where you left off" ;
-    schema:description "Return to a project by checking what you finished, what you decided, and what still needs attention." ;
+    schema:description "Resume work from the latest draft, decisions, and open commitments, even if time has passed or someone else is taking over." ;
     schema:mainEntityOfPage <./> ;
     schema:creativeWorkStatus "draft" ;
     schema:isPartOf </topics/personal_knowledge/index.ttl#it> ;

@@ -1,7 +1,7 @@
 @prefix schema: <https://schema.org/> .
 
-<#it> schema:name "Remember a decision with its source" ;
-    schema:description "Keep what you decided, why you decided it, and which records helped you make the choice." ;
+<#it> schema:name "Make a decision you can revisit" ;
+    schema:description "Keep what you decided alongside the alternatives, evidence, and conditions that shaped the choice so you can reconsider it when something changes." ;
     schema:mainEntityOfPage <./> ;
     schema:creativeWorkStatus "draft" ;
     schema:isPartOf </topics/personal_knowledge/index.ttl#it> ;
