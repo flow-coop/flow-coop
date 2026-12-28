@@ -11,21 +11,22 @@
     <meta name="color-scheme" content="dark light" />
     <link rel="stylesheet" href="/styles/flow.css" />
     <script type="module" src="/components/load.js"></script>
+    <script type="module" src="/components/FlowDirectoryTitle.js"></script>
   </head>
   <body>
     <flow-page published-history>
       <h1>About Flow: Flows</h1>
       <p>
-        Flows involve interactions with data that provide value to co-op
-        members. Flows are connected through
-        <a href="/about/topics/">topics</a> and are implemented through one
-        or more <a href="/about/tools/">tools</a>.
+        A flow describes something you want to understand, decide, or do with
+        your data. You might bring records together to answer a question, use
+        earlier decisions to pick up a project, or carry a recurring
+        responsibility into its next cycle.
       </p>
       <p>
-        A flow is something you do with your data, like saving a note so
-        you can find it again. You can do it yourself or use a tool. You
-        choose which flows to use. If you set a flow to run automatically,
-        you can choose when to stop it.
+        Flows are grouped by <a href="/about/topics/">topic</a> and can be
+        supported by different <a href="/about/tools/">tools</a>. You can work
+        through a flow yourself or delegate parts of it. If you set a flow to
+        run automatically, you decide when to start and stop it.
       </p>
       <h2>Existing flows</h2>
       <ul>
@@ -33,7 +34,7 @@
           <pos-list rel="http://www.w3.org/ns/ldp#contains">
             <template>
               <li>
-                <pos-rich-link><pos-label></pos-label></pos-rich-link>
+                <pos-rich-link><flow-directory-title></flow-directory-title></pos-rich-link>
               </li>
             </template>
           </pos-list>
