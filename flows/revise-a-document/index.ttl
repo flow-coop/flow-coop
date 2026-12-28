@@ -1,0 +1,5 @@
+@prefix schema: <https://schema.org/> .
+
+<#it> schema:name "Revise a document" ;
+    schema:description "Revise a document for a purpose you choose and check the result." ;
+    schema:creativeWorkStatus "draft" .

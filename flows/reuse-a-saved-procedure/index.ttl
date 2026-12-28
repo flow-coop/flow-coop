@@ -1,0 +1,5 @@
+@prefix schema: <https://schema.org/> .
+
+<#it> schema:name "Reuse a saved procedure" ;
+    schema:description "Choose which steps to follow from instructions you saved for a recurring activity." ;
+    schema:creativeWorkStatus "draft" .

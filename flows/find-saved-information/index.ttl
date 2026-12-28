@@ -1,0 +1,5 @@
+@prefix schema: <https://schema.org/> .
+
+<#it> schema:name "Find information you’ve saved" ;
+    schema:description "Find a note, task, or document you already saved and verify it at the source." ;
+    schema:creativeWorkStatus "draft" .

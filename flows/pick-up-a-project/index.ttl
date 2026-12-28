@@ -1,0 +1,6 @@
+@prefix schema: <https://schema.org/> .
+
+<#it> schema:name "Pick up a project where you left off" ;
+    schema:description "Resume from the saved project, linked records, and next action that you choose." ;
+    schema:creativeWorkStatus "draft" ;
+    schema:mentions </topics/task_management/index.ttl#it> .

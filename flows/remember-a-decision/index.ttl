@@ -1,0 +1,6 @@
+@prefix schema: <https://schema.org/> .
+
+<#it> schema:name "Remember a decision with its source" ;
+    schema:description "Save a decision with the record it came from so you can find and check it later." ;
+    schema:creativeWorkStatus "draft" ;
+    schema:mentions </topics/task_management/index.ttl#it> .
