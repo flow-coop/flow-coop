@@ -2,7 +2,7 @@
 
 <#it> a schema:Service ;
     schema:name "Flow MCP" ;
-    schema:description "Build a working environment for your life and work in your Solid Pod. Flow MCP connects a compatible AI assistant to the records, decisions, and ways of working you keep there, so you can keep building on what you’ve done." ;
+    schema:description "Bring information from different parts of your life together in your Solid Pod. Flow MCP connects a compatible AI assistant to the records, decisions, and ways of working you keep there, so you can carry your work forward with the tools you choose." ;
     schema:mainEntityOfPage <./> ;
     schema:creativeWorkStatus "draft" ;
     schema:url <https://mcp.flowcoop.eu/> ;
