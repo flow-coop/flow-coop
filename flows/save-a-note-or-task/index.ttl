@@ -4,5 +4,6 @@
     schema:description "Keep an idea you want to recall or an action you intend to take, where you can find it later." ;
     schema:creativeWorkStatus "draft" ;
     schema:isPartOf </topics/agency/index.ttl#it> ;
-    schema:mentions </topics/task_management/index.ttl#it>, </topics/personal_knowledge/index.ttl#it>,
+    schema:mentions </tools/flow-mcp/index.ttl#it>,
+                    </topics/task_management/index.ttl#it>, </topics/personal_knowledge/index.ttl#it>,
                     </topics/learning/index.ttl#it> .

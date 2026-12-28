@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Flow MCP - Flow Coop</title>
+    <meta charset="UTF-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; connect-src 'self' https:; img-src 'self' data: https:; font-src 'self' data: https:; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    <link rel="stylesheet" href="/styles/flow.css" />
+    <script type="module" src="/components/load.js"></script>
+  </head>
+  <body>
+    <flow-page>
+      <header>
+        <h1>Flow MCP</h1>
+        <p>Planned first Flow Coop product.</p>
+        <p>
+          Use an AI assistant to make sense of information you already keep,
+          think through what to do next, and save what you want to use again.
+          Flow MCP connects a compatible assistant to your Solid Pod.
+        </p>
+      </header>
+
+      <section>
+        <h2>What you can do with your Pod</h2>
+
+        <h3>Learning and understanding</h3>
+        <p>
+          Bring a question, a course outline, and the notes you want to use.
+          Ask the assistant to show where two explanations agree, where they
+          differ, and which notes support each one. Check the sources and save
+          a takeaway in your own words. See
+          <a href="/flows/find-saved-information/">Find information you’ve saved</a>
+          and <a href="/topics/learning/">Learning</a>.
+        </p>
+
+        <h3>Creating and expressing</h3>
+        <p>
+          Bring an exhibition brief, your research notes, and a draft
+          introduction together. Ask for two ways to explain an idea, choose
+          the one that sounds like you, and review the edit before it is saved.
+          See <a href="/flows/revise-a-document/">Revise a document</a> and
+          <a href="/topics/creative_work/">Creative work</a>.
+        </p>
+
+        <h3>Remembering and reflecting</h3>
+        <p>
+          Revisit notes from a project or a period in your life. Ask the
+          assistant to help you piece together what you tried and when your
+          thinking changed. Check the notes, then decide what you want to
+          keep and link it to its source. See
+          <a href="/flows/remember-a-decision/">Remember a decision with its source</a>
+          and <a href="/topics/personal_knowledge/">Personal knowledge</a>.
+        </p>
+
+        <h3>Making everyday decisions</h3>
+        <p>
+          Give the assistant your garden care notes and the checklist you
+          follow each spring. Ask what you could do this weekend and why.
+          Check which version of the checklist it loaded. Pick what
+          suits your garden and save what you want to remember.
+          See <a href="/flows/reuse-a-saved-procedure/">Reuse a saved procedure</a>,
+          <a href="/flows/save-a-note-or-task/">Save a note or task</a>, and
+          <a href="/topics/agency/">Agency</a>.
+        </p>
+
+        <h3>Communicating and collaborating</h3>
+        <p>
+          Use a shared event plan you already have permission to read. Ask the
+          assistant to turn it into an update for volunteers. Check which
+          details are confirmed and what belongs in the message, then share
+          the version you choose yourself. See
+          <a href="/flows/prepare-an-update-from-shared-notes/">Prepare an update from shared notes</a>
+          and <a href="/topics/communication/">Communication</a>.
+        </p>
+
+        <h3>Organising and continuing</h3>
+        <p>
+          After a break, give a new conversation the project and checkpoint
+          you saved. Use the linked records to check where you left off and
+          decide what to do next. Keep a new checkpoint where you can find it
+          later. See <a href="/flows/pick-up-a-project/">Pick up a project where you left off</a>
+          and <a href="/topics/task_management/">Task Management</a>.
+        </p>
+      </section>
+
+      <section>
+        <h2>Keep the useful parts in your Pod</h2>
+        <p>
+          A <a href="https://solidproject.org/about">Solid Pod</a> is online
+          storage you can give compatible apps access to. The records you
+          save there can stay linked to their sources and available to the
+          tools you choose. Over time, a decision, a draft, or a checklist
+          becomes something you can build on in another conversation or app.
+        </p>
+        <p>
+          The language model behind your assistant helps you compare
+          information, explain ideas, and draft. The assistant talks to
+          Flow MCP through the
+          <a href="https://modelcontextprotocol.io/docs/getting-started/intro">Model Context Protocol (MCP)</a>.
+          Flow MCP uses Solid to read records and prepare changes in your Pod.
+          You choose which information to use and what to keep.
+        </p>
+      </section>
+
+      <section>
+        <h2>Choose what the assistant can use</h2>
+        <p>
+          Sign in with your Solid identity, choose the Pod storage to connect,
+          and authorize the assistant connection. Pod permissions govern what
+          Flow MCP can read and write. Review a proposed edit before approving
+          it, then check the saved record. Information returned from your Pod
+          can be sent to the assistant you connect, including any saved
+          instructions it loads. Check how its provider handles what you share. See
+          <a href="/topics/agency/">Agency</a> for choices that apply across
+          all the examples.
+        </p>
+      </section>
+
+      <section>
+        <h2>Availability</h2>
+        <p>
+          The planned service address is <a href="https://mcp.flowcoop.eu/">mcp.flowcoop.eu</a>.
+          The first hosted checks cover finding an allowed record and saving
+          a reviewed note or task. The examples above show how an assistant
+          could use Pod records for everyday work. The broader journeys need
+          their own checks with the hosted service and supported clients and
+          Pod providers.
+          Setup instructions, supported clients and providers, and service
+          terms will be confirmed for launch.
+        </p>
+      </section>
+
+    </flow-page>
+  </body>
+</html>

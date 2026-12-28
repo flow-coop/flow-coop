@@ -1,0 +1,15 @@
+@prefix schema: <https://schema.org/> .
+
+<#it> a schema:Service ;
+    schema:name "Flow MCP" ;
+    schema:description "A planned Flow Coop service that connects a compatible AI assistant to your Solid Pod to help you understand, create, decide, and continue from information you choose." ;
+    schema:creativeWorkStatus "draft" ;
+    schema:url <https://mcp.flowcoop.eu/> ;
+    schema:mentions </flows/find-saved-information/index.ttl#it>,
+                    </flows/save-a-note-or-task/index.ttl#it>,
+                    </flows/remember-a-decision/index.ttl#it>, </flows/reuse-a-saved-procedure/index.ttl#it>,
+                    </flows/pick-up-a-project/index.ttl#it>, </flows/revise-a-document/index.ttl#it>,
+                    </flows/prepare-an-update-from-shared-notes/index.ttl#it>,
+                    </topics/agency/index.ttl#it>, </topics/personal_knowledge/index.ttl#it>,
+                    </topics/learning/index.ttl#it>, </topics/creative_work/index.ttl#it>,
+                    </topics/communication/index.ttl#it>, </topics/task_management/index.ttl#it> .

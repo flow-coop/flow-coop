@@ -4,7 +4,7 @@
     schema:description "Find a note, task, or document you already saved and verify it at the source." ;
     schema:creativeWorkStatus "draft" ;
     schema:isPartOf </topics/agency/index.ttl#it> ;
-    schema:mentions </topics/personal_knowledge/index.ttl#it>,
+    schema:mentions </tools/flow-mcp/index.ttl#it>, </topics/personal_knowledge/index.ttl#it>,
                     </topics/learning/index.ttl#it>,
                     </topics/creative_work/index.ttl#it>,
                     </topics/communication/index.ttl#it> .

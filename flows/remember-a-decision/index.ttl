@@ -4,5 +4,5 @@
     schema:description "Save a decision with the record it came from so you can find and check it later." ;
     schema:creativeWorkStatus "draft" ;
     schema:isPartOf </topics/personal_knowledge/index.ttl#it> ;
-    schema:mentions </topics/task_management/index.ttl#it>,
+    schema:mentions </tools/flow-mcp/index.ttl#it>, </topics/task_management/index.ttl#it>,
                     </topics/communication/index.ttl#it> .

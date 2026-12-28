@@ -4,4 +4,5 @@
     schema:description "Prepare an update from shared notes and decide what to share with the people who need it." ;
     schema:creativeWorkStatus "draft" ;
     schema:isPartOf </topics/communication/index.ttl#it> ;
-    schema:mentions </topics/agency/index.ttl#it> .
+    schema:mentions </tools/flow-mcp/index.ttl#it>,
+                    </topics/agency/index.ttl#it> .
