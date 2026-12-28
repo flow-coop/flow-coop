@@ -1,7 +1,7 @@
 @prefix schema: <https://schema.org/> .
 
 <#it> schema:name "Learning" ;
-    schema:description "Ask questions, check sources, and keep what you learn so you can build on it." ;
+    schema:description "Learning often starts with a question. When you can revisit the material that shaped your understanding, you can compare explanations and see how your thinking changes over time." ;
     schema:creativeWorkStatus "draft" ;
     schema:mentions </flows/find-saved-information/index.ttl#it>,
                     </flows/save-a-note-or-task/index.ttl#it>,

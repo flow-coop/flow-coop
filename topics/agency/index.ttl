@@ -1,7 +1,7 @@
 @prefix schema: <https://schema.org/> .
 
 <#it> schema:name "Agency" ;
-    schema:description "Decide how your data is used and what happens next." ;
+    schema:description "Agency is the ability to decide how your data is used and what happens next." ;
     schema:creativeWorkStatus "draft" ;
     schema:hasPart </flows/find-saved-information/index.ttl#it>,
                    </flows/save-a-note-or-task/index.ttl#it> ;

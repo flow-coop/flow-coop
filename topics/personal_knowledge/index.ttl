@@ -1,7 +1,7 @@
 @prefix schema: <https://schema.org/> .
 
 <#it> schema:name "Personal knowledge" ;
-    schema:description "Keep information you can find, check, and use again." ;
+    schema:description "Build on what you’ve already learned, made, and decided. When your notes, drafts, and decisions stay connected to their sources, you can follow a thread from one idea to the next and return to it with a tool you choose." ;
     schema:creativeWorkStatus "draft" ;
     schema:hasPart </flows/remember-a-decision/index.ttl#it>,
                    </flows/reuse-a-saved-procedure/index.ttl#it>,

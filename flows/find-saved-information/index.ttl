@@ -1,7 +1,7 @@
 @prefix schema: <https://schema.org/> .
 
 <#it> schema:name "Find information you’ve saved" ;
-    schema:description "Find a note, task, or document you already saved and verify it at the source." ;
+    schema:description "Find a note, task, or document you’ve saved and check that it answers the question you have now." ;
     schema:creativeWorkStatus "draft" ;
     schema:isPartOf </topics/agency/index.ttl#it> ;
     schema:mentions </tools/flow-mcp/index.ttl#it>, </topics/personal_knowledge/index.ttl#it>,

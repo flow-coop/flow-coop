@@ -1,7 +1,7 @@
 @prefix schema: <https://schema.org/> .
 
 <#it> schema:name "Save a note or task" ;
-    schema:description "Keep an idea you want to recall or an action you intend to take, where you can find it later." ;
+    schema:description "Keep an idea you want to recall or an action you intend to take. Choose where to put it so you can find it when it matters." ;
     schema:creativeWorkStatus "draft" ;
     schema:isPartOf </topics/agency/index.ttl#it> ;
     schema:mentions </tools/flow-mcp/index.ttl#it>,
