@@ -1,18 +1,4 @@
-function getBaseUri(pageBaseURI) {
-  const url = new URL(pageBaseURI);
-
-  if (
-    url.hostname === "localhost" ||
-    url.hostname === "127.0.0.1"
-  ) {
-    return new URL(
-      `${url.pathname}${url.search}${url.hash}`,
-      "https://flowcoop.eu"
-    ).href;
-  }
-
-  return url.href;
-}
+import { getPageUri, getVersionContextUri } from "./getPageUri.js";
 
 class RelativePOSResource extends HTMLElement {
   connectedCallback() {
@@ -25,11 +11,11 @@ class RelativePOSResource extends HTMLElement {
       throw new Error("<relative-pos-resource> requires a uri");
     }
 
+    const pageUri = this.hasAttribute("version-context")
+      ? getVersionContextUri(this)
+      : getPageUri(this.baseURI);
     const resource = document.createElement("pos-resource");
-    resource.setAttribute(
-      "uri",
-      new URL(uri, getBaseUri(this.baseURI)).href
-    );
+    resource.setAttribute("uri", new URL(uri, pageUri).href);
 
     resource.append(...this.childNodes);
     this.replaceChildren(resource);

@@ -1,3 +1,5 @@
+import { getPageUri } from "./getPageUri.js";
+
 const flowPageTemplatePromise = fetch("/templates/pages/flow-page.html")
   .then(response => {
     if (!response.ok) {
@@ -8,22 +10,6 @@ const flowPageTemplatePromise = fetch("/templates/pages/flow-page.html")
 
     return response.text();
   });
-
-function getPageUri() {
-  const url = new URL(window.location.href);
-
-  if (
-    url.hostname === "localhost" ||
-    url.hostname === "127.0.0.1"
-  ) {
-    return new URL(
-      url.pathname,
-      "https://flowcoop.eu"
-    ).href;
-  }
-
-  return url.href;
-}
 
 class FlowPage extends HTMLElement {
   async connectedCallback() {
@@ -38,6 +24,13 @@ class FlowPage extends HTMLElement {
      */
     const pageContent = document.createDocumentFragment();
     pageContent.append(...this.childNodes);
+
+    // PodOS matches list predicates by their absolute IRI.
+    for (const list of pageContent.querySelectorAll("pos-list[data-page-rel]")) {
+      const predicate = new URL(list.dataset.pageRel, getPageUri(this.baseURI));
+      list.setAttribute("rel", predicate.href);
+    }
+
     const html = await flowPageTemplatePromise;
     const template = document.createElement("template");
     template.innerHTML = html;
