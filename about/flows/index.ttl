@@ -1,5 +1,3 @@
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix schema: <https://schema.org/>.
-<#it> <https://schema.org/name> "Flows";
-    <https://flowcoop.eu/templates/discussion/terms#actor> <https://flow-coop.netlify.app/flows>;
-    <https://flowcoop.eu/templates/discussion/terms#outbox> <https://flow-coop.netlify.app/flows/outbox/>.
+<#it> <https://schema.org/name> "Flows".
