@@ -12,4 +12,5 @@
                     </flows/prepare-an-update-from-shared-notes/index.ttl#it>,
                     </topics/agency/index.ttl#it>, </topics/personal_knowledge/index.ttl#it>,
                     </topics/learning/index.ttl#it>, </topics/creative_work/index.ttl#it>,
-                    </topics/communication/index.ttl#it>, </topics/task_management/index.ttl#it> .
+                    </topics/communication/index.ttl#it>, </topics/task_management/index.ttl#it> ;
+    schema:subjectOf <approval/index.ttl#it> .

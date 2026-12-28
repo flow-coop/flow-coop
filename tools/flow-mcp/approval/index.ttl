@@ -1,0 +1,7 @@
+@prefix schema: <https://schema.org/> .
+
+<#it> a schema:CreativeWork ;
+    schema:name "Flow MCP subdomain proposal" ;
+    schema:description "Proposed rationale and criteria for the Flow Coop-hosted service at mcp.flowcoop.eu." ;
+    schema:creativeWorkStatus "draft" ;
+    schema:about <../index.ttl#it> .
