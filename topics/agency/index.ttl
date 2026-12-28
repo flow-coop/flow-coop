@@ -1,11 +1,13 @@
 @prefix schema: <https://schema.org/> .
 
 <#it> schema:name "Agency" ;
-    schema:description "Agency is the ability to decide how your data is used and what happens next." ;
+    schema:description "Decide what information a tool can use, which changes you want to make, and how to carry your work forward when your needs change." ;
     schema:mainEntityOfPage <./> ;
     schema:creativeWorkStatus "draft" ;
     schema:hasPart </flows/find-saved-information/index.ttl#it>,
+                   </flows/remember-a-decision/index.ttl#it>,
                    </flows/save-a-note-or-task/index.ttl#it> ;
+    <#tools> </tools/flow-mcp/index.ttl#it> ;
     schema:mentions </topics/personal_knowledge/index.ttl#it>, </topics/task_management/index.ttl#it>,
                     </flows/revise-a-document/index.ttl#it>, </flows/reuse-a-saved-procedure/index.ttl#it>,
                     </topics/communication/index.ttl#it>, </flows/prepare-an-update-from-shared-notes/index.ttl#it> .

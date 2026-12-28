@@ -14,22 +14,47 @@
   </head>
   <body>
     <flow-page>
-      <h1><pos-label></pos-label></h1>
-      <p>Draft topic for curator review.</p>
-      <p><pos-description></pos-description></p>
-      <section>
-        <h2>Develop an idea</h2>
+      <header>
+        <h1><pos-label></pos-label></h1>
+        <p><pos-description></pos-description></p>
+      </header>
 
-        <p><a href="/flows/find-saved-information/">Find information you’ve saved</a> to bring the brief and relevant notes together. <a href="/flows/revise-a-document/">Revise a document</a> when you want to compare two approaches and choose which change to keep.</p>
-        <p><a href="/flows/pick-up-a-project/">Pick up a project where you left off</a> from a saved draft and checkpoint. You can decide whether to build on the last version or try a different direction.</p>
-      </section>
       <section>
-        <h2>How the topics connect</h2>
-        <p><a href="/topics/learning/">Learning</a> can help you understand the material you work with. <a href="/topics/personal_knowledge/">Personal knowledge</a> covers keeping the drafts and sources you want to return to.</p>
+        <h2>Why?</h2>
+        <p>
+          Making something involves trying approaches and deciding which ones
+          feel right. Keeping the brief, sources, and feedback with your
+          drafts lets you see what each version was trying to do. You can pick
+          up an earlier idea or hand the work over with enough context for
+          someone else to understand it.
+        </p>
       </section>
 
-      <import-html src="/templates/related-pages.html"></import-html>
-      <p><a href="/about/topics/">How Flow Coop topics are proposed and curated</a></p>
+      <section>
+        <h2>Example</h2>
+        <p>
+          You’re writing an opening text for an exhibition. Bring your brief,
+          interview notes, and feedback on the first draft together. Try a
+          version that opens with a visitor’s question, check how it uses the
+          interview, and decide whether to keep it. Leave the working draft
+          and the reason for the change where a collaborator can find them.
+        </p>
+      </section>
+
+      <import-html src="/templates/topic-flows.html"></import-html>
+
+      <section>
+        <h2>Tools</h2>
+        <ul>
+          <pos-list data-page-rel="index.ttl#tools" fetch>
+            <template>
+              <li>
+                <pos-rich-link rel="https://schema.org/mainEntityOfPage"><pos-label></pos-label></pos-rich-link>
+              </li>
+            </template>
+          </pos-list>
+        </ul>
+      </section>
     </flow-page>
   </body>
 </html>

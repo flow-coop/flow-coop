@@ -16,50 +16,46 @@
     <flow-page>
       <header>
         <h1><pos-label></pos-label></h1>
-        <p>Draft topic for curator review.</p>
         <p><pos-description></pos-description></p>
       </header>
 
-      <p>
-        Your notes, tasks, and documents can help you make decisions without
-        having to gather them from scratch each time. A Solid Pod is online
-        storage that you can use with apps and services you give access to.
-        You can choose a different tool and keep working with the same records.
-      </p>
-      <p>
-        For an everyday decision, you might compare what you did last time
-        with what suits you now. If you use a tool to help, check which
-        records it used and what you can verify. You choose which tools and
-        records to use, what to decide for yourself, and what you want to keep.
-      </p>
-
       <section>
-        <h2>Review a proposed change</h2>
+        <h2>Why?</h2>
         <p>
-          Finding what you saved can recover the context for a decision.
-          Saving a note or task gives you something to use or act on later.
-        </p>
-        <p>
-          When you <a href="/flows/revise-a-document/">revise a document</a>,
-          check what will change and where it will be saved. If you reuse
-          instructions from a <a href="/flows/reuse-a-saved-procedure/">saved procedure</a>,
-          you can still decide which steps to follow. When you
-          <a href="/flows/prepare-an-update-from-shared-notes/">prepare an update from shared notes</a>,
-          choose what to use from the source and what belongs in the message.
+          You have more room to make your own choices when you can see which
+          records a tool used, check the change it proposes, and keep the
+          result somewhere you can reach with another compatible tool. A <a
+          href="/topics/personal_knowledge/">record you keep</a> can help you
+          make the next decision on your own terms.
         </p>
       </section>
 
       <section>
-        <h2>How the topics connect</h2>
-        <p><a href="/topics/personal_knowledge/">Personal knowledge</a> covers keeping records you can check and reuse. <a href="/topics/communication/">Communication</a> explores the choices involved in preparing information to share.</p>
+        <h2>Example</h2>
         <p>
-          <a href="/topics/task_management/">Task Management</a> explores
-          where tasks come from and how to keep track of them. Saving a task
-          to a place you can return to is one way these topics connect.
+          You’re considering a change to the opening hours of a community
+          space. Give a tool access to the rota and attendance records you
+          need for that decision. Check whether it took account of the dates
+          volunteers are available, compare the options, and choose what to
+          record. Review any change to the rota before it’s saved, and choose
+          separately what to tell visitors.
         </p>
       </section>
 
-      <import-html src="/templates/related-pages.html"></import-html>
+      <import-html src="/templates/topic-flows.html"></import-html>
+
+      <section>
+        <h2>Tools</h2>
+        <ul>
+          <pos-list data-page-rel="index.ttl#tools" fetch>
+            <template>
+              <li>
+                <pos-rich-link rel="https://schema.org/mainEntityOfPage"><pos-label></pos-label></pos-rich-link>
+              </li>
+            </template>
+          </pos-list>
+        </ul>
+      </section>
 
       <p><a href="/about/topics/">How Flow Coop topics are proposed and curated</a></p>
     </flow-page>

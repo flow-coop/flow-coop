@@ -1,9 +1,12 @@
 @prefix schema: <https://schema.org/> .
 
 <#it> schema:name "Creative work" ;
-    schema:description "A piece of writing, an exhibition, or a design can draw on ideas captured in many places. Keeping the brief, drafts, and decisions you need gives you a place to try an approach and return to it later." ;
+    schema:description "Develop an idea across drafts, experiments, and feedback while keeping track of the choices that give the work its character." ;
     schema:mainEntityOfPage <./> ;
     schema:creativeWorkStatus "draft" ;
+    schema:hasPart </flows/revise-a-document/index.ttl#it>,
+                   </flows/pick-up-a-project/index.ttl#it> ;
+    <#tools> </tools/flow-mcp/index.ttl#it> ;
     schema:mentions </flows/find-saved-information/index.ttl#it>,
                     </flows/revise-a-document/index.ttl#it>,
                     </flows/pick-up-a-project/index.ttl#it>,

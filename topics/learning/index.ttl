@@ -1,9 +1,12 @@
 @prefix schema: <https://schema.org/> .
 
 <#it> schema:name "Learning" ;
-    schema:description "Learning often starts with a question. When you can revisit the material that shaped your understanding, you can compare explanations and see how your thinking changes over time." ;
+    schema:description "Build and revisit an understanding by connecting questions, sources, experiments, and what you conclude from them." ;
     schema:mainEntityOfPage <./> ;
     schema:creativeWorkStatus "draft" ;
+    schema:hasPart </flows/find-saved-information/index.ttl#it>,
+                   </flows/reuse-a-saved-procedure/index.ttl#it> ;
+    <#tools> </tools/flow-mcp/index.ttl#it> ;
     schema:mentions </flows/find-saved-information/index.ttl#it>,
                     </flows/save-a-note-or-task/index.ttl#it>,
                     </flows/reuse-a-saved-procedure/index.ttl#it>,
