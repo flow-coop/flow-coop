@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Learning - Flow Coop</title>
+    <meta charset="UTF-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; connect-src 'self' https:; img-src 'self' data: https:; font-src 'self' data: https:; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    <link rel="stylesheet" href="/styles/flow.css" />
+    <script type="module" src="/components/load.js"></script>
+  </head>
+  <body>
+    <flow-page>
+      <h1><pos-label></pos-label></h1>
+      <p>Draft topic for curator review.</p>
+      <p><pos-description></pos-description></p>
+      <section>
+        <h2>Work from a question</h2>
+
+        <p><a href="/flows/find-saved-information/">Find information you’ve saved</a> when a question comes up again. Bring together your lecture notes and course outline, and check where an explanation came from.</p>
+        <p><a href="/flows/save-a-note-or-task/">Save a note</a> with a takeaway in your own words and a link to what helped you understand it. <a href="/flows/reuse-a-saved-procedure/">Reuse a saved procedure</a> if you have a study routine you want to follow again.</p>
+      </section>
+      <section>
+        <h2>How the topics connect</h2>
+        <p><a href="/topics/personal_knowledge/">Personal knowledge</a> explores how to keep sources and conclusions connected. <a href="/topics/creative_work/">Creative work</a> explores what you can make with what you learn.</p>
+      </section>
+
+      <import-html src="/templates/related-pages.html"></import-html>
+      <p><a href="/about/topics/">How Flow Coop topics are proposed and curated</a></p>
+    </flow-page>
+  </body>
+</html>

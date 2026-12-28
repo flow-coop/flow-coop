@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Save a note or task - Flow Coop</title>
+    <meta charset="UTF-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; connect-src 'self' https:; img-src 'self' data: https:; font-src 'self' data: https:; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    <link rel="stylesheet" href="/styles/flow.css" />
+    <script type="module" src="/components/load.js"></script>
+  </head>
+  <body>
+    <flow-page>
+      <h1><pos-label></pos-label></h1>
+      <p>Draft flow.</p>
+      <p><pos-description></pos-description></p>
+
+      <section>
+        <h2>Keep track of an idea or plan for your garden</h2>
+        <p>After looking through your garden notes, decide what you want to keep. Write a task if you’ve decided to plant the seeds this weekend. Write a note if you want to remember which seeds might suit the shady bed.</p>
+        <p>Include the details you’ll need next time and check that the saved record is where you expect to find it.</p>
+      </section>
+
+      <import-html src="/templates/related-pages.html"></import-html>
+    </flow-page>
+  </body>
+</html>

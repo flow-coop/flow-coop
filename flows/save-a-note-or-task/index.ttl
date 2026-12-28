@@ -1,0 +1,9 @@
+@prefix schema: <https://schema.org/> .
+
+<#it> schema:name "Save a note or task" ;
+    schema:description "Keep an idea you want to recall or an action you intend to take. Choose where to put it so you can find it when it matters." ;
+    schema:mainEntityOfPage <./> ;
+    schema:creativeWorkStatus "draft" ;
+    schema:isPartOf </topics/agency/index.ttl#it> ;
+    schema:mentions </topics/task_management/index.ttl#it>, </topics/personal_knowledge/index.ttl#it>,
+                    </topics/learning/index.ttl#it> .

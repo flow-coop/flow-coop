@@ -1,0 +1,8 @@
+@prefix schema: <https://schema.org/> .
+
+<#it> schema:name "Prepare an update from shared notes" ;
+    schema:description "Use a plan or notes you’re allowed to read to prepare an update for the people who need it." ;
+    schema:mainEntityOfPage <./> ;
+    schema:creativeWorkStatus "draft" ;
+    schema:isPartOf </topics/communication/index.ttl#it> ;
+    schema:mentions </topics/agency/index.ttl#it> .

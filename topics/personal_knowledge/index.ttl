@@ -1,0 +1,16 @@
+@prefix schema: <https://schema.org/> .
+
+<#it> schema:name "Personal knowledge" ;
+    schema:description "Build on what you’ve already learned, made, and decided. When your notes, drafts, and decisions stay connected to their sources, you can follow a thread from one idea to the next and return to it with a tool you choose." ;
+    schema:mainEntityOfPage <./> ;
+    schema:creativeWorkStatus "draft" ;
+    schema:hasPart </flows/remember-a-decision/index.ttl#it>,
+                   </flows/reuse-a-saved-procedure/index.ttl#it>,
+                   </flows/revise-a-document/index.ttl#it>,
+                   </flows/pick-up-a-project/index.ttl#it>,
+                   </flows/keep-a-recurring-responsibility-going/index.ttl#it> ;
+    schema:mentions </flows/find-saved-information/index.ttl#it>,
+                    </flows/save-a-note-or-task/index.ttl#it>,
+                    </topics/agency/index.ttl#it>, </topics/task_management/index.ttl#it>,
+                    </topics/learning/index.ttl#it>, </topics/creative_work/index.ttl#it>,
+                    </topics/communication/index.ttl#it> .

@@ -1,0 +1,11 @@
+@prefix schema: <https://schema.org/> .
+
+<#it> schema:name "Communication" ;
+    schema:description "What you share depends on who needs it, what has been agreed, and which details belong with that audience. Records you can already read can help you prepare a useful update and check it before you share it." ;
+    schema:mainEntityOfPage <./> ;
+    schema:creativeWorkStatus "draft" ;
+    schema:hasPart </flows/prepare-an-update-from-shared-notes/index.ttl#it> ;
+    schema:mentions </flows/find-saved-information/index.ttl#it>,
+                    </flows/remember-a-decision/index.ttl#it>,
+                    </topics/agency/index.ttl#it>,
+                    </topics/personal_knowledge/index.ttl#it> .

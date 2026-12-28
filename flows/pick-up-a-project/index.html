@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Pick up a project where you left off - Flow Coop</title>
+    <meta charset="UTF-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; connect-src 'self' https:; img-src 'self' data: https:; font-src 'self' data: https:; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    <link rel="stylesheet" href="/styles/flow.css" />
+    <script type="module" src="/components/load.js"></script>
+  </head>
+  <body>
+    <flow-page>
+      <h1><pos-label></pos-label></h1>
+      <p>Draft flow.</p>
+      <p><pos-description></pos-description></p>
+
+      <section>
+        <h2>Return to an article after a break</h2>
+        <p>Find the latest draft and the notes from when you paused. Check which parts of the outline you settled on and which ideas you wanted to come back to. Look for changes made while you were away.</p>
+        <p>Pick a next step that makes sense now. If you pause again, leave yourself a short note with the draft and the next open question.</p>
+      </section>
+
+      <import-html src="/templates/related-pages.html"></import-html>
+    </flow-page>
+  </body>
+</html>
