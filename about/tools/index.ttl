@@ -2,6 +2,6 @@
 @prefix schema: <https://schema.org/>.
 
 <#it> <https://schema.org/name> "Flow: Tools";
-    schema:hasPart </tools/flow-mcp/index.ttl#it>;
+    <#tools> </tools/flow-mcp/index.ttl#it>;
     <https://flowcoop.eu/templates/discussion/terms#actor> <https://flow-coop.netlify.app/flow_tools>;
     <https://flowcoop.eu/templates/discussion/terms#outbox> <https://flow-coop.netlify.app/flow_tools/outbox/>.

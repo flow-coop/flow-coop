@@ -38,6 +38,13 @@ class FlowPage extends HTMLElement {
      */
     const pageContent = document.createDocumentFragment();
     pageContent.append(...this.childNodes);
+
+    // PodOS matches list predicates by their absolute IRI.
+    for (const list of pageContent.querySelectorAll("pos-list[data-page-rel]")) {
+      const predicate = new URL(list.dataset.pageRel, getPageUri());
+      list.setAttribute("rel", predicate.href);
+    }
+
     const html = await flowPageTemplatePromise;
     const template = document.createElement("template");
     template.innerHTML = html;
