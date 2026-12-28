@@ -2,6 +2,7 @@
 
 <#it> schema:name "Revise a document" ;
     schema:description "Decide what a document needs to do better, make a revision, and choose what to keep." ;
+    schema:mainEntityOfPage <./> ;
     schema:creativeWorkStatus "draft" ;
     schema:isPartOf </topics/personal_knowledge/index.ttl#it> ;
     schema:mentions </tools/flow-mcp/index.ttl#it>, </topics/agency/index.ttl#it>,

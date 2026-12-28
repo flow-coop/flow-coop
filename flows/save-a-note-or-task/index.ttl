@@ -2,6 +2,7 @@
 
 <#it> schema:name "Save a note or task" ;
     schema:description "Keep an idea you want to recall or an action you intend to take. Choose where to put it so you can find it when it matters." ;
+    schema:mainEntityOfPage <./> ;
     schema:creativeWorkStatus "draft" ;
     schema:isPartOf </topics/agency/index.ttl#it> ;
     schema:mentions </tools/flow-mcp/index.ttl#it>,

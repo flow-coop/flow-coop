@@ -1,0 +1,59 @@
+<pos-switch>
+  <pos-case if-property="https://schema.org/hasPart">
+    <template>
+      <section>
+        <h2>Flows</h2>
+        <ul>
+          <pos-list rel="https://schema.org/hasPart" fetch>
+            <template>
+              <li>
+                <pos-label></pos-label>
+                <pos-rich-link rel="https://schema.org/mainEntityOfPage">Open page</pos-rich-link>
+              </li>
+            </template>
+          </pos-list>
+        </ul>
+      </section>
+    </template>
+  </pos-case>
+</pos-switch>
+
+<pos-switch>
+  <pos-case if-property="https://schema.org/isPartOf">
+    <template>
+      <section>
+        <h2>Topic</h2>
+        <ul>
+          <pos-list rel="https://schema.org/isPartOf" fetch>
+            <template>
+              <li>
+                <pos-label></pos-label>
+                <pos-rich-link rel="https://schema.org/mainEntityOfPage">Open page</pos-rich-link>
+              </li>
+            </template>
+          </pos-list>
+        </ul>
+      </section>
+    </template>
+  </pos-case>
+</pos-switch>
+
+<pos-switch>
+  <pos-case if-property="https://schema.org/mentions">
+    <template>
+      <section>
+        <h2>Related pages</h2>
+        <ul>
+          <pos-list rel="https://schema.org/mentions" fetch>
+            <template>
+              <li>
+                <pos-label></pos-label>
+                <pos-rich-link rel="https://schema.org/mainEntityOfPage">Open page</pos-rich-link>
+              </li>
+            </template>
+          </pos-list>
+        </ul>
+      </section>
+    </template>
+  </pos-case>
+</pos-switch>

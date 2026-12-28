@@ -2,6 +2,7 @@
 
 <#it> schema:name "Keep a recurring responsibility going" ;
     schema:description "Keep the records, instructions, and choices that let you or someone else carry a recurring responsibility forward." ;
+    schema:mainEntityOfPage <./> ;
     schema:creativeWorkStatus "draft" ;
     schema:isPartOf </topics/personal_knowledge/index.ttl#it> ;
     schema:mentions </flows/find-saved-information/index.ttl#it>,

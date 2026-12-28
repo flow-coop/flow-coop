@@ -2,6 +2,7 @@
 
 <#it> schema:name "Agency" ;
     schema:description "Agency is the ability to decide how your data is used and what happens next." ;
+    schema:mainEntityOfPage <./> ;
     schema:creativeWorkStatus "draft" ;
     schema:hasPart </flows/find-saved-information/index.ttl#it>,
                    </flows/save-a-note-or-task/index.ttl#it> ;
