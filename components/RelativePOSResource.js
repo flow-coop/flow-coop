@@ -1,4 +1,4 @@
-import { getPageUri, getVersionContextUri } from "./getPageUri.js";
+import { getPageUri, getVersionContextUri, isLoopback } from "./getPageUri.js";
 
 class RelativePOSResource extends HTMLElement {
   connectedCallback() {
@@ -14,8 +14,9 @@ class RelativePOSResource extends HTMLElement {
     const pageUri = this.hasAttribute("version-context")
       ? getVersionContextUri(this)
       : getPageUri(this.baseURI);
+    const localUri = isLoopback(pageUri) ? this.getAttribute("local-uri") : null;
     const resource = document.createElement("pos-resource");
-    resource.setAttribute("uri", new URL(uri, pageUri).href);
+    resource.setAttribute("uri", new URL(localUri || uri, pageUri).href);
 
     resource.append(...this.childNodes);
     this.replaceChildren(resource);

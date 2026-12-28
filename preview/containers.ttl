@@ -1,0 +1,26 @@
+@prefix ldp: <http://www.w3.org/ns/ldp#> .
+
+# Keep these lists in sync with the page folders for static previews. The Solid
+# host supplies directory membership through LDP in production.
+<#about> a ldp:BasicContainer ;
+    ldp:contains </about/flows/>,
+        </about/tools/>,
+        </about/topics/> .
+
+<#flows> a ldp:BasicContainer ;
+    ldp:contains </flows/find-saved-information/>,
+        </flows/keep-a-recurring-responsibility-going/>,
+        </flows/pick-up-a-project/>,
+        </flows/prepare-an-update-from-shared-notes/>,
+        </flows/remember-a-decision/>,
+        </flows/reuse-a-saved-procedure/>,
+        </flows/revise-a-document/>,
+        </flows/save-a-note-or-task/> .
+
+<#topics> a ldp:BasicContainer ;
+    ldp:contains </topics/agency/>,
+        </topics/communication/>,
+        </topics/creative_work/>,
+        </topics/learning/>,
+        </topics/personal_knowledge/>,
+        </topics/task_management/> .
