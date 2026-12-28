@@ -1,4 +1,5 @@
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix schema: <https://schema.org/>.
 
-<#it> <https://schema.org/name> "Flow: Tools".
+<#it> <https://schema.org/name> "Flow: Tools";
+    <#tools> </tools/flow-mcp/index.ttl#it>.

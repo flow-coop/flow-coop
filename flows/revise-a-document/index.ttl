@@ -5,5 +5,5 @@
     schema:mainEntityOfPage <./> ;
     schema:creativeWorkStatus "draft" ;
     schema:isPartOf </topics/personal_knowledge/index.ttl#it> ;
-    schema:mentions </topics/agency/index.ttl#it>,
+    schema:mentions </tools/flow-mcp/index.ttl#it>, </topics/agency/index.ttl#it>,
                     </topics/creative_work/index.ttl#it> .

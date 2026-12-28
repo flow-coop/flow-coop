@@ -9,4 +9,5 @@
                     </flows/reuse-a-saved-procedure/index.ttl#it>,
                     </flows/remember-a-decision/index.ttl#it>,
                     </flows/pick-up-a-project/index.ttl#it>,
+                    </tools/flow-mcp/index.ttl#it>,
                     </topics/task_management/index.ttl#it> .

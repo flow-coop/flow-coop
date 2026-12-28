@@ -15,5 +15,16 @@
   <body>
     <flow-page published-history>
         <h1>About Flow: Tools</h1>
+        <ul>
+          <pos-list data-page-rel="index.ttl#tools" fetch>
+            <template>
+              <li>
+                <strong><pos-label></pos-label></strong>
+                <pos-description></pos-description>
+                <pos-rich-link rel="https://schema.org/mainEntityOfPage">Open tool page</pos-rich-link>
+              </li>
+            </template>
+          </pos-list>
+        </ul>
     </flow-page>
 </html>
