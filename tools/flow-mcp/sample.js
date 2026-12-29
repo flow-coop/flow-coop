@@ -8,6 +8,9 @@ function initialiseWalkthrough(panel) {
   const pod = panel.querySelector("#sample-pod");
   const toggle = panel.querySelector('[data-conversation-action="toggle"]');
   const status = panel.querySelector("[data-conversation-status]");
+  const walkthrough = panel.closest(".flow-demo-walkthrough");
+  const personalExample = document.getElementById("example-personal");
+  const workExample = document.getElementById("example-work");
   let position = 1;
   let chapter = "plan";
   let phase = "ready";
@@ -154,12 +157,20 @@ function initialiseWalkthrough(panel) {
 
   function selectFragment() {
     const chapterLink = chapters.find(link => link.hash === window.location.hash);
+    if (!chapterLink && window.location.hash !== "#sample") return;
+    personalExample.checked = true;
+    walkthrough.open = true;
     if (chapterLink) selectChapter(chapterLink.dataset.chapter);
+    panel.scrollIntoView();
   }
 
   showRange(0, 1);
   updateControls();
   panel.querySelector("[data-player-controls]").hidden = false;
+  workExample.addEventListener("change", pause);
+  walkthrough.addEventListener("toggle", () => {
+    if (!walkthrough.open) pause();
+  });
   selectFragment();
   window.addEventListener("hashchange", selectFragment);
 }

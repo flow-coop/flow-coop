@@ -26,7 +26,7 @@
           <p>Connect an AI assistant to your Solid Pod. Use your own sources to answer questions and get work done, then keep the draft, decision, or instructions for next time.</p>
           <div class="flow-link-row">
             <a class="flow-button flow-button-primary" href="#uses">Explore uses</a>
-            <a class="flow-button flow-button-secondary" href="#quick-example">Try the example</a>
+            <a class="flow-button flow-button-secondary" href="#quick-example">Try the examples</a>
           </div>
           <p class="flow-note">Hosted launch pending.</p>
         </div>
@@ -97,121 +97,127 @@
       </section>
 
       <section id="quick-example" aria-labelledby="quick-example-heading">
-        <h2 id="quick-example-heading">See Flow MCP at work</h2>
-        <p>Follow a website design review from the first bit of feedback to the next monthly review.</p>
-        <fieldset class="flow-demo">
-          <legend class="flow-visually-hidden">Website design review example</legend>
-          <div class="flow-demo-grid">
-            <input class="flow-visually-hidden" type="radio" name="review-task-example" id="review-gather" checked>
-            <label for="review-gather">Gather evidence</label>
-            <div class="flow-demo-state">
-              <article class="flow-demo-chat" aria-label="Your AI assistant">
-                <h3 class="flow-demo-heading"><span class="flow-demo-icon flow-demo-icon-chat" aria-hidden="true"></span>Your AI assistant</h3>
-                <p class="flow-demo-message">A tester couldn’t find signup on their phone. Keep that finding and check it against the brief.</p>
-                <p class="flow-demo-reply"><span aria-hidden="true">✧</span><span>After your review, I saved it with a link to the launch brief. Both point to making mobile signup easier to find.</span></p>
-              </article>
-              <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong></p>
-              <article class="flow-demo-record" aria-label="Sample Solid Pod record">
-                <div class="flow-demo-heading">
-                  <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Sample Solid Pod</h3>
-                  <span class="flow-demo-status">Saved</span>
-                </div>
-                <p><a href="sample/design-review/website-review/review-notes.md"><code>workspace/things/website-review/review-notes.md</code></a></p>
-                <pre><code># Mobile test notes
+        <h2 id="quick-example-heading">Try a personal or work example</h2>
+        <p>Each step pairs a short conversation with the record it uses or leaves in the Pod.</p>
+        <fieldset class="flow-example-picker">
+          <legend class="flow-visually-hidden">Choose an example</legend>
+          <div class="flow-example-grid">
+            <input class="flow-visually-hidden" type="radio" name="flow-demo-example" id="example-work" checked>
+            <label for="example-work"><strong>Work</strong><span>Website design review</span></label>
+            <div class="flow-example-panel">
+                <fieldset class="flow-demo">
+                  <legend class="flow-visually-hidden">Website design review example</legend>
+                  <div class="flow-demo-grid">
+                    <input class="flow-visually-hidden" type="radio" name="review-task-example" id="review-gather" checked>
+                    <label for="review-gather">Gather evidence</label>
+                    <div class="flow-demo-state">
+                      <article class="flow-demo-chat" aria-label="Your AI assistant">
+                        <h3 class="flow-demo-heading"><span class="flow-demo-icon flow-demo-icon-chat" aria-hidden="true"></span>Your AI assistant</h3>
+                        <p class="flow-demo-message">A tester couldn’t find signup on their phone. Keep that finding and check it against the brief.</p>
+                        <p class="flow-demo-reply"><span aria-hidden="true">✧</span><span>After your review, I saved it with a link to the launch brief. Both point to making mobile signup easier to find.</span></p>
+                      </article>
+                      <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong></p>
+                      <article class="flow-demo-record" aria-label="Sample Solid Pod record">
+                        <div class="flow-demo-heading">
+                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Sample Solid Pod</h3>
+                          <span class="flow-demo-status">Saved</span>
+                        </div>
+                        <p><a href="sample/design-review/website-review/review-notes.md"><code>workspace/things/website-review/review-notes.md</code></a></p>
+                        <pre><code># Mobile test notes
 
 A tester could not find signup on their phone.
 The [launch brief](launch-brief.md) says first-time visitors should find it easily.</code></pre>
-              </article>
-              <p class="flow-demo-flows"><a href="/flows/save-a-note-or-task/">Turn incoming information into records you can use</a> · <a href="/flows/find-saved-information/">Answer a question from your own records</a></p>
-            </div>
-            <input class="flow-visually-hidden" type="radio" name="review-task-example" id="review-decide">
-            <label for="review-decide">Decide and plan</label>
-            <div class="flow-demo-state">
-              <article class="flow-demo-chat" aria-label="Your AI assistant">
-                <h3 class="flow-demo-heading"><span class="flow-demo-icon flow-demo-icon-chat" aria-hidden="true"></span>Your AI assistant</h3>
-                <p class="flow-demo-message">Let’s review mobile signup first. Keep why we chose it and give me a Friday review task.</p>
-                <p class="flow-demo-reply"><span aria-hidden="true">✧</span><span>After you approved the plan, I saved your reason and added the <a href="sample/design-review/tasks/website-review-created.ttl">Friday review task</a>.</span></p>
-              </article>
-              <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong></p>
-              <article class="flow-demo-record" aria-label="Sample Solid Pod record">
-                <div class="flow-demo-heading">
-                  <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Sample Solid Pod</h3>
-                  <span class="flow-demo-status">Saved</span>
-                </div>
-                <p><a href="sample/design-review/website-review/review-decision.md"><code>workspace/things/website-review/review-decision.md</code></a></p>
-                <pre><code># Review decision
+                      </article>
+                      <p class="flow-demo-flows"><a href="/flows/save-a-note-or-task/">Turn incoming information into records you can use</a> · <a href="/flows/find-saved-information/">Answer a question from your own records</a></p>
+                    </div>
+                    <input class="flow-visually-hidden" type="radio" name="review-task-example" id="review-decide">
+                    <label for="review-decide">Decide and plan</label>
+                    <div class="flow-demo-state">
+                      <article class="flow-demo-chat" aria-label="Your AI assistant">
+                        <h3 class="flow-demo-heading"><span class="flow-demo-icon flow-demo-icon-chat" aria-hidden="true"></span>Your AI assistant</h3>
+                        <p class="flow-demo-message">Let’s review mobile signup first. Keep why we chose it and give me a Friday review task.</p>
+                        <p class="flow-demo-reply"><span aria-hidden="true">✧</span><span>After you approved the plan, I saved your reason and added the <a href="sample/design-review/tasks/website-review-created.ttl">Friday review task</a>.</span></p>
+                      </article>
+                      <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong></p>
+                      <article class="flow-demo-record" aria-label="Sample Solid Pod record">
+                        <div class="flow-demo-heading">
+                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Sample Solid Pod</h3>
+                          <span class="flow-demo-status">Saved</span>
+                        </div>
+                        <p><a href="sample/design-review/website-review/review-decision.md"><code>workspace/things/website-review/review-decision.md</code></a></p>
+                        <pre><code># Review decision
 
 Review mobile signup first. Consider the illustration after signup is easy to find.
 
 [Tester feedback](review-notes.md) supports this choice. Revisit it if the next test finds a different blocker.</code></pre>
-              </article>
-              <p class="flow-demo-flows"><a href="/flows/remember-a-decision/">Make a decision you can revisit</a></p>
-            </div>
-            <input class="flow-visually-hidden" type="radio" name="review-task-example" id="review-revise">
-            <label for="review-revise">Revise the brief</label>
-            <div class="flow-demo-state">
-              <article class="flow-demo-chat" aria-label="Your AI assistant">
-                <h3 class="flow-demo-heading"><span class="flow-demo-icon flow-demo-icon-chat" aria-hidden="true"></span>Your AI assistant</h3>
-                <p class="flow-demo-message">Move the review to Monday and revise the brief to say exactly what we’ll test.</p>
-                <p class="flow-demo-reply"><span aria-hidden="true">✧</span><span>After you reviewed both changes, I updated the brief and <a href="sample/design-review/tasks/website-review.ttl">moved the review task to Monday</a>.</span></p>
-              </article>
-              <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong></p>
-              <article class="flow-demo-record" aria-label="Sample Solid Pod record">
-                <div class="flow-demo-heading">
-                  <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Sample Solid Pod</h3>
-                  <span class="flow-demo-status">Updated</span>
-                </div>
-                <p><a href="sample/design-review/website-review/review-brief.md"><code>workspace/things/website-review/review-brief.md</code></a></p>
-                <pre><code># Review brief
+                      </article>
+                      <p class="flow-demo-flows"><a href="/flows/remember-a-decision/">Make a decision you can revisit</a></p>
+                    </div>
+                    <input class="flow-visually-hidden" type="radio" name="review-task-example" id="review-revise">
+                    <label for="review-revise">Revise the brief</label>
+                    <div class="flow-demo-state">
+                      <article class="flow-demo-chat" aria-label="Your AI assistant">
+                        <h3 class="flow-demo-heading"><span class="flow-demo-icon flow-demo-icon-chat" aria-hidden="true"></span>Your AI assistant</h3>
+                        <p class="flow-demo-message">Move the review to Monday and revise the brief to say exactly what we’ll test.</p>
+                        <p class="flow-demo-reply"><span aria-hidden="true">✧</span><span>After you reviewed both changes, I updated the brief and <a href="sample/design-review/tasks/website-review.ttl">moved the review task to Monday</a>.</span></p>
+                      </article>
+                      <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong></p>
+                      <article class="flow-demo-record" aria-label="Sample Solid Pod record">
+                        <div class="flow-demo-heading">
+                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Sample Solid Pod</h3>
+                          <span class="flow-demo-status">Updated</span>
+                        </div>
+                        <p><a href="sample/design-review/website-review/review-brief.md"><code>workspace/things/website-review/review-brief.md</code></a></p>
+                        <pre><code># Review brief
 
 Monday: ask a first-time visitor to find signup on a phone.
 Note where they look first. Use the result to decide if the button needs to move.
 
 [Tester feedback](review-notes.md) · [Decision](review-decision.md)</code></pre>
-              </article>
-              <p class="flow-demo-flows"><a href="/flows/revise-a-document/">Revise a document with its sources and feedback</a></p>
-            </div>
-            <input class="flow-visually-hidden" type="radio" name="review-task-example" id="review-share">
-            <label for="review-share">Share an update</label>
-            <div class="flow-demo-state">
-              <article class="flow-demo-chat" aria-label="Your AI assistant">
-                <h3 class="flow-demo-heading"><span class="flow-demo-icon flow-demo-icon-chat" aria-hidden="true"></span>Your AI assistant</h3>
-                <p class="flow-demo-message">Draft an update for the design team from the revised brief.</p>
-                <p class="flow-demo-reply"><span aria-hidden="true">✧</span><span>Please bring one mobile signup observation to Monday’s review.</span></p>
-                <p class="flow-demo-message">I sent it and approved saving this copy.</p>
-              </article>
-              <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong></p>
-              <article class="flow-demo-record" aria-label="Sample Solid Pod record">
-                <div class="flow-demo-heading">
-                  <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Sample Solid Pod</h3>
-                  <span class="flow-demo-status">Saved</span>
-                </div>
-                <p><a href="sample/design-review/website-review/team-update.md"><code>workspace/things/website-review/team-update.md</code></a></p>
-                <pre><code># Message sent to the design team
+                      </article>
+                      <p class="flow-demo-flows"><a href="/flows/revise-a-document/">Revise a document with its sources and feedback</a></p>
+                    </div>
+                    <input class="flow-visually-hidden" type="radio" name="review-task-example" id="review-share">
+                    <label for="review-share">Share an update</label>
+                    <div class="flow-demo-state">
+                      <article class="flow-demo-chat" aria-label="Your AI assistant">
+                        <h3 class="flow-demo-heading"><span class="flow-demo-icon flow-demo-icon-chat" aria-hidden="true"></span>Your AI assistant</h3>
+                        <p class="flow-demo-message">Draft an update for the design team from the revised brief.</p>
+                        <p class="flow-demo-reply"><span aria-hidden="true">✧</span><span>Please bring one mobile signup observation to Monday’s review.</span></p>
+                        <p class="flow-demo-message">I sent it and approved saving this copy.</p>
+                      </article>
+                      <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong></p>
+                      <article class="flow-demo-record" aria-label="Sample Solid Pod record">
+                        <div class="flow-demo-heading">
+                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Sample Solid Pod</h3>
+                          <span class="flow-demo-status">Saved</span>
+                        </div>
+                        <p><a href="sample/design-review/website-review/team-update.md"><code>workspace/things/website-review/team-update.md</code></a></p>
+                        <pre><code># Message sent to the design team
 
 Sent Monday’s plan to the team chat on Thursday, 15 July.
 
 Please bring one mobile signup observation to Monday’s review.
 [Review brief](review-brief.md)</code></pre>
-              </article>
-              <p class="flow-demo-flows"><a href="/flows/prepare-an-update-from-shared-notes/">Prepare an update people can act on</a></p>
-            </div>
-            <input class="flow-visually-hidden" type="radio" name="review-task-example" id="review-continue">
-            <label for="review-continue">Continue elsewhere</label>
-            <div class="flow-demo-state">
-              <article class="flow-demo-chat" aria-label="Another AI assistant">
-                <h3 class="flow-demo-heading"><span class="flow-demo-icon flow-demo-icon-chat" aria-hidden="true"></span>Another AI assistant</h3>
-                <p class="flow-demo-message">I’m in a different assistant. What’s the next step on the review?</p>
-                <p class="flow-demo-reply"><span aria-hidden="true">✧</span><span>On Monday, ask a first-time visitor to find signup on mobile. That’s the next step in the <a href="sample/design-review/website-review/review-brief.md">revised brief</a> linked to your review task.</span></p>
-              </article>
-              <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong></p>
-              <article class="flow-demo-record" aria-label="Sample Solid Pod record">
-                <div class="flow-demo-heading">
-                  <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Sample Solid Pod</h3>
-                  <span class="flow-demo-status">Retrieved</span>
-                </div>
-                <p><a href="sample/design-review/tasks/website-review.ttl"><code>workspace/things/tasks/website-review.ttl</code></a></p>
-                <pre><code>&lt;#it&gt; a ical:Vtodo;
+                      </article>
+                      <p class="flow-demo-flows"><a href="/flows/prepare-an-update-from-shared-notes/">Prepare an update people can act on</a></p>
+                    </div>
+                    <input class="flow-visually-hidden" type="radio" name="review-task-example" id="review-continue">
+                    <label for="review-continue">Continue elsewhere</label>
+                    <div class="flow-demo-state">
+                      <article class="flow-demo-chat" aria-label="Another AI assistant">
+                        <h3 class="flow-demo-heading"><span class="flow-demo-icon flow-demo-icon-chat" aria-hidden="true"></span>Another AI assistant</h3>
+                        <p class="flow-demo-message">I’m in a different assistant. What’s the next step on the review?</p>
+                        <p class="flow-demo-reply"><span aria-hidden="true">✧</span><span>On Monday, ask a first-time visitor to find signup on mobile. That’s the next step in the <a href="sample/design-review/website-review/review-brief.md">revised brief</a> linked to your review task.</span></p>
+                      </article>
+                      <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong></p>
+                      <article class="flow-demo-record" aria-label="Sample Solid Pod record">
+                        <div class="flow-demo-heading">
+                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Sample Solid Pod</h3>
+                          <span class="flow-demo-status">Retrieved</span>
+                        </div>
+                        <p><a href="sample/design-review/tasks/website-review.ttl"><code>workspace/things/tasks/website-review.ttl</code></a></p>
+                        <pre><code>&lt;#it&gt; a ical:Vtodo;
     ical:due
         "2027-07-19T15:00:00.000Z"
         ^^xsd:dateTime;
@@ -221,25 +227,25 @@ Please bring one mobile signup observation to Monday’s review.
     schema:creativeWorkStatus "inbox";
     schema:url
         &lt;../website-review/review-brief.md&gt;.</code></pre>
-              </article>
-              <p class="flow-demo-flows"><a href="/flows/pick-up-a-project/">Pick up a project where you left off</a></p>
-            </div>
-            <input class="flow-visually-hidden" type="radio" name="review-task-example" id="review-reuse">
-            <label for="review-reuse">Run it again</label>
-            <div class="flow-demo-state">
-              <article class="flow-demo-chat" aria-label="Your AI assistant">
-                <h3 class="flow-demo-heading"><span class="flow-demo-icon flow-demo-icon-chat" aria-hidden="true"></span>Your AI assistant</h3>
-                <p class="flow-demo-message">We run this review every month. Save the steps as a checklist and use it on the August brief.</p>
-                <p class="flow-demo-reply"><span aria-hidden="true">✧</span><span>After you approved the checklist, I used it with the <a href="sample/design-review/website-review/august-brief.md">August brief</a>. The next step is to collect tester feedback before deciding what to revise.</span></p>
-              </article>
-              <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong></p>
-              <article class="flow-demo-record" aria-label="Sample Solid Pod record">
-                <div class="flow-demo-heading">
-                  <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Sample Solid Pod</h3>
-                  <span class="flow-demo-status">Reused</span>
-                </div>
-                <p><a href="sample/design-review/website-review/review-checklist.md"><code>workspace/things/website-review/review-checklist.md</code></a></p>
-                <pre><code># Monthly website review
+                      </article>
+                      <p class="flow-demo-flows"><a href="/flows/pick-up-a-project/">Pick up a project where you left off</a></p>
+                    </div>
+                    <input class="flow-visually-hidden" type="radio" name="review-task-example" id="review-reuse">
+                    <label for="review-reuse">Run it again</label>
+                    <div class="flow-demo-state">
+                      <article class="flow-demo-chat" aria-label="Your AI assistant">
+                        <h3 class="flow-demo-heading"><span class="flow-demo-icon flow-demo-icon-chat" aria-hidden="true"></span>Your AI assistant</h3>
+                        <p class="flow-demo-message">We run this review every month. Save the steps as a checklist and use it on the August brief.</p>
+                        <p class="flow-demo-reply"><span aria-hidden="true">✧</span><span>After you approved the checklist, I used it with the <a href="sample/design-review/website-review/august-brief.md">August brief</a>. The next step is to collect tester feedback before deciding what to revise.</span></p>
+                      </article>
+                      <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong></p>
+                      <article class="flow-demo-record" aria-label="Sample Solid Pod record">
+                        <div class="flow-demo-heading">
+                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Sample Solid Pod</h3>
+                          <span class="flow-demo-status">Reused</span>
+                        </div>
+                        <p><a href="sample/design-review/website-review/review-checklist.md"><code>workspace/things/website-review/review-checklist.md</code></a></p>
+                        <pre><code># Monthly website review
 
 I run this review each month and decide what ships.
 1. Read the brief and collect fresh tester feedback.
@@ -247,204 +253,362 @@ I run this review each month and decide what ships.
 3. Keep the final brief and the update I sent.
 
 July lesson: test with a first-time visitor. [July review brief](review-brief.md)</code></pre>
-              </article>
-              <p class="flow-demo-flows"><a href="/flows/keep-a-recurring-responsibility-going/">Keep a recurring responsibility going</a> · <a href="/flows/reuse-a-saved-procedure/">Turn a recurring job into a reusable procedure</a></p>
+                      </article>
+                      <p class="flow-demo-flows"><a href="/flows/keep-a-recurring-responsibility-going/">Keep a recurring responsibility going</a> · <a href="/flows/reuse-a-saved-procedure/">Turn a recurring job into a reusable procedure</a></p>
+                    </div>
+                    <p class="flow-demo-caption">Fictional records from a local connector run. Open a file path to see the complete record.</p>
+                  </div>
+                </fieldset>
             </div>
-            <p class="flow-demo-caption">Fictional records from a local connector run. Open a file path to see the complete record.</p>
+            <input class="flow-visually-hidden" type="radio" name="flow-demo-example" id="example-personal">
+            <label for="example-personal"><strong>Personal</strong><span>Family trip to Lyon</span></label>
+            <div class="flow-example-panel">
+                <fieldset class="flow-demo">
+                  <legend class="flow-visually-hidden">Family trip example steps</legend>
+                  <div class="flow-demo-grid">
+                    <input class="flow-visually-hidden" type="radio" name="trip-example" id="trip-gather" checked>
+                    <label for="trip-gather">Gather the details</label>
+                    <div class="flow-demo-state">
+                      <article class="flow-demo-chat" aria-label="Your AI assistant">
+                        <h3 class="flow-demo-heading"><span class="flow-demo-icon flow-demo-icon-chat" aria-hidden="true"></span>Your AI assistant</h3>
+                        <p class="flow-demo-message">Maya gets in at 14:30 and doesn’t want to rush. Keep that part of her message. What’s still unpaid?</p>
+                        <p class="flow-demo-reply"><span aria-hidden="true">✧</span><span>I saved the excerpt after your review. The <a href="sample/family-trip/train-receipt.txt">train receipt</a> is paid. The <a href="sample/family-trip/accommodation-confirmation.txt">accommodation confirmation</a> shows €240 due Friday.</span></p>
+                      </article>
+                      <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong></p>
+                      <article class="flow-demo-record" aria-label="Sample Solid Pod record">
+                        <div class="flow-demo-heading">
+                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Sample Solid Pod</h3>
+                          <span class="flow-demo-status">Saved</span>
+                        </div>
+                        <p><a href="sample/family-trip/maya-message.md"><code>workspace/things/family-trip/maya-message.md</code></a></p>
+                        <pre><code># Maya’s message
+
+I get in at 14:30 on Saturday. Can we meet somewhere I won’t have to rush to?</code></pre>
+                      </article>
+                      <p class="flow-demo-flows"><a href="/flows/save-a-note-or-task/">Turn incoming information into records you can use</a> · <a href="/flows/find-saved-information/">Answer a question from your own records</a></p>
+                    </div>
+                    <input class="flow-visually-hidden" type="radio" name="trip-example" id="trip-plan">
+                    <label for="trip-plan">Make a plan</label>
+                    <div class="flow-demo-state">
+                      <article class="flow-demo-chat" aria-label="Your AI assistant">
+                        <h3 class="flow-demo-heading"><span class="flow-demo-icon flow-demo-icon-chat" aria-hidden="true"></span>Your AI assistant</h3>
+                        <p class="flow-demo-message">Let’s have lunch near the station, then meet Maya at the accommodation. Keep an itinerary and give me a task to pay on Thursday.</p>
+                        <p class="flow-demo-reply"><span aria-hidden="true">✧</span><span>After you approved the plan, I saved the itinerary and the <a href="sample/family-trip/pay-accommodation.ttl">Thursday payment task</a>.</span></p>
+                      </article>
+                      <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong></p>
+                      <article class="flow-demo-record" aria-label="Sample Solid Pod record">
+                        <div class="flow-demo-heading">
+                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Sample Solid Pod</h3>
+                          <span class="flow-demo-status">Saved</span>
+                        </div>
+                        <p><a href="sample/family-trip/itinerary-before.md"><code>workspace/things/family-trip/itinerary.md</code></a></p>
+                        <pre><code># Family trip to Lyon
+
+- Saturday, 17 July: train at 09:10. Arrive in Lyon at 11:35.
+- Lunch near the station, then meet Maya at the accommodation from 15:00.
+- Pay the €240 accommodation balance by Friday, 16 July.</code></pre>
+                      </article>
+                      <p class="flow-demo-flows"><a href="/flows/save-a-note-or-task/">Turn incoming information into records you can use</a></p>
+                    </div>
+                    <input class="flow-visually-hidden" type="radio" name="trip-example" id="trip-adapt">
+                    <label for="trip-adapt">Handle a change</label>
+                    <div class="flow-demo-state">
+                      <article class="flow-demo-chat" aria-label="Another AI assistant">
+                        <h3 class="flow-demo-heading"><span class="flow-demo-icon flow-demo-icon-chat" aria-hidden="true"></span>Another AI assistant</h3>
+                        <p class="flow-demo-message">The 09:10 train is cancelled. Let’s take the 11:40 and keep the original meeting point so Maya won’t have to rush.</p>
+                        <p class="flow-demo-reply"><span aria-hidden="true">✧</span><span>I saved the changes you approved to the same itinerary. The full file records why you kept the meeting point and when to revisit it.</span></p>
+                      </article>
+                      <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong></p>
+                      <article class="flow-demo-record" aria-label="Sample Solid Pod record">
+                        <div class="flow-demo-heading">
+                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Sample Solid Pod</h3>
+                          <span class="flow-demo-status">Updated</span>
+                        </div>
+                        <p><a href="sample/family-trip/itinerary.md"><code>workspace/things/family-trip/itinerary.md</code></a></p>
+                        <pre><code># Family trip to Lyon
+
+- Saturday, 17 July: train at 11:40. Arrive in Lyon at 14:05.
+- Meet at the accommodation from 15:00. Find somewhere to eat after dropping our bags.
+- Pay the €240 accommodation balance by Friday, 16 July.</code></pre>
+                      </article>
+                      <p class="flow-demo-flows"><a href="/flows/remember-a-decision/">Make a decision you can revisit</a> · <a href="/flows/revise-a-document/">Revise a document with its sources and feedback</a></p>
+                    </div>
+                    <input class="flow-visually-hidden" type="radio" name="trip-example" id="trip-share">
+                    <label for="trip-share">Tell the family</label>
+                    <div class="flow-demo-state">
+                      <article class="flow-demo-chat" aria-label="Your AI assistant">
+                        <h3 class="flow-demo-heading"><span class="flow-demo-icon flow-demo-icon-chat" aria-hidden="true"></span>Your AI assistant</h3>
+                        <p class="flow-demo-message">Draft a message for the family using the new train and meeting time.</p>
+                        <p class="flow-demo-reply"><span aria-hidden="true">✧</span><span>Quick trip update! Our tickets work on the 11:40 train. We’ll get to Lyon at 14:05. Meet us at the accommodation from 15:00, then we’ll find somewhere to eat.</span></p>
+                        <p class="flow-demo-message">I sent it and approved saving this copy.</p>
+                      </article>
+                      <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong></p>
+                      <article class="flow-demo-record" aria-label="Sample Solid Pod record">
+                        <div class="flow-demo-heading">
+                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Sample Solid Pod</h3>
+                          <span class="flow-demo-status">Saved</span>
+                        </div>
+                        <p><a href="sample/family-trip/family-update.md"><code>workspace/things/family-trip/family-update.md</code></a></p>
+                        <pre><code># Update sent to the family
+
+Sent by the trip organiser to the family group on Wednesday, 14 July 2027.
+
+Quick trip update! Our tickets work on the 11:40 train. We’ll get to Lyon at 14:05. Meet us at the accommodation from 15:00, then we’ll find somewhere to eat.
+
+[Revised itinerary](itinerary.md)</code></pre>
+                      </article>
+                      <p class="flow-demo-flows"><a href="/flows/prepare-an-update-from-shared-notes/">Prepare an update people can act on</a></p>
+                    </div>
+                    <input class="flow-visually-hidden" type="radio" name="trip-example" id="trip-continue">
+                    <label for="trip-continue">Pick it up</label>
+                    <div class="flow-demo-state">
+                      <article class="flow-demo-chat" aria-label="Another AI assistant">
+                        <h3 class="flow-demo-heading"><span class="flow-demo-icon flow-demo-icon-chat" aria-hidden="true"></span>Another AI assistant</h3>
+                        <p class="flow-demo-message">I’m in a new chat. What did we tell everyone about Saturday?</p>
+                        <p class="flow-demo-reply"><span aria-hidden="true">✧</span><span>The saved <a href="sample/family-trip/family-update.md">family update</a> says to meet at the accommodation from 15:00. The <a href="sample/family-trip/itinerary.md">itinerary</a> has the revised train and why you changed the plan.</span></p>
+                      </article>
+                      <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong></p>
+                      <article class="flow-demo-record" aria-label="Sample Solid Pod record">
+                        <div class="flow-demo-heading">
+                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Sample Solid Pod</h3>
+                          <span class="flow-demo-status">Retrieved</span>
+                        </div>
+                        <p><a href="sample/family-trip/family-update.md"><code>workspace/things/family-trip/family-update.md</code></a></p>
+                        <pre><code># Update sent to the family
+
+Sent by the trip organiser to the family group on Wednesday, 14 July 2027.
+
+Quick trip update! Our tickets work on the 11:40 train. We’ll get to Lyon at 14:05. Meet us at the accommodation from 15:00, then we’ll find somewhere to eat.
+
+[Revised itinerary](itinerary.md)</code></pre>
+                      </article>
+                      <p class="flow-demo-flows"><a href="/flows/pick-up-a-project/">Pick up a project where you left off</a></p>
+                    </div>
+                    <input class="flow-visually-hidden" type="radio" name="trip-example" id="trip-reuse">
+                    <label for="trip-reuse">Use it again</label>
+                    <div class="flow-demo-state">
+                      <article class="flow-demo-chat" aria-label="Your AI assistant">
+                        <h3 class="flow-demo-heading"><span class="flow-demo-icon flow-demo-icon-chat" aria-hidden="true"></span>Your AI assistant</h3>
+                        <p class="flow-demo-message">Use my family weekends checklist with the new Annecy confirmation. What should I sort out first?</p>
+                        <p class="flow-demo-reply"><span aria-hidden="true">✧</span><span>The <a href="sample/family-weekends/annecy-booking.txt">confirmation</a> gives the payment deadline and check-in time. The checklist also calls for a place to leave bags, so ask the host before agreeing where to meet.</span></p>
+                      </article>
+                      <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong></p>
+                      <article class="flow-demo-record" aria-label="Sample Solid Pod record">
+                        <div class="flow-demo-heading">
+                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Sample Solid Pod</h3>
+                          <span class="flow-demo-status">Reused</span>
+                        </div>
+                        <p><a href="sample/family-weekends/organising-family-weekends.md"><code>workspace/things/family-weekends/organising-family-weekends.md</code></a></p>
+                        <pre><code># Organising family weekends
+
+I organise our family weekends. Start a trip folder when we book somewhere. On the evening before travelling, check what’s still open. I decide what to book and send.
+
+1. Keep confirmations and relevant messages. Note when people can arrive, what is unpaid and who is handling it.
+2. Recheck the latest train notice, payment deadlines, where to put bags and the meeting point. If a change affects everyone, show me the options so I can check with the family.
+3. Keep the current itinerary and a copy of the update we sent, so anyone taking over can pick up from there.</code></pre>
+                      </article>
+                      <p class="flow-demo-flows"><a href="/flows/keep-a-recurring-responsibility-going/">Keep a recurring responsibility going</a> · <a href="/flows/reuse-a-saved-procedure/">Turn a recurring job into a reusable procedure</a></p>
+                    </div>
+                    <p class="flow-demo-caption">Fictional records from a local connector run. Open a file path to see the complete record.</p>
+                  </div>
+                </fieldset>
+              <details class="flow-disclosures flow-demo-walkthrough" id="trip-walkthrough">
+                <summary>Play or read the full trip story</summary>
+                <section id="sample" aria-labelledby="sample-heading">
+                  <h2 id="sample-heading">See how it fits together</h2>
+                  <p>Follow a family trip from the first plan to the next weekend away. This scripted example uses fictional records from a local connector run.</p>
+                  <div class="flow-grid flow-columns-aside">
+                    <article class="flow-panel">
+                      <h3>A family trip to Lyon</h3>
+                      <nav class="flow-step-nav" aria-label="Walkthrough chapters">
+                        <a class="flow-button flow-button-secondary" href="#chapter-plan" data-chapter="plan">Make a plan</a>
+                        <a class="flow-button flow-button-secondary" href="#chapter-adapt" data-chapter="adapt">Handle a change</a>
+                        <a class="flow-button flow-button-secondary" href="#chapter-reuse" data-chapter="reuse">Use it again</a>
+                      </nav>
+                      <div class="flow-link-row flow-panel-actions" data-player-controls hidden>
+                        <button type="button" class="flow-button flow-button-primary" data-conversation-action="toggle">Play story</button>
+                        <button type="button" class="flow-link-button" data-conversation-action="read">Read story</button>
+                        <a href="#sample-pod" data-conversation-action="peek">Pod records</a>
+                      </div>
+                      <ol class="flow-conversation" aria-label="Sample conversation" aria-live="polite" tabindex="0">
+                        <li data-turn data-speaker="person" id="chapter-plan" data-chapter-start="plan">
+                          <strong>You</strong>
+                          <p>We’re taking the train to Lyon for the weekend. Maya says she’ll get in at 14:30 and doesn’t want to rush. Keep that part of her message. What’s already sorted?</p>
+                        </li>
+                        <li data-turn data-delay="1200">
+                          <strong>Your assistant</strong>
+                          <p>The <a href="#sample-train" data-show-record>train is paid</a> and gets in at 11:35. The <a href="#sample-booking" data-show-record>accommodation confirmation</a> says check-in opens at 15:00 and the €240 balance is due Friday. Maya has time to meet you there.</p>
+                        </li>
+                        <li data-turn data-speaker="person" data-delay="2400">
+                          <strong>You</strong>
+                          <p>Let’s have lunch near the station, then meet Maya at the accommodation. Keep one itinerary for the family and give me a task to pay on Thursday.</p>
+                        </li>
+                        <li data-turn data-delay="2100">
+                          <strong>Your assistant</strong>
+                          <p>I’d save the useful part of Maya’s message, link it and the bookings from the itinerary, and add a €240 payment task for Thursday at 18:00.</p>
+                        </li>
+                        <li data-turn data-speaker="person" data-delay="1900">
+                          <strong>You</strong>
+                          <p>Those look right. Save them.</p>
+                        </li>
+                        <li data-turn data-reveals="saved" data-delay="950">
+                          <strong>Your assistant</strong>
+                          <p>Saved <a href="#sample-message" data-show-record>Maya’s message</a>, <a href="#sample-itinerary" data-show-record>the itinerary</a>, and <a href="#sample-task" data-show-record>your payment task</a>.</p>
+                        </li>
+                        <li data-turn data-break id="chapter-adapt" data-chapter-start="adapt" data-delay="1600">
+                          <strong>Wednesday · the train is cancelled</strong>
+                        </li>
+                        <li data-turn data-speaker="person" data-reveals="notice" data-delay="1200">
+                          <strong>You</strong>
+                          <p>I’ve added the cancellation notice to the trip folder. I’m in a new chat. Can we still use our plan?</p>
+                        </li>
+                        <li data-turn data-delay="1800">
+                          <strong>Another compatible assistant</strong>
+                          <p>I found <a href="#sample-itinerary" data-show-record>your itinerary</a>. The <a href="#sample-notice" data-show-record>notice</a> says you can take the 11:40 on the same tickets and arrive at 14:05. Rebooking could give you more time for lunch. The later train still lets you meet Maya at 15:00. Your Thursday payment task is open.</p>
+                        </li>
+                        <li data-turn data-speaker="person" data-delay="2900">
+                          <strong>You</strong>
+                          <p>We’ll take the later train and keep the meeting point so Maya won’t have to rush. If we’re getting in after 15:00, we’ll agree a new time. Can you update the itinerary and draft a message?</p>
+                        </li>
+                        <li data-turn data-delay="2500">
+                          <strong>Another compatible assistant</strong>
+                          <p>I’d change the train to 11:40, move lunch until after check-in, and keep the booking and payment deadline. I’ll add why you chose the later train and when to revisit the plan.</p>
+                        </li>
+                        <li data-turn data-speaker="person" data-delay="1900">
+                          <strong>You</strong>
+                          <p>Yes, save the revision.</p>
+                        </li>
+                        <li data-turn data-reveals="revised" data-delay="1100">
+                          <strong>Another compatible assistant</strong>
+                          <p><a href="#sample-itinerary" data-show-record>Same itinerary, new plan.</a> Here’s the message you can send:</p>
+                          <p><q>Quick trip update! Our tickets work on the 11:40 train. We’ll get to Lyon at 14:05. Meet us at the accommodation from 15:00, then we’ll find somewhere to eat.</q></p>
+                        </li>
+                        <li data-turn data-speaker="person" data-delay="3100">
+                          <strong>You</strong>
+                          <p>I’ve sent that to the family group. Please keep a copy with the trip.</p>
+                        </li>
+                        <li data-turn data-reveals="sent" data-delay="1150">
+                          <strong>Another compatible assistant</strong>
+                          <p>Saved <a href="#sample-update" data-show-record>the message you sent</a> with the date, audience, and revised itinerary.</p>
+                        </li>
+                        <li data-turn data-break id="chapter-reuse" data-chapter-start="reuse" data-delay="1700">
+                          <strong>After Lyon · make the next trip easier</strong>
+                        </li>
+                        <li data-turn data-speaker="person" data-delay="1200">
+                          <strong>You</strong>
+                          <p>I organise these weekends every few months. Keeping one meeting point helped. Can we keep a short brief for next time?</p>
+                        </li>
+                        <li data-turn data-delay="1800">
+                          <strong>Your assistant</strong>
+                          <p>Start a trip folder when you book. The evening before travel, check train notices, unpaid balances, and where people can meet and put their bags. If a change affects everyone, bring the options back to you to agree with the family.</p>
+                        </li>
+                        <li data-turn data-speaker="person" data-delay="2850">
+                          <strong>You</strong>
+                          <p>Save that. Add a step to keep the update we actually send, so someone else can take over if I’m busy.</p>
+                        </li>
+                        <li data-turn data-reveals="brief" data-delay="1550">
+                          <strong>Your assistant</strong>
+                          <p>Saved <a href="#sample-brief" data-show-record>your family weekends brief</a> with the checklist and what you learned in Lyon.</p>
+                        </li>
+                        <li data-turn data-break data-delay="1500">
+                          <strong>October · a weekend in Annecy</strong>
+                        </li>
+                        <li data-turn data-speaker="person" data-reveals="next" data-delay="1200">
+                          <strong>You</strong>
+                          <p>I’ve added the Annecy confirmation. Use my family weekends checklist. What should I sort out first?</p>
+                        </li>
+                        <li data-turn data-delay="1800">
+                          <strong>Your assistant</strong>
+                          <p>The <a href="#sample-annecy" data-show-record>confirmation</a> says €180 is due Friday and check-in starts at 16:00. Your <a href="#sample-brief" data-show-record>checklist</a> also calls for a place to leave bags, and the booking doesn’t say. Ask the host about bag drop before you agree where to meet.</p>
+                        </li>
+                      </ol>
+                      <p role="status" data-conversation-status></p>
+                    </article>
+                    <div>
+                      <details class="flow-panel flow-disclosures" id="sample-pod">
+                        <summary>Inside the sample Pod</summary>
+                        <p>Open the source files and see what the traveller saved.</p>
+                        <h3>Family trip to Lyon</h3>
+                        <p><code>workspace/things/family-trip/</code></p>
+                        <details id="sample-booking">
+                          <summary>Accommodation confirmation</summary>
+                          <p>Deposit received. €240 due Friday, 16 July. Check-in from 15:00 on Saturday.</p>
+                          <a href="sample/family-trip/accommodation-confirmation.txt">Open the source file</a>
+                        </details>
+                        <details id="sample-train">
+                          <summary>Train receipt</summary>
+                          <p>€168 paid. Saturday train departs at 09:10 and arrives in Lyon at 11:35.</p>
+                          <a href="sample/family-trip/train-receipt.txt">Open the source file</a>
+                        </details>
+                        <details id="sample-message" data-record="saved">
+                          <summary>Maya’s message</summary>
+                          <p>Arriving at 14:30 on Saturday. Choose somewhere she won’t have to rush to.</p>
+                          <a href="sample/family-trip/maya-message.md">Open the saved excerpt</a>
+                        </details>
+                        <details id="sample-itinerary" data-record="saved">
+                          <summary>Itinerary</summary>
+                          <p><code>itinerary.md</code></p>
+                          <div data-record="saved" data-replaced-by="revised">
+                            <p>09:10 train, lunch near the station, then meet at the accommodation from 15:00.</p>
+                            <a href="sample/family-trip/itinerary-before.md">Open the first itinerary</a>
+                          </div>
+                          <div data-record="revised">
+                            <p>11:40 train, meet at the accommodation from 15:00, then find somewhere to eat.</p>
+                            <p>The later train keeps the booking and gives Maya time. If arrival slips past 15:00, agree on a new time.</p>
+                            <div class="flow-link-row">
+                              <a href="sample/family-trip/itinerary.md">Open the revised itinerary</a>
+                              <a href="sample/family-trip/itinerary-before.md">See the first version</a>
+                            </div>
+                          </div>
+                        </details>
+                        <details id="sample-task" data-record="saved">
+                          <summary>Pay the €240 accommodation balance</summary>
+                          <p><code>pay-accommodation.ttl</code></p>
+                          <dl class="flow-facts">
+                            <div><dt>Record type</dt><dd>Task</dd></div>
+                            <div><dt>Due</dt><dd>Thursday, 15 July at 18:00 (Lyon time)</dd></div>
+                            <div><dt>Status</dt><dd>Inbox</dd></div>
+                            <div><dt>Source</dt><dd><a href="#sample-booking" data-show-record>Accommodation confirmation</a></dd></div>
+                          </dl>
+                          <details data-sample-source>
+                            <summary>Underlying Turtle</summary>
+                            <pre class="flow-code" hidden><code></code></pre>
+                            <a href="sample/family-trip/pay-accommodation.ttl">Open the saved Turtle file</a>
+                          </details>
+                        </details>
+                        <details id="sample-notice" data-record="notice">
+                          <summary>Train change notice</summary>
+                          <p>09:10 cancelled. Your tickets work on the 11:40, arriving in Lyon at 14:05.</p>
+                          <a href="sample/family-trip/train-change.txt">Open the source file</a>
+                        </details>
+                        <details id="sample-update" data-record="sent">
+                          <summary>Update sent to the family</summary>
+                          <p>Sent to the family group on Wednesday, 14 July. Meet at the accommodation from 15:00.</p>
+                          <a href="sample/family-trip/family-update.md">Open the saved message</a>
+                        </details>
+                        <section data-record="brief" aria-labelledby="sample-weekends-heading">
+                          <h3 id="sample-weekends-heading">Family weekends</h3>
+                          <p><code>workspace/things/family-weekends/</code></p>
+                          <details id="sample-brief">
+                            <summary>Organising family weekends</summary>
+                            <p>Your standing brief. Start at booking, check what’s open the evening before travel, and keep the latest itinerary and message.</p>
+                            <a href="sample/family-weekends/organising-family-weekends.md">Open the brief and checklist</a>
+                          </details>
+                          <details id="sample-annecy" data-record="next">
+                            <summary>Annecy accommodation confirmation</summary>
+                            <p>€180 due Friday, 8 October. Check-in from 16:00 on Saturday. Bag drop is unconfirmed.</p>
+                            <a href="sample/family-weekends/annecy-booking.txt">Open the source file</a>
+                          </details>
+                        </section>
+                        <p><a href="#sample">Back to the walkthrough</a></p>
+                      </details>
+                    </div>
+                  </div>
+                </section>
+              </details>
+            </div>
           </div>
         </fieldset>
-      </section>
-
-      <section id="sample" aria-labelledby="sample-heading">
-        <h2 id="sample-heading">See how it fits together</h2>
-        <p>Follow a family trip from the first plan to the next weekend away. This scripted example uses fictional records from a local connector run.</p>
-        <div class="flow-grid flow-columns-aside">
-          <article class="flow-panel">
-            <h3>A family trip to Lyon</h3>
-            <nav class="flow-step-nav" aria-label="Walkthrough chapters">
-              <a class="flow-button flow-button-secondary" href="#chapter-plan" data-chapter="plan">Make a plan</a>
-              <a class="flow-button flow-button-secondary" href="#chapter-adapt" data-chapter="adapt">Handle a change</a>
-              <a class="flow-button flow-button-secondary" href="#chapter-reuse" data-chapter="reuse">Use it again</a>
-            </nav>
-            <div class="flow-link-row flow-panel-actions" data-player-controls hidden>
-              <button type="button" class="flow-button flow-button-primary" data-conversation-action="toggle">Play story</button>
-              <button type="button" class="flow-link-button" data-conversation-action="read">Read story</button>
-              <a href="#sample-pod" data-conversation-action="peek">Pod records</a>
-            </div>
-            <ol class="flow-conversation" aria-label="Sample conversation" aria-live="polite" tabindex="0">
-              <li data-turn data-speaker="person" id="chapter-plan" data-chapter-start="plan">
-                <strong>You</strong>
-                <p>We’re taking the train to Lyon for the weekend. Maya says she’ll get in at 14:30 and doesn’t want to rush. Keep that part of her message. What’s already sorted?</p>
-              </li>
-              <li data-turn data-delay="1200">
-                <strong>Your assistant</strong>
-                <p>The <a href="#sample-train" data-show-record>train is paid</a> and gets in at 11:35. The <a href="#sample-booking" data-show-record>accommodation confirmation</a> says check-in opens at 15:00 and the €240 balance is due Friday. Maya has time to meet you there.</p>
-              </li>
-              <li data-turn data-speaker="person" data-delay="2400">
-                <strong>You</strong>
-                <p>Let’s have lunch near the station, then meet Maya at the accommodation. Keep one itinerary for the family and give me a task to pay on Thursday.</p>
-              </li>
-              <li data-turn data-delay="2100">
-                <strong>Your assistant</strong>
-                <p>I’d save the useful part of Maya’s message, link it and the bookings from the itinerary, and add a €240 payment task for Thursday at 18:00.</p>
-              </li>
-              <li data-turn data-speaker="person" data-delay="1900">
-                <strong>You</strong>
-                <p>Those look right. Save them.</p>
-              </li>
-              <li data-turn data-reveals="saved" data-delay="950">
-                <strong>Your assistant</strong>
-                <p>Saved <a href="#sample-message" data-show-record>Maya’s message</a>, <a href="#sample-itinerary" data-show-record>the itinerary</a>, and <a href="#sample-task" data-show-record>your payment task</a>.</p>
-              </li>
-              <li data-turn data-break id="chapter-adapt" data-chapter-start="adapt" data-delay="1600">
-                <strong>Wednesday · the train is cancelled</strong>
-              </li>
-              <li data-turn data-speaker="person" data-reveals="notice" data-delay="1200">
-                <strong>You</strong>
-                <p>I’ve added the cancellation notice to the trip folder. I’m in a new chat. Can we still use our plan?</p>
-              </li>
-              <li data-turn data-delay="1800">
-                <strong>Another compatible assistant</strong>
-                <p>I found <a href="#sample-itinerary" data-show-record>your itinerary</a>. The <a href="#sample-notice" data-show-record>notice</a> says you can take the 11:40 on the same tickets and arrive at 14:05. Rebooking could give you more time for lunch. The later train still lets you meet Maya at 15:00. Your Thursday payment task is open.</p>
-              </li>
-              <li data-turn data-speaker="person" data-delay="2900">
-                <strong>You</strong>
-                <p>We’ll take the later train and keep the meeting point so Maya won’t have to rush. If we’re getting in after 15:00, we’ll agree a new time. Can you update the itinerary and draft a message?</p>
-              </li>
-              <li data-turn data-delay="2500">
-                <strong>Another compatible assistant</strong>
-                <p>I’d change the train to 11:40, move lunch until after check-in, and keep the booking and payment deadline. I’ll add why you chose the later train and when to revisit the plan.</p>
-              </li>
-              <li data-turn data-speaker="person" data-delay="1900">
-                <strong>You</strong>
-                <p>Yes, save the revision.</p>
-              </li>
-              <li data-turn data-reveals="revised" data-delay="1100">
-                <strong>Another compatible assistant</strong>
-                <p><a href="#sample-itinerary" data-show-record>Same itinerary, new plan.</a> Here’s the message you can send:</p>
-                <p><q>Quick trip update! Our tickets work on the 11:40 train. We’ll get to Lyon at 14:05. Meet us at the accommodation from 15:00, then we’ll find somewhere to eat.</q></p>
-              </li>
-              <li data-turn data-speaker="person" data-delay="3100">
-                <strong>You</strong>
-                <p>I’ve sent that to the family group. Please keep a copy with the trip.</p>
-              </li>
-              <li data-turn data-reveals="sent" data-delay="1150">
-                <strong>Another compatible assistant</strong>
-                <p>Saved <a href="#sample-update" data-show-record>the message you sent</a> with the date, audience, and revised itinerary.</p>
-              </li>
-              <li data-turn data-break id="chapter-reuse" data-chapter-start="reuse" data-delay="1700">
-                <strong>After Lyon · make the next trip easier</strong>
-              </li>
-              <li data-turn data-speaker="person" data-delay="1200">
-                <strong>You</strong>
-                <p>I organise these weekends every few months. Keeping one meeting point helped. Can we keep a short brief for next time?</p>
-              </li>
-              <li data-turn data-delay="1800">
-                <strong>Your assistant</strong>
-                <p>Start a trip folder when you book. The evening before travel, check train notices, unpaid balances, and where people can meet and put their bags. If a change affects everyone, bring the options back to you to agree with the family.</p>
-              </li>
-              <li data-turn data-speaker="person" data-delay="2850">
-                <strong>You</strong>
-                <p>Save that. Add a step to keep the update we actually send, so someone else can take over if I’m busy.</p>
-              </li>
-              <li data-turn data-reveals="brief" data-delay="1550">
-                <strong>Your assistant</strong>
-                <p>Saved <a href="#sample-brief" data-show-record>your family weekends brief</a> with the checklist and what you learned in Lyon.</p>
-              </li>
-              <li data-turn data-break data-delay="1500">
-                <strong>October · a weekend in Annecy</strong>
-              </li>
-              <li data-turn data-speaker="person" data-reveals="next" data-delay="1200">
-                <strong>You</strong>
-                <p>I’ve added the Annecy confirmation. Use my family weekends checklist. What should I sort out first?</p>
-              </li>
-              <li data-turn data-delay="1800">
-                <strong>Your assistant</strong>
-                <p>The <a href="#sample-annecy" data-show-record>confirmation</a> says €180 is due Friday and check-in starts at 16:00. Your <a href="#sample-brief" data-show-record>checklist</a> also calls for a place to leave bags, and the booking doesn’t say. Ask the host about bag drop before you agree where to meet.</p>
-              </li>
-            </ol>
-            <p role="status" data-conversation-status></p>
-          </article>
-          <div>
-            <details class="flow-panel flow-disclosures" id="sample-pod">
-              <summary>Inside the sample Pod</summary>
-              <p>Open the source files and see what the traveller saved.</p>
-              <h3>Family trip to Lyon</h3>
-              <p><code>workspace/things/family-trip/</code></p>
-              <details id="sample-booking">
-                <summary>Accommodation confirmation</summary>
-                <p>Deposit received. €240 due Friday, 16 July. Check-in from 15:00 on Saturday.</p>
-                <a href="sample/family-trip/accommodation-confirmation.txt">Open the source file</a>
-              </details>
-              <details id="sample-train">
-                <summary>Train receipt</summary>
-                <p>€168 paid. Saturday train departs at 09:10 and arrives in Lyon at 11:35.</p>
-                <a href="sample/family-trip/train-receipt.txt">Open the source file</a>
-              </details>
-              <details id="sample-message" data-record="saved">
-                <summary>Maya’s message</summary>
-                <p>Arriving at 14:30 on Saturday. Choose somewhere she won’t have to rush to.</p>
-                <a href="sample/family-trip/maya-message.md">Open the saved excerpt</a>
-              </details>
-              <details id="sample-itinerary" data-record="saved">
-                <summary>Itinerary</summary>
-                <p><code>itinerary.md</code></p>
-                <div data-record="saved" data-replaced-by="revised">
-                  <p>09:10 train, lunch near the station, then meet at the accommodation from 15:00.</p>
-                  <a href="sample/family-trip/itinerary-before.md">Open the first itinerary</a>
-                </div>
-                <div data-record="revised">
-                  <p>11:40 train, meet at the accommodation from 15:00, then find somewhere to eat.</p>
-                  <p>The later train keeps the booking and gives Maya time. If arrival slips past 15:00, agree on a new time.</p>
-                  <div class="flow-link-row">
-                    <a href="sample/family-trip/itinerary.md">Open the revised itinerary</a>
-                    <a href="sample/family-trip/itinerary-before.md">See the first version</a>
-                  </div>
-                </div>
-              </details>
-              <details id="sample-task" data-record="saved">
-                <summary>Pay the €240 accommodation balance</summary>
-                <p><code>pay-accommodation.ttl</code></p>
-                <dl class="flow-facts">
-                  <div><dt>Record type</dt><dd>Task</dd></div>
-                  <div><dt>Due</dt><dd>Thursday, 15 July at 18:00 (Lyon time)</dd></div>
-                  <div><dt>Status</dt><dd>Inbox</dd></div>
-                  <div><dt>Source</dt><dd><a href="#sample-booking" data-show-record>Accommodation confirmation</a></dd></div>
-                </dl>
-                <details data-sample-source>
-                  <summary>Underlying Turtle</summary>
-                  <pre class="flow-code" hidden><code></code></pre>
-                  <a href="sample/family-trip/pay-accommodation.ttl">Open the saved Turtle file</a>
-                </details>
-              </details>
-              <details id="sample-notice" data-record="notice">
-                <summary>Train change notice</summary>
-                <p>09:10 cancelled. Your tickets work on the 11:40, arriving in Lyon at 14:05.</p>
-                <a href="sample/family-trip/train-change.txt">Open the source file</a>
-              </details>
-              <details id="sample-update" data-record="sent">
-                <summary>Update sent to the family</summary>
-                <p>Sent to the family group on Wednesday, 14 July. Meet at the accommodation from 15:00.</p>
-                <a href="sample/family-trip/family-update.md">Open the saved message</a>
-              </details>
-              <section data-record="brief" aria-labelledby="sample-weekends-heading">
-                <h3 id="sample-weekends-heading">Family weekends</h3>
-                <p><code>workspace/things/family-weekends/</code></p>
-                <details id="sample-brief">
-                  <summary>Organising family weekends</summary>
-                  <p>Your standing brief. Start at booking, check what’s open the evening before travel, and keep the latest itinerary and message.</p>
-                  <a href="sample/family-weekends/organising-family-weekends.md">Open the brief and checklist</a>
-                </details>
-                <details id="sample-annecy" data-record="next">
-                  <summary>Annecy accommodation confirmation</summary>
-                  <p>€180 due Friday, 8 October. Check-in from 16:00 on Saturday. Bag drop is unconfirmed.</p>
-                  <a href="sample/family-weekends/annecy-booking.txt">Open the source file</a>
-                </details>
-              </section>
-              <p><a href="#sample">Back to the walkthrough</a></p>
-            </details>
-          </div>
-        </div>
       </section>
 
       <section id="connect" aria-labelledby="launch-heading">

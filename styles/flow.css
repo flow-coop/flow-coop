@@ -261,6 +261,58 @@ ul {
   white-space: nowrap;
 }
 
+.flow-example-picker {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.flow-example-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.7rem;
+}
+
+.flow-example-grid > label {
+  grid-row: 1;
+  display: grid;
+  gap: 0.15rem;
+  padding: 0.65rem 0.8rem;
+  border: 1px solid var(--flow-border);
+  border-radius: 8px;
+  cursor: pointer;
+  line-height: 1.3;
+}
+
+.flow-example-grid > label span {
+  color: var(--flow-muted);
+  font-size: 0.85rem;
+}
+
+.flow-example-grid > input:checked + label {
+  border-color: var(--flow-accent-strong);
+  background: var(--flow-surface-raised);
+}
+
+.flow-example-grid > input:focus-visible + label {
+  outline: 2px solid var(--flow-accent-strong);
+  outline-offset: 3px;
+}
+
+.flow-example-panel {
+  display: none;
+  grid-column: 1 / -1;
+}
+
+.flow-example-grid > input:checked + label + .flow-example-panel {
+  display: block;
+}
+
+.flow-demo-walkthrough {
+  margin-block-start: 1rem;
+  border-block-start: 1px solid var(--flow-border);
+}
+
 .flow-demo {
   margin: 0;
   padding: clamp(0.7rem, 3vw, 1.65rem);
