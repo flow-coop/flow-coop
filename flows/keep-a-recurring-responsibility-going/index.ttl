@@ -1,0 +1,12 @@
+@prefix schema: <https://schema.org/> .
+
+<#it> schema:name "Keep a recurring responsibility going" ;
+    schema:description "Give ongoing work a place to live with its brief, records, and decisions so the next cycle can build on what happened last time." ;
+    schema:mainEntityOfPage <./> ;
+    schema:creativeWorkStatus "draft" ;
+    schema:isPartOf </topics/personal_knowledge/index.ttl#it> ;
+    schema:mentions </flows/find-saved-information/index.ttl#it>,
+                    </flows/reuse-a-saved-procedure/index.ttl#it>,
+                    </flows/remember-a-decision/index.ttl#it>,
+                    </flows/pick-up-a-project/index.ttl#it>,
+                    </topics/task_management/index.ttl#it> .

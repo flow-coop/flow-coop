@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Pick up a project where you left off</title>
+    <meta charset="UTF-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; connect-src 'self' https:; img-src 'self' data: https:; font-src 'self' data: https:; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    <link rel="stylesheet" href="/styles/flow.css" />
+    <script type="module" src="/components/load.js"></script>
+  </head>
+  <body>
+    <flow-page>
+      <header>
+        <h1><pos-label></pos-label></h1>
+        <p><pos-description></pos-description></p>
+      </header>
+
+      <section>
+        <h2>Why?</h2>
+        <p>
+          When a project pauses or changes hands, the work includes all the
+          decisions and loose ends that led to the latest file. Keeping a
+          checkpoint with the project makes it easier to recover that context
+          and decide what matters now.
+        </p>
+      </section>
+
+      <section>
+        <h2>Example</h2>
+        <p>
+          You return to an article after a few weeks. Open the current draft
+          with the outline you agreed on, the source you still need to check,
+          and a collaborator’s edits since you paused. Find the next
+          unresolved question and decide whether the original plan still fits.
+        </p>
+        <p>
+          Leave a new checkpoint with what changed, who is waiting for you,
+          and what to do next. You can open it later or give a collaborator or
+          compatible tool the same starting point.
+        </p>
+      </section>
+
+      <import-html src="/templates/related-pages.html"></import-html>
+    </flow-page>
+  </body>
+</html>
