@@ -508,6 +508,66 @@ For Annecy, the <strong>€180 is due Friday, 8 October 2027</strong>. Check the
                   <p class="flow-demo-caption">These conversations ran on a Solid Pod with fictional data. RDF descriptions are current Pod readbacks. The connected RDF examples show how the story’s facts can be linked. Pod addresses are anonymised.</p>
                 </div>
               </fieldset>
+              <details class="flow-disclosures flow-demo-walkthrough" id="sample" data-example-story="personal">
+                <summary>Read or play the full personal conversation</summary>
+                <div class="flow-link-row flow-panel-actions" data-story-controls hidden>
+                  <button type="button" class="flow-button flow-button-primary" data-story-play>Play conversation</button>
+                  <button type="button" class="flow-link-button" data-story-read>Read conversation</button>
+                </div>
+                <ol class="flow-conversation" aria-label="Family weekend in Lyon conversation" tabindex="0">
+                  <li data-speaker="person"><strong>You</strong><p>I’m organising a family weekend in Lyon for Saturday, 17 July 2027. Here’s what I want to keep. Train receipt: “09:10 departure, 11:35 arrival in Lyon. €168 paid in full.” Accommodation confirmation: “Deposit received. €240 still due Friday, 16 July. Check-in from 15:00 on Saturday.” Maya’s message: “I get in at 14:30 on Saturday. Can we meet somewhere I won’t have to rush to?” Save those details and show me what’s paid, what I still owe, and when Maya could comfortably join us.</p></li>
+<li><strong>Your AI assistant</strong><p>I saved the train receipt, accommodation confirmation, and Maya’s message in Cairn for the Lyon weekend on <strong>Saturday, 17 July 2027</strong>.
+
+- <strong>Paid</strong> — The €168 train fare is paid in full, and the accommodation deposit was received. The train departs at 09:10 and arrives in Lyon at 11:35.
+- <strong>Still due</strong> — The €240 accommodation balance is due <strong>Friday, 16 July</strong>. Check-in opens at 15:00 on Saturday.
+- <strong>Meeting Maya</strong> — I’d suggest <strong>15:30 on Saturday</strong> at a café near where she arrives. That gives her an hour after her 14:30 arrival.</p></li>
+<li data-break><strong>Saved three sources via Flow MCP</strong><p><a href="sample/real-run/personal/01/lyon-accommodation-confirmation.md">lyon-accommodation-confirmation.md</a></p></li>
+<li data-speaker="person"><strong>You</strong><p>We’ll eat near the station, then meet Maya at the accommodation from 15:00. Put that in one itinerary with the train and booking details. Give me a task to pay the €240 balance on Thursday, 15 July at 18:00 Lyon time. Keep that reminder separate from the provider’s Friday deadline.</p></li>
+<li><strong>Your AI assistant</strong><p>I saved the <a href="sample/real-run/personal/02/lyon-weekend-itinerary.md">Lyon weekend itinerary</a> for <strong>Saturday, 17 July 2027</strong>, with the itinerary times treated as Lyon local time.
+
+- <strong>09:10</strong> — Train departs.
+- <strong>11:35</strong> — Arrive in Lyon, then have lunch near the station.
+- <strong>14:30</strong> — Maya arrives.
+- <strong>From 15:00</strong> — Check in and meet Maya at the accommodation.
+
+The €168 train fare is paid in full, and the accommodation deposit was received. The <strong>€240 balance is due to the provider Friday, 16 July</strong>.
+
+I created a separate Cairn task to <strong>pay the €240 balance on Thursday, 15 July at 18:00 Lyon time</strong>.</p></li>
+<li data-break id="chapter-plan"><strong>Saved itinerary and payment task via Flow MCP</strong><p><a href="sample/real-run/personal/02/lyon-weekend-itinerary.md">lyon-weekend-itinerary.md</a></p></li>
+<li data-speaker="person"><strong>You</strong><p>New train notice: “The 09:10 on 17 July is cancelled. Your existing tickets are accepted on the 11:40, arriving in Lyon at 14:05. No extra fare.” Keep the notice and tell me which parts of our plan still work.</p></li>
+<li><strong>Your AI assistant</strong><p>I saved the <a href="sample/real-run/personal/03/lyon-train-cancellation-notice.md">train notice</a>. The <strong>09:10 on Saturday, 17 July is cancelled</strong>. Your existing tickets cover the <strong>11:40</strong>, which arrives in Lyon at <strong>14:05</strong>, with no extra fare.
+
+- <strong>Meeting Maya from 15:00 can still work.</strong> Check-in opens then, and Maya arrives at 14:30. You’ll have 55 minutes from your arrival to get to the accommodation, and she’ll have 30 minutes.
+- <strong>Lunch near the station is tighter.</strong> A quick bite or takeaway could fit if the trip to the accommodation is short. A sit-down lunch could make the 15:00 meetup rushed.
+- <strong>The €240 accommodation balance is still due Friday, 16 July.</strong>
+
+Would you like to keep lunch near the station as a quick stop, or move it until after you meet Maya?</p></li>
+<li data-speaker="person"><strong>You</strong><p>Let’s take the 11:40 and keep the accommodation as the meeting point. Drop lunch near the station. Note why we chose this and that we’ll agree a new meeting time if we arrive after 15:00. Update the same itinerary.</p></li>
+<li><strong>Your AI assistant</strong><p>I updated the <a href="sample/real-run/personal/03/lyon-weekend-itinerary.md">Lyon weekend itinerary</a>. On Saturday, 17 July, you’ll take the <strong>11:40</strong> train, arrive in Lyon at <strong>14:05</strong>, and go straight to the accommodation to check in and meet Maya from <strong>15:00</strong>.
+
+I recorded why you chose this plan. The 09:10 was cancelled, your existing tickets cover the 11:40 at no extra fare, and dropping lunch near the station gives you up to 55 minutes to reach the accommodation.
+
+If you arrive after <strong>15:00</strong>, you’ll agree on a new meeting time with Maya at the accommodation.</p></li>
+<li data-break id="chapter-adapt"><strong>Notice saved and itinerary revised via Flow MCP</strong><p><a href="sample/real-run/personal/03/lyon-weekend-itinerary.md">lyon-weekend-itinerary.md</a></p></li>
+<li data-speaker="person"><strong>You</strong><p>Draft a short message from the updated itinerary. Give people the current train time and one clear place and time to meet. I’ll decide what to send.</p></li>
+<li><strong>Your AI assistant</strong><p>&gt; Hi everyone! On Saturday, 17 July, we’re taking the 11:40 train and arriving in Lyon at 14:05. Let’s meet at the accommodation at 15:00. If we’re running late, we’ll agree on a new time.</p></li>
+<li data-speaker="person"><strong>You</strong><p>That’s the version I’d send. Save the exact copy with the trip as the approved family update.</p></li>
+<li><strong>Your AI assistant</strong><p>I saved your exact wording as the <a href="sample/real-run/personal/04/lyon-approved-family-update.md">approved family update</a>, with Family as the audience and a link to the current Lyon itinerary. It’s ready to copy when you decide to send it.</p></li>
+<li data-break><strong>Approved copy saved via Flow MCP</strong><p><a href="sample/real-run/personal/04/lyon-approved-family-update.md">lyon-approved-family-update.md</a></p></li>
+<li data-speaker="person"><strong>You</strong><p>I’m in a new chat. I’m heading to Lyon with my family. Which train are we taking, where are we meeting, and which original detail changed? Use the saved records in the example folder. Point me to the notice and current itinerary.</p></li>
+<li><strong>Another AI assistant</strong><p>On Saturday, 17 July 2027, you’re taking the <strong>11:40 train</strong>, arriving in Lyon at <strong>14:05</strong>. Meet Maya and the family <strong>at the accommodation at 15:00</strong>, when check-in opens. If you’re running late, agree on a new time with Maya at the same place. <a href="sample/real-run/personal/05/lyon-weekend-itinerary.md">Current itinerary</a>
+
+The original <strong>09:10 train</strong>, which was due in Lyon at <strong>11:35</strong>, was cancelled. Your existing tickets are accepted on the 11:40 at no extra fare. <a href="sample/real-run/personal/05/lyon-train-cancellation-notice.md">Cancellation notice</a></p></li>
+<li data-break><strong>Read in a new session via Flow MCP</strong><p><a href="sample/real-run/personal/05/lyon-weekend-itinerary.md">lyon-weekend-itinerary.md</a></p></li>
+<li data-speaker="person"><strong>You</strong><p>I organise these weekends every few months. Save a short checklist for the next one, including where people can leave bags and when to check the train again. Here’s the next confirmation: “Annecy, Saturday, 9 October 2027. €180 due Friday, 8 October. Check-in opens at 16:00. The booking does not mention bag drop.” Keep the confirmation, use the checklist, and tell me the first question I need to ask.</p></li>
+<li><strong>Another AI assistant</strong><p>I saved the <a href="sample/real-run/personal/06/annecy-weekend-confirmation.md">Annecy confirmation</a> and a reusable <a href="sample/real-run/personal/06/family-weekend-checklist.md">family weekend checklist</a>.
+
+<strong>First, ask the accommodation:</strong> “Can we leave our bags before the 16:00 check-in on Saturday, 9 October? If so, where and from what time?” If they can’t hold bags, confirm a nearby luggage-storage option and its hours.
+
+For Annecy, the <strong>€180 is due Friday, 8 October 2027</strong>. Check the train operator’s live status that Friday and again on Saturday before leaving for the station.</p></li>
+<li data-break id="chapter-reuse"><strong>Checklist saved and applied via Flow MCP</strong><p><a href="sample/real-run/personal/06/family-weekend-checklist.md">family-weekend-checklist.md</a></p></li>
+                </ol>
+              </details>
             </div>
           </div>
         </fieldset>
