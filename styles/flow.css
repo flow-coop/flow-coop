@@ -116,11 +116,103 @@ h2 {
   letter-spacing: 0;
 }
 
+a {
+  color: var(--flow-accent-strong);
+}
+
 ul {
   display: grid;
   gap: 0.65rem;
   margin: 0;
   padding-inline-start: 1.35rem;
+}
+
+.flow-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 1rem;
+}
+
+.flow-grid-wide {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 21rem), 1fr));
+}
+
+.flow-panel > :first-child {
+  margin-block-start: 0;
+}
+
+.flow-panel > :last-child {
+  margin-block-end: 0;
+}
+
+.flow-facts {
+  margin: 0;
+}
+
+.flow-facts dt {
+  font-weight: 700;
+}
+
+.flow-facts dd {
+  margin: 0;
+  color: var(--flow-muted);
+}
+
+.flow-facts > div + div {
+  margin-block-start: 0.55rem;
+  padding-block-start: 0.55rem;
+  border-block-start: 1px solid var(--flow-border);
+}
+
+.flow-disclosures details {
+  border-block-end: 1px solid var(--flow-border);
+}
+
+.flow-disclosures summary {
+  padding-block: 0.65rem;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.flow-conversation {
+  display: grid;
+  align-content: start;
+  gap: 0.75rem;
+  margin: 0 0 1rem;
+  padding: 0 0.3rem 0.3rem 0;
+  list-style: none;
+  max-block-size: 24rem;
+  overflow: auto;
+}
+
+.flow-conversation > li {
+  padding: 0.7rem 0.9rem;
+  border: 1px solid var(--flow-border);
+  border-radius: 8px;
+  background: var(--flow-surface);
+}
+
+.flow-conversation > li[data-speaker="person"] {
+  margin-inline-start: 1.6rem;
+  background: var(--flow-page);
+}
+
+.flow-conversation > li > p {
+  margin: 0.25rem 0 0;
+}
+
+.flow-conversation > li[data-break] {
+  border: 0;
+  background: transparent;
+  color: var(--flow-muted);
+  text-align: center;
+}
+
+.flow-code {
+  padding: 0.75rem;
+  background: var(--flow-page);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
 }
 
 .pos-app-document-viewer {
@@ -280,10 +372,15 @@ ul {
   background: var(--flow-surface-raised);
 }
 
+.flow-link-row,
 .flow-interaction-actions {
   display: flex;
   flex-wrap: wrap;
   gap: 0.65rem;
+}
+
+.flow-link-row {
+  align-items: center;
 }
 
 .flow-interaction-copied {
@@ -403,16 +500,21 @@ flow-collection-pages > [data-load-more] {
   margin-block-start: 1.25rem;
 }
 
+.flow-panel,
 .flow-change-card,
 .flow-change-resource {
-  width: 100%;
   margin: 0;
   padding: 1.15rem;
-  overflow: hidden;
   border: 1px solid var(--flow-border);
   border-radius: 8px;
   background: var(--flow-surface-raised);
   color: var(--flow-text);
+}
+
+.flow-change-card,
+.flow-change-resource {
+  width: 100%;
+  overflow: hidden;
 }
 
 .flow-change-card h3,
