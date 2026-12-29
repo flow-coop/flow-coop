@@ -13,195 +13,65 @@
     <script type="module" src="/components/load.js"></script>
   </head>
   <body>
-    <flow-page>
+    <flow-page omit="changes member-login">
+      <nav class="flow-link-row" aria-label="Breadcrumb">
+        <a href="/">Flow Coop</a><span aria-hidden="true">/</span><a href="/about/tools/">Tools</a>
+      </nav>
+
       <header>
         <h1><pos-label></pos-label></h1>
         <p><pos-description></pos-description></p>
+        <p><strong>Hosted launch pending.</strong></p>
+        <div class="flow-link-row">
+          <a href="#access">Access and approvals</a>
+        </div>
       </header>
 
-      <section>
-        <h2>Plan a family trip</h2>
-        <p>
-          You’re organising a trip with family. The dates come from several
-          calendars, accommodation quotes are in email, and everyone’s
-          preferences are scattered across a group chat. You want a plan
-          people can use and a way to adapt it when something changes.
-        </p>
-        <ol>
-          <li>
-            <p><strong>Give the trip a place to live.</strong> Bring in the
-              dates, quotes, and booking details you need through an export or
-              an assistant connected to the tools that hold them. Choose what
-              to keep in your Pod and review how it’s recorded. A train booking
-              can be an event, and a deposit deadline can be a task. Link them
-              to the trip and to the sources you’ll want to check again.</p>
-          </li>
-          <li>
-            <p><strong>Make a decision you can come back to.</strong> Compare
-              travelling by train and driving using the fares, journey times,
-              and what matters to the people travelling. Check which prices are
-              confirmed and which are estimates. If you choose the train on
-              the condition that everyone can make the early departure, save
-              that condition and your reasoning with the trip.</p>
-          </li>
-          <li>
-            <p><strong>Make the next check easier.</strong> Save a brief for
-              the weeks before you leave and a reusable skill for checking
-              booking changes, payment deadlines, and jobs that still need
-              someone. When you call on an assistant, it can use those
-              instructions to prepare the next check. You decide whether to
-              change a booking, spend money, or send an update.</p>
-          </li>
-          <li>
-            <p><strong>Share a plan people can use.</strong> Save an itinerary
-              with the places, times, and jobs others need to know about. If
-              your Pod provider serves HTML as a web page, you could save it
-              as a small page people can open again. Link it to the trip and
-              use your Pod’s sharing settings to choose who can see it.</p>
-          </li>
-          <li>
-            <p><strong>Pick up with the assistant you choose next.</strong>
-              If your train is cancelled, you can connect another compatible
-              assistant to the same Pod and point it to the trip. It can use
-              the bookings, decisions, and instructions you kept to help you
-              compare your options. When you’re back, keep anything you’d
-              want to use on the next trip.</p>
-          </li>
-        </ol>
-        <p>
-          See also <a href="/flows/keep-a-recurring-responsibility-going/">Keep a recurring responsibility going</a>.
-        </p>
+      <section id="access" aria-labelledby="access-heading">
+        <h2 id="access-heading">Access and approvals</h2>
+        <div class="flow-grid">
+          <article class="flow-panel">
+            <h3>Who approves changes</h3>
+            <p>The server requires a saved plan and separate confirmation from your client before applying a change to your Pod. Whether you see a confirmation prompt depends on your client. Preparing the plan can save a private review record.</p>
+          </article>
+          <article class="flow-panel">
+            <h3>Who handles your data</h3>
+            <p>The hosted service processes records you’ve granted it access to. The AI provider can receive the records returned to its client. The current build stores account and connection details, including encrypted credentials, and logs request IDs, route types, timing, and status. Operator access and retention details are pending.</p>
+          </article>
+          <article class="flow-panel">
+            <h3>How to stop access or fix a change</h3>
+            <p>Remove the connector in your AI client where supported and manage permissions with your Pod provider. To correct a saved change, prepare a new reviewed edit or restore a prior version if your tools keep one.</p>
+          </article>
+        </div>
       </section>
 
-      <section>
-        <h2>Other ways to use it</h2>
-
-        <h3>Learning and understanding</h3>
-        <p>
-          Bring a question, the explanations you’ve read, and a record of what
-          you’ve tried. Ask the assistant which sources support each explanation
-          and what’s still missing. Check the sources and save a takeaway in your
-          own words. See
-          <a href="/flows/find-saved-information/">Answer a question from your own records</a>
-          and <a href="/topics/learning/">Learning</a>.
-        </p>
-
-        <h3>Creating and expressing</h3>
-        <p>
-          Bring an exhibition brief, your research notes, and a draft
-          introduction together. Ask for two ways to explain an idea, choose
-          the one that sounds like you, and review the edit before it is saved.
-          See <a href="/flows/revise-a-document/">Revise a document with its sources and feedback</a> and
-          <a href="/topics/creative_work/">Creative work</a>.
-        </p>
-
-        <h3>Remembering and reflecting</h3>
-        <p>
-          Revisit notes from a project or a period in your life. Ask the
-          assistant to help you piece together what you tried and when your
-          thinking changed. Check the notes, then decide what you want to
-          keep and link it to its source. See
-          <a href="/flows/remember-a-decision/">Make a decision you can revisit</a>
-          and <a href="/topics/personal_knowledge/">Personal knowledge</a>.
-        </p>
-
-        <h3>Making everyday decisions</h3>
-        <p>
-          Give the assistant your garden care notes and the checklist you
-          follow each spring. Ask what you could do this weekend and why.
-          Check which version of the checklist it loaded. Pick what
-          suits your garden and save what you want to remember.
-          See <a href="/flows/reuse-a-saved-procedure/">Turn a recurring job into a reusable procedure</a>,
-          <a href="/flows/save-a-note-or-task/">Turn incoming information into records you can use</a>, and
-          <a href="/topics/agency/">Agency</a>.
-        </p>
-
-        <h3>Communicating and collaborating</h3>
-        <p>
-          Use a shared event plan you already have permission to read. Ask the
-          assistant to turn it into an update for volunteers. Check which
-          details are confirmed and what belongs in the message, then share
-          the version you choose yourself. See
-          <a href="/flows/prepare-an-update-from-shared-notes/">Prepare an update people can act on</a>
-          and <a href="/topics/communication/">Communication</a>.
-        </p>
-
-        <h3>Organising and continuing</h3>
-        <p>
-          After a break, give a new conversation the project and checkpoint
-          you saved. Use the linked records to check where you left off and
-          decide what to do next. Keep a new checkpoint where you can find it
-          later. See <a href="/flows/pick-up-a-project/">Pick up a project where you left off</a>
-          and <a href="/topics/task_management/">Task Management</a>.
-        </p>
+      <section id="why" class="flow-grid flow-grid-wide" aria-labelledby="why-heading">
+        <div>
+          <h2 id="why-heading">Pick up with the records you kept</h2>
+          <p>Keep the sources, decisions, and instructions in a <a href="https://solidproject.org/about">Solid Pod</a> you can use with apps you choose. When you change assistants, you can give another compatible client access to the same records.</p>
+        </div>
+        <ul>
+          <li><a href="/flows/find-saved-information/">Answer a question from your own records</a></li>
+          <li><a href="/flows/keep-a-recurring-responsibility-going/">Keep a recurring responsibility going</a></li>
+          <li><a href="/topics/personal_knowledge/">Explore personal knowledge</a></li>
+          <li><a href="/topics/agency/">Explore agency</a></li>
+        </ul>
       </section>
 
-      <section>
-        <h2>Build on what you’ve kept</h2>
-        <p>
-          A <a href="https://solidproject.org/about">Solid Pod</a> is online
-          storage you can give compatible apps access to. The Solid Runtime
-          gives records like projects, tasks, people, and events a consistent
-          shape. That lets an assistant connect a task to the event it’s for
-          and find the records relevant to a decision. With compatible records
-          created by another app, a supported edit can keep details the Runtime
-          doesn’t recognise.
-        </p>
-        <p>
-          The Pod can also hold what you build up around AI. A memory can keep
-          a lesson with its source. A skill records how you do a job. A standing
-          brief explains what someone should look after and when to ask you.
-          In a work system like ADS, the Agent Development System, saved tasks
-          and instructions let an assistant pick up an agreed piece of work,
-          record which stage it has reached, and bring decisions back to a
-          person. Each run can leave useful records for the next one.
-        </p>
-        <p>
-          Your assistant helps you compare information, explain ideas, and
-          create things. It connects through the
-          <a href="https://modelcontextprotocol.io/docs/getting-started/intro">Model Context Protocol (MCP)</a>.
-          Flow MCP uses Solid to read records and prepare changes in your Pod.
-          When you change assistants, you can bring forward what you chose to
-          save in the Pod by granting access to a compatible client.
-        </p>
+      <section id="what" aria-labelledby="what-heading">
+        <h2 id="what-heading">What Flow MCP handles</h2>
+        <p>Flow MCP connects a compatible AI client to your Pod. It can read records your permissions allow and prepare changes you can review. It can use links between records, such as a task’s connection to the project it belongs to.</p>
+        <p>To bring in email, calendars, or messages, you can share an excerpt, use an export, or use a separate tool with access to that source.</p>
       </section>
 
-      <section>
-        <h2>Choose what the assistant can use</h2>
-        <p>
-          Sign in with your Solid identity, choose the Pod storage to connect,
-          and authorize the assistant connection. Pod permissions govern what
-          Flow MCP can read and write. Review a proposed edit before approving
-          it, then check the saved record. Information returned from your Pod
-          can be sent to the assistant you connect, including any saved
-          instructions it loads. Check how its provider handles what you share. See
-          <a href="/topics/agency/">Agency</a> for choices that apply across
-          all the examples.
-        </p>
+      <section id="connect" aria-labelledby="launch-heading">
+        <h2 id="launch-heading">What you’ll need at launch</h2>
+        <p>A Solid identity, access to a Pod, and an AI client that supports authenticated remote MCP connections. New to Solid? <a href="https://solidproject.org/get_a_pod">See how to get a Pod</a>.</p>
+        <p>The planned hosted address is <code>mcp.flowcoop.eu</code>. The connector URL, tested clients and Pod providers, pricing, privacy terms, and support details are pending.</p>
+        <pos-list rel="https://schema.org/subjectOf" fetch>
+          <template><p><pos-rich-link rel="https://schema.org/mainEntityOfPage">Why Flow Coop plans to host it</pos-rich-link></p></template>
+        </pos-list>
       </section>
-
-      <section>
-        <h2>Availability</h2>
-        <p>
-          Flow MCP is planned as the first Flow Coop product, at
-          <a href="https://mcp.flowcoop.eu/">mcp.flowcoop.eu</a>.
-          The first hosted checks cover finding an allowed record and saving
-          a reviewed note or task. The family trip example shows how several
-          capabilities could work together. Bringing in information depends on
-          the sources the connected assistant or import tool can read. Serving
-          an interactive page depends on the Pod provider and access settings.
-          Scheduled or unattended work needs its own setup and verification.
-          The broader journeys still need checks with the hosted service,
-          compatible clients, and Pod providers. Setup instructions, supported
-          clients and providers, and service terms will be confirmed for launch.
-        </p>
-      </section>
-
-      <pos-list rel="https://schema.org/subjectOf" fetch>
-        <template>
-          <p><pos-rich-link rel="https://schema.org/mainEntityOfPage">Read the proposed Flow Coop subdomain approval</pos-rich-link></p>
-        </template>
-      </pos-list>
     </flow-page>
   </body>
 </html>
