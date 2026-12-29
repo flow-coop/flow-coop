@@ -11,6 +11,7 @@
     <meta name="color-scheme" content="dark light" />
     <link rel="stylesheet" href="/styles/flow.css" />
     <script type="module" src="/components/load.js"></script>
+    <script type="module" src="/tools/flow-mcp/sample.js"></script>
   </head>
   <body>
     <flow-page omit="changes member-login">
@@ -25,6 +26,7 @@
           <p>Connect an AI assistant to your Solid Pod. Use your own sources to answer questions and get work done, then keep the draft, decision, or instructions for next time.</p>
           <div class="flow-link-row">
             <a class="flow-button flow-button-primary" href="#uses">Explore uses</a>
+            <a class="flow-button flow-button-secondary" href="#quick-example">Try the example</a>
           </div>
           <p class="flow-note">Hosted launch pending.</p>
         </div>
@@ -94,6 +96,193 @@
         </dl>
       </section>
 
+      <section id="quick-example" aria-labelledby="quick-example-heading">
+        <h2 id="quick-example-heading">Try the work example</h2>
+        <p>Follow the conversations and open any file to see its contents. Each step also includes a connected RDF example that uses the same facts to show how things like people, tasks, bookings and decisions can link to one another.</p>
+        <fieldset class="flow-example-picker">
+          <legend class="flow-visually-hidden">Choose an example</legend>
+          <div class="flow-example-grid">
+            <input class="flow-visually-hidden" type="radio" name="flow-demo-example" id="example-work" checked>
+            <label for="example-work"><strong>Work</strong><span>Website signup review</span></label>
+            <div class="flow-example-panel">
+              <fieldset class="flow-demo">
+                <legend class="flow-visually-hidden">Website signup review steps</legend>
+                <div class="flow-demo-grid">
+                    <input class="flow-visually-hidden" type="radio" name="work-story-steps" id="work-turn-1" checked>
+                    <label for="work-turn-1">Gather evidence</label>
+                    <div class="flow-demo-state">
+                      <article class="flow-demo-chat" aria-label="Your AI assistant">
+                        <h3 class="flow-demo-heading"><span class="flow-demo-icon flow-demo-icon-chat" aria-hidden="true"></span>Your AI assistant</h3>
+                        <p class="flow-demo-message">I’m preparing a website signup review. Here are two pieces of context. Launch brief from Jules: “A first-time visitor on a phone should find signup without scrolling past the first screen.” Test notes from Priya: “Two of five people on phones scrolled past the first screen before they found signup. One mistook ‘Get started’ for a link to the help page.” Keep those findings and the launch goal in the review folder. What do the two sources tell us, and what are we still guessing about?</p><p class="flow-demo-reply"><span aria-hidden="true">✧</span><span>I saved both sources in the review folder. <a href="sample/real-run/work/01/signup-launch-brief.md">Jules’s launch brief</a> · <a href="sample/real-run/work/01/signup-test-notes.md">Priya’s test notes</a>
+
+<strong>What we know.</strong> Jules’s launch goal is for a first-time visitor on a phone to find signup without scrolling past the first screen. In Priya’s five-person phone test, two participants scrolled past that screen before finding signup. One participant thought “Get started” led to help.
+
+<strong>What we’re still guessing about.</strong> The notes don’t establish why people scrolled, whether the person who misread the label was one of the two who scrolled, or how often either problem occurs among first-time visitors on phones. Placement and wording are both worth investigating, but the test doesn’t tell us which change would help.</span></p>
+                      </article>
+                      <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong><span>Saved brief and test notes</span></p>
+                      <article class="flow-demo-record">
+                        <div class="flow-demo-heading">
+                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Solid Pod records</h3>
+                        </div>
+                        <ul class="flow-demo-record-list">
+                          <li><a href="sample/real-run/work/01/linked-records.ttl">Connected RDF example</a></li>
+                          <li><a href="sample/real-run/work/01/signup-test-notes.md">signup-test-notes.md</a></li>
+                          <li><a href="sample/real-run/work/rdf/signup-test-notes.md.ttl">signup-test-notes.md · RDF description</a></li>
+                          <li><a href="sample/real-run/work/01/signup-launch-brief.md">signup-launch-brief.md</a></li>
+                          <li><a href="sample/real-run/work/rdf/signup-launch-brief.md.ttl">signup-launch-brief.md · RDF description</a></li>
+                        </ul>
+                      </article>
+                      <p class="flow-demo-flows"><a href="/flows/save-a-note-or-task/">Turn incoming information into records you can use</a> · <a href="/flows/find-saved-information/">Answer a question from your own records</a></p>
+                    </div>
+                    <input class="flow-visually-hidden" type="radio" name="work-story-steps" id="work-turn-2">
+                    <label for="work-turn-2">Decide and plan</label>
+                    <div class="flow-demo-state">
+                      <article class="flow-demo-chat" aria-label="Your AI assistant">
+                        <h3 class="flow-demo-heading"><span class="flow-demo-icon flow-demo-icon-chat" aria-hidden="true"></span>Your AI assistant</h3>
+                        <p class="flow-demo-message">We can relabel the button to “Create an account” or move it higher on the page. I want to try the wording first because it’s a smaller change and one tester misunderstood the label. If another round still finds people scrolling past it, we’ll test placement. Keep that decision and the two options with the evidence. Start a short review brief from the decision, and put the review on Friday, 16 July 2027, at 15:00 Paris time.</p><p class="flow-demo-reply"><span aria-hidden="true">✧</span><span>I saved both options alongside the evidence and started the brief. The decision is to try “Create an account” first because it’s the smaller change and one tester misunderstood “Get started.” If people still scroll past the first screen before finding signup in the next round, we’ll test moving the button higher. <a href="sample/real-run/work/02/signup-decision.md">Decision and options</a> · <a href="sample/real-run/work/02/signup-review-brief.md">Review brief</a>
+
+I created the review task and linked the brief. It’s due <strong>Friday, 16 July 2027 at 15:00 Paris time</strong>. <a href="sample/real-run/work/02/signup-review.ttl">Website signup review</a></span></p>
+                      </article>
+                      <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong><span>Saved decision, brief and task</span></p>
+                      <article class="flow-demo-record">
+                        <div class="flow-demo-heading">
+                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Solid Pod records</h3>
+                        </div>
+                        <ul class="flow-demo-record-list">
+                          <li><a href="sample/real-run/work/02/linked-records.ttl">Connected RDF example</a></li>
+                          <li><a href="sample/real-run/work/02/signup-review.ttl">signup-review.ttl</a></li>
+                          <li><a href="sample/real-run/work/02/signup-decision.md">signup-decision.md</a></li>
+                          <li><a href="sample/real-run/work/rdf/signup-decision.md.ttl">signup-decision.md · RDF description</a></li>
+                          <li><a href="sample/real-run/work/02/signup-review-brief.md">signup-review-brief.md</a></li>
+                          <li><a href="sample/real-run/work/rdf/signup-review-brief.md.ttl">signup-review-brief.md · RDF description</a></li>
+                          <li><a href="sample/real-run/work/02/signup-test-notes.md">signup-test-notes.md</a></li>
+                          <li><a href="sample/real-run/work/02/signup-launch-brief.md">signup-launch-brief.md</a></li>
+                        </ul>
+                      </article>
+                      <p class="flow-demo-flows"><a href="/flows/remember-a-decision/">Make a decision you can revisit</a></p>
+                    </div>
+                    <input class="flow-visually-hidden" type="radio" name="work-story-steps" id="work-turn-3">
+                    <label for="work-turn-3">Revise the brief</label>
+                    <div class="flow-demo-state">
+                      <article class="flow-demo-chat" aria-label="Your AI assistant">
+                        <h3 class="flow-demo-heading"><span class="flow-demo-icon flow-demo-icon-chat" aria-hidden="true"></span>Your AI assistant</h3>
+                        <p class="flow-demo-message">Jules can join on Monday, 19 July, at 15:00 Paris time. Move the same review task to Monday. In the review brief, say that we’ll show the first screen to a new visitor, ask them where they’d go to open an account, and record their first choice before we explain anything. Keep the link to the original evidence.</p><p class="flow-demo-reply"><span aria-hidden="true">✧</span><span>I moved the same review task to <strong>Monday, 19 July 2027 at 15:00 Paris time</strong>. <a href="sample/real-run/work/03/signup-review.ttl">Website signup review</a>
+
+The brief now says to show a new visitor the first screen on a phone, ask where they’d go to open an account, and record their first choice before explaining anything. It still links to Jules’s launch goal and Priya’s original test notes. <a href="sample/real-run/work/03/signup-review-brief.md">Review brief</a></span></p>
+                      </article>
+                      <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong><span>Updated task and brief</span></p>
+                      <article class="flow-demo-record">
+                        <div class="flow-demo-heading">
+                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Solid Pod records</h3>
+                        </div>
+                        <ul class="flow-demo-record-list">
+                          <li><a href="sample/real-run/work/03/linked-records.ttl">Connected RDF example</a></li>
+                          <li><a href="sample/real-run/work/03/signup-review.ttl">signup-review.ttl</a></li>
+                          <li><a href="sample/real-run/work/03/signup-review-brief.md">signup-review-brief.md</a></li>
+                          <li><a href="sample/real-run/work/03/signup-decision.md">signup-decision.md</a></li>
+                          <li><a href="sample/real-run/work/03/signup-test-notes.md">signup-test-notes.md</a></li>
+                          <li><a href="sample/real-run/work/03/signup-launch-brief.md">signup-launch-brief.md</a></li>
+                        </ul>
+                      </article>
+                      <p class="flow-demo-flows"><a href="/flows/revise-a-document/">Revise a document with its sources and feedback</a></p>
+                    </div>
+                    <input class="flow-visually-hidden" type="radio" name="work-story-steps" id="work-turn-4">
+                    <label for="work-turn-4">Prepare an update</label>
+                    <div class="flow-demo-state">
+                      <article class="flow-demo-chat" aria-label="Your AI assistant">
+                        <h3 class="flow-demo-heading"><span class="flow-demo-icon flow-demo-icon-chat" aria-hidden="true"></span>Your AI assistant</h3>
+                        <p class="flow-demo-message">Use the revised brief to draft a message for the design team. Ask them to bring one mobile signup observation to the Monday review and mention that we’re starting with the label. Show me the message first. I’ll choose what to send.</p><p class="flow-demo-reply"><span aria-hidden="true">✧</span><span>Hi team,
+
+Please bring one observation about how people find signup on a phone to our review on Monday, 19 July 2027 at 15:00 Paris time.
+
+We’re starting with the button label. We’ll try “Create an account” because one tester thought “Get started” led to help. In the next test, we’ll show a new visitor the first screen on a phone, ask where they’d go to open an account, and record their first choice before explaining anything.
+
+Thanks!</span></p><p class="flow-demo-message">That’s the message I’d use. Save this copy beside the brief and label it as approved copy for the design team.</p><p class="flow-demo-reply"><span aria-hidden="true">✧</span><span>I saved the exact message beside the revised review brief, labeled it “Approved copy for the design team,” and linked it to the brief. <a href="sample/real-run/work/04/signup-design-team-approved-copy.md">Approved copy</a></span></p>
+                      </article>
+                      <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong><span>Approved copy saved</span></p>
+                      <article class="flow-demo-record">
+                        <div class="flow-demo-heading">
+                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Solid Pod records</h3>
+                        </div>
+                        <ul class="flow-demo-record-list">
+                          <li><a href="sample/real-run/work/04/linked-records.ttl">Connected RDF example</a></li>
+                          <li><a href="sample/real-run/work/04/signup-design-team-approved-copy.md">signup-design-team-approved-copy.md</a></li>
+                          <li><a href="sample/real-run/work/rdf/signup-design-team-approved-copy.md.ttl">signup-design-team-approved-copy.md · RDF description</a></li>
+                          <li><a href="sample/real-run/work/04/signup-review-brief.md">signup-review-brief.md</a></li>
+                          <li><a href="sample/real-run/work/04/signup-decision.md">signup-decision.md</a></li>
+                          <li><a href="sample/real-run/work/04/signup-launch-brief.md">signup-launch-brief.md</a></li>
+                          <li><a href="sample/real-run/work/04/signup-test-notes.md">signup-test-notes.md</a></li>
+                        </ul>
+                      </article>
+                      <p class="flow-demo-flows"><a href="/flows/prepare-an-update-from-shared-notes/">Prepare an update people can act on</a></p>
+                    </div>
+                    <input class="flow-visually-hidden" type="radio" name="work-story-steps" id="work-turn-5">
+                    <label for="work-turn-5">Continue elsewhere</label>
+                    <div class="flow-demo-state">
+                      <article class="flow-demo-chat" aria-label="Another AI assistant">
+                        <h3 class="flow-demo-heading"><span class="flow-demo-icon flow-demo-icon-chat" aria-hidden="true"></span>Another AI assistant</h3>
+                        <p class="flow-demo-message">I’m picking up the website signup review. What’s the next thing I need to do, when is the review, and why did we choose that approach? Use the saved records in the example folder. Point me to the task and brief so I can check.</p><p class="flow-demo-reply"><span aria-hidden="true">✧</span><span>Change the signup button label from “Get started” to “Create an account,” then test it with a new visitor on a phone. Show them the first screen, ask where they’d go to open an account, and record their first choice before explaining anything.
+
+The review is <strong>Monday, 19 July 2027 at 15:00 Paris time</strong>. Check whether visitors understood the new label and found signup on the first screen.
+
+We chose the label change first because it’s the smaller change and one of five phone testers mistook “Get started” for a help link. Two testers scrolled past the first screen before finding signup. If that still happens in the next round, test moving the button higher.
+
+<a href="sample/real-run/work/05/signup-review.ttl">Website signup review task</a> · <a href="sample/real-run/work/05/signup-review-brief.md">Signup review brief</a></span></p>
+                      </article>
+                      <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong><span>Read in a new session</span></p>
+                      <article class="flow-demo-record">
+                        <div class="flow-demo-heading">
+                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Solid Pod records</h3>
+                        </div>
+                        <ul class="flow-demo-record-list">
+                          <li><a href="sample/real-run/work/05/linked-records.ttl">Connected RDF example</a></li>
+                          <li><a href="sample/real-run/work/05/signup-review.ttl">signup-review.ttl</a></li>
+                          <li><a href="sample/real-run/work/05/signup-review-brief.md">signup-review-brief.md</a></li>
+                          <li><a href="sample/real-run/work/05/signup-decision.md">signup-decision.md</a></li>
+                          <li><a href="sample/real-run/work/05/signup-launch-brief.md">signup-launch-brief.md</a></li>
+                          <li><a href="sample/real-run/work/05/signup-test-notes.md">signup-test-notes.md</a></li>
+                        </ul>
+                      </article>
+                      <p class="flow-demo-flows"><a href="/flows/pick-up-a-project/">Pick up a project where you left off</a></p>
+                    </div>
+                    <input class="flow-visually-hidden" type="radio" name="work-story-steps" id="work-turn-6">
+                    <label for="work-turn-6">Run it again</label>
+                    <div class="flow-demo-state">
+                      <article class="flow-demo-chat" aria-label="Another AI assistant">
+                        <h3 class="flow-demo-heading"><span class="flow-demo-icon flow-demo-icon-chat" aria-hidden="true"></span>Another AI assistant</h3>
+                        <p class="flow-demo-message">I run this review each month. Save a checklist based on what worked here, with an explicit step to collect a fresh tester observation and come back to me before changing placement. For August, the review date and owner are set, and no tester note has arrived. Apply the checklist to that situation and tell me what I should do first. Keep the open point with the next review.</p><p class="flow-demo-reply"><span aria-hidden="true">✧</span><span><strong>First, collect a fresh tester observation.</strong> Show a first-time visitor the first screen on a phone and ask where they’d go to open an account. Before explaining anything, record their first choice and whether they understood “Create an account” and found signup without scrolling.
+
+I saved the checklist and logged the missing observation as an open point for August. The date and owner are already set. The August record calls for bringing the observation and any placement proposal back to you before moving the button. If the note is still missing at the August review, carry the open point forward.
+
+<a href="sample/real-run/work/06/signup-monthly-review-checklist.md">Monthly signup review checklist</a> · <a href="sample/real-run/work/06/signup-august-review.md">August signup review</a></span></p>
+                      </article>
+                      <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong><span>Checklist and next step saved</span></p>
+                      <article class="flow-demo-record">
+                        <div class="flow-demo-heading">
+                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Solid Pod records</h3>
+                        </div>
+                        <ul class="flow-demo-record-list">
+                          <li><a href="sample/real-run/work/06/linked-records.ttl">Connected RDF example</a></li>
+                          <li><a href="sample/real-run/work/06/signup-august-review.md">signup-august-review.md</a></li>
+                          <li><a href="sample/real-run/work/rdf/signup-august-review.md.ttl">signup-august-review.md · RDF description</a></li>
+                          <li><a href="sample/real-run/work/06/signup-monthly-review-checklist.md">signup-monthly-review-checklist.md</a></li>
+                          <li><a href="sample/real-run/work/rdf/signup-monthly-review-checklist.md.ttl">signup-monthly-review-checklist.md · RDF description</a></li>
+                          <li><a href="sample/real-run/work/06/signup-review-brief.md">signup-review-brief.md</a></li>
+                          <li><a href="sample/real-run/work/06/signup-decision.md">signup-decision.md</a></li>
+                          <li><a href="sample/real-run/work/06/signup-launch-brief.md">signup-launch-brief.md</a></li>
+                          <li><a href="sample/real-run/work/06/signup-test-notes.md">signup-test-notes.md</a></li>
+                        </ul>
+                      </article>
+                      <p class="flow-demo-flows"><a href="/flows/keep-a-recurring-responsibility-going/">Keep a recurring responsibility going</a> · <a href="/flows/reuse-a-saved-procedure/">Turn a recurring job into a reusable procedure</a></p>
+                    </div>
+                  <p class="flow-demo-caption">These conversations ran on a Solid Pod with fictional data. RDF descriptions are current Pod readbacks. The connected RDF examples show how the story’s facts can be linked. Pod addresses are anonymised.</p>
+                </div>
+              </fieldset>
+            </div>
+          </div>
+        </fieldset>
+      </section>
+
       <section id="connect" aria-labelledby="launch-heading">
         <h2 id="launch-heading">What you’ll need at launch</h2>
         <p>A Solid identity, access to a Pod, and an AI client that supports authenticated remote MCP connections. New to Solid? <a href="https://solidproject.org/get_a_pod">See how to get a Pod</a>.</p>
@@ -107,7 +296,7 @@
           </details>
           <details>
             <summary>How are changes approved?</summary>
-            <p>The server requires a saved plan and separate confirmation from your client before applying a change. Whether you see a confirmation prompt depends on your client. Preparing a plan can save a private review record.</p>
+            <p>The server requires a saved plan and separate confirmation from your client before applying a change like the task in the walkthrough. Whether you see a confirmation prompt depends on your client. Preparing a plan can save a private review record.</p>
           </details>
           <details>
             <summary>How do I stop access or fix a change?</summary>
