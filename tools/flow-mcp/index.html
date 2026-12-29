@@ -97,113 +97,119 @@
       </section>
 
       <section id="sample" aria-labelledby="sample-heading">
-        <h2 id="sample-heading">A family trip to Lyon</h2>
-        <p>Make a plan, pick it back up when the train changes, and use what you learned for the next trip. This scripted conversation uses fictional records tested with the connector.</p>
-        <div class="flow-grid flow-grid-wide">
+        <h2 id="sample-heading">See how it fits together</h2>
+        <p>Follow a family trip from the first plan to the next weekend away. This scripted example uses fictional records from a local connector run.</p>
+        <div class="flow-grid flow-columns-aside">
           <article class="flow-panel">
-            <h3>Conversation</h3>
+            <h3>A family trip to Lyon</h3>
+            <nav class="flow-step-nav" aria-label="Walkthrough chapters">
+              <a class="flow-button flow-button-secondary" href="#chapter-plan" data-chapter="plan">Make a plan</a>
+              <a class="flow-button flow-button-secondary" href="#chapter-adapt" data-chapter="adapt">Handle a change</a>
+              <a class="flow-button flow-button-secondary" href="#chapter-reuse" data-chapter="reuse">Use it again</a>
+            </nav>
+            <div class="flow-link-row flow-panel-actions" data-player-controls hidden>
+              <button type="button" class="flow-button flow-button-primary" data-conversation-action="toggle">Play story</button>
+              <button type="button" class="flow-link-button" data-conversation-action="read">Read story</button>
+              <a href="#sample-pod" data-conversation-action="peek">Pod records</a>
+            </div>
             <ol class="flow-conversation" aria-label="Sample conversation" aria-live="polite" tabindex="0">
-              <li data-turn data-speaker="person">
+              <li data-turn data-speaker="person" id="chapter-plan" data-chapter-start="plan">
                 <strong>You</strong>
                 <p>We’re taking the train to Lyon for the weekend. Maya says she’ll get in at 14:30 and doesn’t want to rush. Keep that part of her message. What’s already sorted?</p>
               </li>
-              <li data-turn data-delay="1200" hidden>
+              <li data-turn data-delay="1200">
                 <strong>Your assistant</strong>
                 <p>The <a href="#sample-train" data-show-record>train is paid</a> and gets in at 11:35. The <a href="#sample-booking" data-show-record>accommodation confirmation</a> says check-in opens at 15:00 and the €240 balance is due Friday. Maya has time to meet you there.</p>
               </li>
-              <li data-turn data-speaker="person" data-delay="2400" hidden>
+              <li data-turn data-speaker="person" data-delay="2400">
                 <strong>You</strong>
                 <p>Let’s have lunch near the station, then meet Maya at the accommodation. Keep one itinerary for the family and give me a task to pay on Thursday.</p>
               </li>
-              <li data-turn data-delay="2100" hidden>
+              <li data-turn data-delay="2100">
                 <strong>Your assistant</strong>
                 <p>I’d save the useful part of Maya’s message, link it and the bookings from the itinerary, and add a €240 payment task for Thursday at 18:00.</p>
               </li>
-              <li data-turn data-speaker="person" data-delay="1900" hidden>
+              <li data-turn data-speaker="person" data-delay="1900">
                 <strong>You</strong>
                 <p>Those look right. Save them.</p>
               </li>
-              <li data-turn data-reveals="saved" data-delay="950" hidden>
+              <li data-turn data-reveals="saved" data-delay="950">
                 <strong>Your assistant</strong>
                 <p>Saved <a href="#sample-message" data-show-record>Maya’s message</a>, <a href="#sample-itinerary" data-show-record>the itinerary</a>, and <a href="#sample-task" data-show-record>your payment task</a>.</p>
               </li>
-              <li data-turn data-break data-delay="1600" hidden>
+              <li data-turn data-break id="chapter-adapt" data-chapter-start="adapt" data-delay="1600">
                 <strong>Wednesday · the train is cancelled</strong>
               </li>
-              <li data-turn data-speaker="person" data-reveals="notice" data-delay="1200" hidden>
+              <li data-turn data-speaker="person" data-reveals="notice" data-delay="1200">
                 <strong>You</strong>
                 <p>I’ve added the cancellation notice to the trip folder. I’m in a new chat. Can we still use our plan?</p>
               </li>
-              <li data-turn data-delay="1800" hidden>
+              <li data-turn data-delay="1800">
                 <strong>Another compatible assistant</strong>
                 <p>I found <a href="#sample-itinerary" data-show-record>your itinerary</a>. The <a href="#sample-notice" data-show-record>notice</a> says you can take the 11:40 on the same tickets and arrive at 14:05. Rebooking could give you more time for lunch. The later train still lets you meet Maya at 15:00. Your Thursday payment task is open.</p>
               </li>
-              <li data-turn data-speaker="person" data-delay="2900" hidden>
+              <li data-turn data-speaker="person" data-delay="2900">
                 <strong>You</strong>
                 <p>We’ll take the later train and keep the meeting point so Maya won’t have to rush. If we’re getting in after 15:00, we’ll agree a new time. Can you update the itinerary and draft a message?</p>
               </li>
-              <li data-turn data-delay="2500" hidden>
+              <li data-turn data-delay="2500">
                 <strong>Another compatible assistant</strong>
                 <p>I’d change the train to 11:40, move lunch until after check-in, and keep the booking and payment deadline. I’ll add why you chose the later train and when to revisit the plan.</p>
               </li>
-              <li data-turn data-speaker="person" data-delay="1900" hidden>
+              <li data-turn data-speaker="person" data-delay="1900">
                 <strong>You</strong>
                 <p>Yes, save the revision.</p>
               </li>
-              <li data-turn data-reveals="revised" data-delay="1100" hidden>
+              <li data-turn data-reveals="revised" data-delay="1100">
                 <strong>Another compatible assistant</strong>
                 <p><a href="#sample-itinerary" data-show-record>Same itinerary, new plan.</a> Here’s the message you can send:</p>
                 <p><q>Quick trip update! Our tickets work on the 11:40 train. We’ll get to Lyon at 14:05. Meet us at the accommodation from 15:00, then we’ll find somewhere to eat.</q></p>
               </li>
-              <li data-turn data-speaker="person" data-delay="3100" hidden>
+              <li data-turn data-speaker="person" data-delay="3100">
                 <strong>You</strong>
                 <p>I’ve sent that to the family group. Please keep a copy with the trip.</p>
               </li>
-              <li data-turn data-reveals="sent" data-delay="1150" hidden>
+              <li data-turn data-reveals="sent" data-delay="1150">
                 <strong>Another compatible assistant</strong>
                 <p>Saved <a href="#sample-update" data-show-record>the message you sent</a> with the date, audience, and revised itinerary.</p>
               </li>
-              <li data-turn data-break data-delay="1700" hidden>
+              <li data-turn data-break id="chapter-reuse" data-chapter-start="reuse" data-delay="1700">
                 <strong>After Lyon · make the next trip easier</strong>
               </li>
-              <li data-turn data-speaker="person" data-delay="1200" hidden>
+              <li data-turn data-speaker="person" data-delay="1200">
                 <strong>You</strong>
                 <p>I organise these weekends every few months. Keeping one meeting point helped. Can we keep a short brief for next time?</p>
               </li>
-              <li data-turn data-delay="1800" hidden>
+              <li data-turn data-delay="1800">
                 <strong>Your assistant</strong>
                 <p>Start a trip folder when you book. The evening before travel, check train notices, unpaid balances, and where people can meet and put their bags. If a change affects everyone, bring the options back to you to agree with the family.</p>
               </li>
-              <li data-turn data-speaker="person" data-delay="2850" hidden>
+              <li data-turn data-speaker="person" data-delay="2850">
                 <strong>You</strong>
                 <p>Save that. Add a step to keep the update we actually send, so someone else can take over if I’m busy.</p>
               </li>
-              <li data-turn data-reveals="brief" data-delay="1550" hidden>
+              <li data-turn data-reveals="brief" data-delay="1550">
                 <strong>Your assistant</strong>
                 <p>Saved <a href="#sample-brief" data-show-record>your family weekends brief</a> with the checklist and what you learned in Lyon.</p>
               </li>
-              <li data-turn data-break data-delay="1500" hidden>
+              <li data-turn data-break data-delay="1500">
                 <strong>October · a weekend in Annecy</strong>
               </li>
-              <li data-turn data-speaker="person" data-reveals="next" data-delay="1200" hidden>
+              <li data-turn data-speaker="person" data-reveals="next" data-delay="1200">
                 <strong>You</strong>
                 <p>I’ve added the Annecy confirmation. Use my family weekends checklist. What should I sort out first?</p>
               </li>
-              <li data-turn data-delay="1800" hidden>
+              <li data-turn data-delay="1800">
                 <strong>Your assistant</strong>
                 <p>The <a href="#sample-annecy" data-show-record>confirmation</a> says €180 is due Friday and check-in starts at 16:00. Your <a href="#sample-brief" data-show-record>checklist</a> also calls for a place to leave bags, and the booking doesn’t say. Ask the host about bag drop before you agree where to meet.</p>
               </li>
             </ol>
-            <div class="flow-link-row">
-              <button type="button" class="flow-button flow-button-primary" data-conversation-action="toggle">Play</button>
-              <button type="button" class="flow-button flow-button-secondary" data-conversation-action="read">Read full conversation</button>
-              <a href="#sample-pod" data-conversation-action="peek" hidden>Peek into the Pod</a>
-            </div>
             <p role="status" data-conversation-status></p>
           </article>
           <div>
             <details class="flow-panel flow-disclosures" id="sample-pod">
-              <summary>Peek into the Pod</summary>
+              <summary>Inside the sample Pod</summary>
+              <p>Open the source files and see what the traveller saved.</p>
               <h3>Family trip to Lyon</h3>
               <p><code>workspace/things/family-trip/</code></p>
               <details id="sample-booking">
@@ -216,26 +222,28 @@
                 <p>€168 paid. Saturday train departs at 09:10 and arrives in Lyon at 11:35.</p>
                 <a href="sample/family-trip/train-receipt.txt">Open the source file</a>
               </details>
-              <details id="sample-message" data-record="saved" hidden>
+              <details id="sample-message" data-record="saved">
                 <summary>Maya’s message</summary>
                 <p>Arriving at 14:30 on Saturday. Choose somewhere she won’t have to rush to.</p>
                 <a href="sample/family-trip/maya-message.md">Open the saved excerpt</a>
               </details>
-              <details id="sample-itinerary" data-record="saved" hidden>
+              <details id="sample-itinerary" data-record="saved">
                 <summary>Itinerary</summary>
                 <p><code>itinerary.md</code></p>
-                <div data-record="saved" data-replaced-by="revised" hidden>
+                <div data-record="saved" data-replaced-by="revised">
                   <p>09:10 train, lunch near the station, then meet at the accommodation from 15:00.</p>
                   <a href="sample/family-trip/itinerary-before.md">Open the first itinerary</a>
                 </div>
-                <div data-record="revised" hidden>
+                <div data-record="revised">
                   <p>11:40 train, meet at the accommodation from 15:00, then find somewhere to eat.</p>
                   <p>The later train keeps the booking and gives Maya time. If arrival slips past 15:00, agree on a new time.</p>
-                  <a href="sample/family-trip/itinerary.md">Open the revised itinerary</a>
-                  <a href="sample/family-trip/itinerary-before.md">See the first version from the demo</a>
+                  <div class="flow-link-row">
+                    <a href="sample/family-trip/itinerary.md">Open the revised itinerary</a>
+                    <a href="sample/family-trip/itinerary-before.md">See the first version</a>
+                  </div>
                 </div>
               </details>
-              <details id="sample-task" data-record="saved" hidden>
+              <details id="sample-task" data-record="saved">
                 <summary>Pay the €240 accommodation balance</summary>
                 <p><code>pay-accommodation.ttl</code></p>
                 <dl class="flow-facts">
@@ -250,17 +258,17 @@
                   <a href="sample/family-trip/pay-accommodation.ttl">Open the saved Turtle file</a>
                 </details>
               </details>
-              <details id="sample-notice" data-record="notice" hidden>
+              <details id="sample-notice" data-record="notice">
                 <summary>Train change notice</summary>
                 <p>09:10 cancelled. Your tickets work on the 11:40, arriving in Lyon at 14:05.</p>
                 <a href="sample/family-trip/train-change.txt">Open the source file</a>
               </details>
-              <details id="sample-update" data-record="sent" hidden>
+              <details id="sample-update" data-record="sent">
                 <summary>Update sent to the family</summary>
                 <p>Sent to the family group on Wednesday, 14 July. Meet at the accommodation from 15:00.</p>
                 <a href="sample/family-trip/family-update.md">Open the saved message</a>
               </details>
-              <section data-record="brief" hidden aria-labelledby="sample-weekends-heading">
+              <section data-record="brief" aria-labelledby="sample-weekends-heading">
                 <h3 id="sample-weekends-heading">Family weekends</h3>
                 <p><code>workspace/things/family-weekends/</code></p>
                 <details id="sample-brief">
@@ -268,12 +276,13 @@
                   <p>Your standing brief. Start at booking, check what’s open the evening before travel, and keep the latest itinerary and message.</p>
                   <a href="sample/family-weekends/organising-family-weekends.md">Open the brief and checklist</a>
                 </details>
-                <details id="sample-annecy" data-record="next" hidden>
+                <details id="sample-annecy" data-record="next">
                   <summary>Annecy accommodation confirmation</summary>
                   <p>€180 due Friday, 8 October. Check-in from 16:00 on Saturday. Bag drop is unconfirmed.</p>
                   <a href="sample/family-weekends/annecy-booking.txt">Open the source file</a>
                 </details>
               </section>
+              <p><a href="#sample">Back to the walkthrough</a></p>
             </details>
           </div>
         </div>

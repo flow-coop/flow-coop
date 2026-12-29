@@ -268,6 +268,44 @@ ul {
   margin-block: 0.45rem 0.65rem;
 }
 
+@media (min-width: 46rem) {
+  .flow-columns-aside {
+    grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+    align-items: start;
+  }
+}
+
+.flow-panel-actions {
+  margin-block: 0.85rem;
+  padding-block: 0.8rem;
+  border-block: 1px solid var(--flow-border);
+}
+
+.flow-panel-actions[hidden] {
+  display: none;
+}
+
+.flow-step-nav {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.4rem;
+}
+
+.flow-step-nav .flow-button {
+  justify-content: center;
+  padding-inline: 0.4rem;
+  border-width: 0 0 2px;
+  border-radius: 0;
+  font-size: 0.875rem;
+  line-height: 1.25;
+  text-align: center;
+}
+
+.flow-step-nav [aria-current="step"] {
+  border-color: var(--flow-accent-strong);
+  color: var(--flow-accent-strong);
+}
+
 .flow-panel > :first-child {
   margin-block-start: 0;
 }
@@ -309,23 +347,30 @@ ul {
   display: grid;
   align-content: start;
   gap: 0.75rem;
-  margin: 0 0 1rem;
-  padding: 0 0.3rem 0.3rem 0;
+  margin: 1rem 0 0;
+  padding: 0.75rem;
   list-style: none;
-  max-block-size: 24rem;
+  border-radius: 8px;
+  background: var(--flow-page);
+}
+
+.flow-conversation:is([data-mode="playing"], [data-mode="paused"], [data-mode="complete"]) {
+  max-block-size: min(28rem, 65dvh);
   overflow: auto;
 }
 
 .flow-conversation > li {
-  padding: 0.7rem 0.9rem;
+  margin-inline-end: clamp(0.35rem, 4vw, 2rem);
+  padding: 0.75rem 0.9rem;
   border: 1px solid var(--flow-border);
   border-radius: 8px;
   background: var(--flow-surface);
 }
 
 .flow-conversation > li[data-speaker="person"] {
-  margin-inline-start: 1.6rem;
-  background: var(--flow-page);
+  margin-inline-start: clamp(0.35rem, 4vw, 2rem);
+  margin-inline-end: 0;
+  background: var(--flow-surface-raised);
 }
 
 .flow-conversation > li > p {
@@ -333,6 +378,7 @@ ul {
 }
 
 .flow-conversation > li[data-break] {
+  margin-inline: 0;
   border: 0;
   background: transparent;
   color: var(--flow-muted);
