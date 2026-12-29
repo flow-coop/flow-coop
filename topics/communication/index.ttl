@@ -1,0 +1,8 @@
+@prefix schema: <https://schema.org/> .
+
+<#it> schema:name "Communication" ;
+    schema:description "Give people the information they need to understand what happened, make a decision, or act, using sources you can check." ;
+    schema:mainEntityOfPage <./> ;
+    schema:creativeWorkStatus "draft" ;
+    schema:mentions </topics/agency/index.ttl#it>,
+                    </topics/personal_knowledge/index.ttl#it> .
