@@ -1,0 +1,8 @@
+@prefix schema: <https://schema.org/> .
+
+<#it> schema:name "Creative work" ;
+    schema:description "Develop an idea across drafts, experiments, and feedback while keeping track of the choices that give the work its character." ;
+    schema:mainEntityOfPage <./> ;
+    schema:creativeWorkStatus "draft" ;
+    schema:mentions </topics/learning/index.ttl#it>,
+                    </topics/personal_knowledge/index.ttl#it> .

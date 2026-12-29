@@ -1,0 +1,8 @@
+@prefix schema: <https://schema.org/> .
+
+<#it> schema:name "Learning" ;
+    schema:description "Build and revisit an understanding by connecting questions, sources, experiments, and what you conclude from them." ;
+    schema:mainEntityOfPage <./> ;
+    schema:creativeWorkStatus "draft" ;
+    schema:mentions </topics/personal_knowledge/index.ttl#it>,
+                    </topics/creative_work/index.ttl#it> .

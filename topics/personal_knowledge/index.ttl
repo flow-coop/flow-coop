@@ -5,4 +5,7 @@
     schema:mainEntityOfPage <./> ;
     schema:creativeWorkStatus "draft" ;
     schema:mentions </topics/agency/index.ttl#it>,
-                    </topics/task_management/index.ttl#it> .
+                    </topics/task_management/index.ttl#it>,
+                    </topics/learning/index.ttl#it>,
+                    </topics/creative_work/index.ttl#it>,
+                    </topics/communication/index.ttl#it> .
