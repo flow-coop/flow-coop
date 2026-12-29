@@ -26,7 +26,7 @@
           <p>Connect an AI assistant to your Solid Pod. Use your own sources to answer questions and get work done, then keep the draft, decision, or instructions for next time.</p>
           <div class="flow-link-row">
             <a class="flow-button flow-button-primary" href="#uses">Explore uses</a>
-            <a class="flow-button flow-button-secondary" href="#sample">Try the example</a>
+            <a class="flow-button flow-button-secondary" href="#quick-example">Try the example</a>
           </div>
           <p class="flow-note">Hosted launch pending.</p>
         </div>
@@ -94,6 +94,165 @@
             <dd>Grant access to another compatible client and it can use the same records, skills, and standing briefs. In a system like ADS, the Agent Development System, a person can ask an assistant to pick up work by stage, record its progress, and bring decisions back for review. Unattended work needs separate setup.</dd>
           </div>
         </dl>
+      </section>
+
+      <section id="quick-example" aria-labelledby="quick-example-heading">
+        <h2 id="quick-example-heading">See Flow MCP at work</h2>
+        <p>Follow a website design review from the first bit of feedback to the next monthly review.</p>
+        <fieldset class="flow-demo">
+          <legend class="flow-visually-hidden">Website design review example</legend>
+          <div class="flow-demo-grid">
+            <input class="flow-visually-hidden" type="radio" name="review-task-example" id="review-gather" checked>
+            <label for="review-gather">Gather evidence</label>
+            <div class="flow-demo-state">
+              <article class="flow-demo-chat" aria-label="Your AI assistant">
+                <h3 class="flow-demo-heading"><span class="flow-demo-icon flow-demo-icon-chat" aria-hidden="true"></span>Your AI assistant</h3>
+                <p class="flow-demo-message">A tester couldn’t find signup on their phone. Keep that finding and check it against the brief.</p>
+                <p class="flow-demo-reply"><span aria-hidden="true">✧</span><span>After your review, I saved it with a link to the launch brief. Both point to making mobile signup easier to find.</span></p>
+              </article>
+              <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong></p>
+              <article class="flow-demo-record" aria-label="Sample Solid Pod record">
+                <div class="flow-demo-heading">
+                  <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Sample Solid Pod</h3>
+                  <span class="flow-demo-status">Saved</span>
+                </div>
+                <p><a href="sample/design-review/website-review/review-notes.md"><code>workspace/things/website-review/review-notes.md</code></a></p>
+                <pre><code># Mobile test notes
+
+A tester could not find signup on their phone.
+The [launch brief](launch-brief.md) says first-time visitors should find it easily.</code></pre>
+              </article>
+              <p class="flow-demo-flows"><a href="/flows/save-a-note-or-task/">Turn incoming information into records you can use</a> · <a href="/flows/find-saved-information/">Answer a question from your own records</a></p>
+            </div>
+            <input class="flow-visually-hidden" type="radio" name="review-task-example" id="review-decide">
+            <label for="review-decide">Decide and plan</label>
+            <div class="flow-demo-state">
+              <article class="flow-demo-chat" aria-label="Your AI assistant">
+                <h3 class="flow-demo-heading"><span class="flow-demo-icon flow-demo-icon-chat" aria-hidden="true"></span>Your AI assistant</h3>
+                <p class="flow-demo-message">Let’s review mobile signup first. Keep why we chose it and give me a Friday review task.</p>
+                <p class="flow-demo-reply"><span aria-hidden="true">✧</span><span>After you approved the plan, I saved your reason and added the <a href="sample/design-review/tasks/website-review-created.ttl">Friday review task</a>.</span></p>
+              </article>
+              <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong></p>
+              <article class="flow-demo-record" aria-label="Sample Solid Pod record">
+                <div class="flow-demo-heading">
+                  <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Sample Solid Pod</h3>
+                  <span class="flow-demo-status">Saved</span>
+                </div>
+                <p><a href="sample/design-review/website-review/review-decision.md"><code>workspace/things/website-review/review-decision.md</code></a></p>
+                <pre><code># Review decision
+
+Review mobile signup first. Consider the illustration after signup is easy to find.
+
+[Tester feedback](review-notes.md) supports this choice. Revisit it if the next test finds a different blocker.</code></pre>
+              </article>
+              <p class="flow-demo-flows"><a href="/flows/remember-a-decision/">Make a decision you can revisit</a></p>
+            </div>
+            <input class="flow-visually-hidden" type="radio" name="review-task-example" id="review-revise">
+            <label for="review-revise">Revise the brief</label>
+            <div class="flow-demo-state">
+              <article class="flow-demo-chat" aria-label="Your AI assistant">
+                <h3 class="flow-demo-heading"><span class="flow-demo-icon flow-demo-icon-chat" aria-hidden="true"></span>Your AI assistant</h3>
+                <p class="flow-demo-message">Move the review to Monday and revise the brief to say exactly what we’ll test.</p>
+                <p class="flow-demo-reply"><span aria-hidden="true">✧</span><span>After you reviewed both changes, I updated the brief and <a href="sample/design-review/tasks/website-review.ttl">moved the review task to Monday</a>.</span></p>
+              </article>
+              <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong></p>
+              <article class="flow-demo-record" aria-label="Sample Solid Pod record">
+                <div class="flow-demo-heading">
+                  <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Sample Solid Pod</h3>
+                  <span class="flow-demo-status">Updated</span>
+                </div>
+                <p><a href="sample/design-review/website-review/review-brief.md"><code>workspace/things/website-review/review-brief.md</code></a></p>
+                <pre><code># Review brief
+
+Monday: ask a first-time visitor to find signup on a phone.
+Note where they look first. Use the result to decide if the button needs to move.
+
+[Tester feedback](review-notes.md) · [Decision](review-decision.md)</code></pre>
+              </article>
+              <p class="flow-demo-flows"><a href="/flows/revise-a-document/">Revise a document with its sources and feedback</a></p>
+            </div>
+            <input class="flow-visually-hidden" type="radio" name="review-task-example" id="review-share">
+            <label for="review-share">Share an update</label>
+            <div class="flow-demo-state">
+              <article class="flow-demo-chat" aria-label="Your AI assistant">
+                <h3 class="flow-demo-heading"><span class="flow-demo-icon flow-demo-icon-chat" aria-hidden="true"></span>Your AI assistant</h3>
+                <p class="flow-demo-message">Draft an update for the design team from the revised brief.</p>
+                <p class="flow-demo-reply"><span aria-hidden="true">✧</span><span>Please bring one mobile signup observation to Monday’s review.</span></p>
+                <p class="flow-demo-message">I sent it and approved saving this copy.</p>
+              </article>
+              <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong></p>
+              <article class="flow-demo-record" aria-label="Sample Solid Pod record">
+                <div class="flow-demo-heading">
+                  <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Sample Solid Pod</h3>
+                  <span class="flow-demo-status">Saved</span>
+                </div>
+                <p><a href="sample/design-review/website-review/team-update.md"><code>workspace/things/website-review/team-update.md</code></a></p>
+                <pre><code># Message sent to the design team
+
+Sent Monday’s plan to the team chat on Thursday, 15 July.
+
+Please bring one mobile signup observation to Monday’s review.
+[Review brief](review-brief.md)</code></pre>
+              </article>
+              <p class="flow-demo-flows"><a href="/flows/prepare-an-update-from-shared-notes/">Prepare an update people can act on</a></p>
+            </div>
+            <input class="flow-visually-hidden" type="radio" name="review-task-example" id="review-continue">
+            <label for="review-continue">Continue elsewhere</label>
+            <div class="flow-demo-state">
+              <article class="flow-demo-chat" aria-label="Another AI assistant">
+                <h3 class="flow-demo-heading"><span class="flow-demo-icon flow-demo-icon-chat" aria-hidden="true"></span>Another AI assistant</h3>
+                <p class="flow-demo-message">I’m in a different assistant. What’s the next step on the review?</p>
+                <p class="flow-demo-reply"><span aria-hidden="true">✧</span><span>On Monday, ask a first-time visitor to find signup on mobile. That’s the next step in the <a href="sample/design-review/website-review/review-brief.md">revised brief</a> linked to your review task.</span></p>
+              </article>
+              <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong></p>
+              <article class="flow-demo-record" aria-label="Sample Solid Pod record">
+                <div class="flow-demo-heading">
+                  <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Sample Solid Pod</h3>
+                  <span class="flow-demo-status">Retrieved</span>
+                </div>
+                <p><a href="sample/design-review/tasks/website-review.ttl"><code>workspace/things/tasks/website-review.ttl</code></a></p>
+                <pre><code>&lt;#it&gt; a ical:Vtodo;
+    ical:due
+        "2027-07-19T15:00:00.000Z"
+        ^^xsd:dateTime;
+    ical:summary "Review website design";
+    solid:focused false;
+    schema:additionalType "Task";
+    schema:creativeWorkStatus "inbox";
+    schema:url
+        &lt;../website-review/review-brief.md&gt;.</code></pre>
+              </article>
+              <p class="flow-demo-flows"><a href="/flows/pick-up-a-project/">Pick up a project where you left off</a></p>
+            </div>
+            <input class="flow-visually-hidden" type="radio" name="review-task-example" id="review-reuse">
+            <label for="review-reuse">Run it again</label>
+            <div class="flow-demo-state">
+              <article class="flow-demo-chat" aria-label="Your AI assistant">
+                <h3 class="flow-demo-heading"><span class="flow-demo-icon flow-demo-icon-chat" aria-hidden="true"></span>Your AI assistant</h3>
+                <p class="flow-demo-message">We run this review every month. Save the steps as a checklist and use it on the August brief.</p>
+                <p class="flow-demo-reply"><span aria-hidden="true">✧</span><span>After you approved the checklist, I used it with the <a href="sample/design-review/website-review/august-brief.md">August brief</a>. The next step is to collect tester feedback before deciding what to revise.</span></p>
+              </article>
+              <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong></p>
+              <article class="flow-demo-record" aria-label="Sample Solid Pod record">
+                <div class="flow-demo-heading">
+                  <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Sample Solid Pod</h3>
+                  <span class="flow-demo-status">Reused</span>
+                </div>
+                <p><a href="sample/design-review/website-review/review-checklist.md"><code>workspace/things/website-review/review-checklist.md</code></a></p>
+                <pre><code># Monthly website review
+
+I run this review each month and decide what ships.
+1. Read the brief and collect fresh tester feedback.
+2. Compare options and bring the decision back to me.
+3. Keep the final brief and the update I sent.
+
+July lesson: test with a first-time visitor. [July review brief](review-brief.md)</code></pre>
+              </article>
+              <p class="flow-demo-flows"><a href="/flows/keep-a-recurring-responsibility-going/">Keep a recurring responsibility going</a> · <a href="/flows/reuse-a-saved-procedure/">Turn a recurring job into a reusable procedure</a></p>
+            </div>
+            <p class="flow-demo-caption">Fictional records from a local connector run. Open a file path to see the complete record.</p>
+          </div>
+        </fieldset>
       </section>
 
       <section id="sample" aria-labelledby="sample-heading">
