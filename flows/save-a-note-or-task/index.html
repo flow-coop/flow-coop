@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Turn incoming information into records you can use</title>
+    <meta charset="UTF-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; connect-src 'self' https:; img-src 'self' data: https:; font-src 'self' data: https:; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    <link rel="stylesheet" href="/styles/flow.css" />
+    <script type="module" src="/components/load.js"></script>
+  </head>
+  <body>
+    <flow-page>
+      <header>
+        <h1><pos-label></pos-label></h1>
+        <p><pos-description></pos-description></p>
+      </header>
+
+      <section>
+        <h2>Why?</h2>
+        <p>
+          A message can confirm an event, create an obligation, and give you a
+          contact for later. Giving each useful detail a place of its own
+          means you can see it on a calendar, act on it when it’s due, or look
+          it up from the project it belongs to.
+        </p>
+      </section>
+
+      <section>
+        <h2>Example</h2>
+        <p>
+          A venue email confirms a room booking, asks you to pay a deposit by
+          Friday, and names the person who will let you in. Record the booking
+          as an event, the deposit as a task, and link both to the project and
+          the original email. Check the date and amount before saving, and
+          keep only the details you’ll need.
+        </p>
+        <p>
+          If a follow-up email changes the date, update the existing event and
+          check what that means for the deposit. The project still tells you
+          what has been agreed and what you have left to do.
+        </p>
+      </section>
+
+      <import-html src="/templates/related-pages.html"></import-html>
+    </flow-page>
+  </body>
+</html>

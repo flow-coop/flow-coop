@@ -1,0 +1,11 @@
+@prefix schema: <https://schema.org/> .
+
+<#it> schema:name "Answer a question from your own records" ;
+    schema:description "Bring together records from different parts of your life, check what each source supports, and keep an answer you can revisit when new evidence turns up." ;
+    schema:mainEntityOfPage <./> ;
+    schema:creativeWorkStatus "draft" ;
+    schema:isPartOf </topics/agency/index.ttl#it> ;
+    schema:mentions </topics/personal_knowledge/index.ttl#it>,
+                    </topics/learning/index.ttl#it>,
+                    </topics/creative_work/index.ttl#it>,
+                    </topics/communication/index.ttl#it> .
