@@ -262,6 +262,122 @@ ul {
   font-size: 0.85rem;
 }
 
+.flow-visually-hidden {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.flow-example-picker {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.flow-example-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.7rem;
+}
+
+.flow-example-grid > label {
+  grid-row: 1;
+  display: grid;
+  gap: 0.15rem;
+  padding: 0.65rem 0.8rem;
+  border: 1px solid var(--flow-border);
+  border-radius: 8px;
+  cursor: pointer;
+  line-height: 1.3;
+}
+
+.flow-example-grid > label span {
+  color: var(--flow-muted);
+  font-size: 0.85rem;
+}
+
+.flow-example-grid > input:checked + label {
+  border-color: var(--flow-accent-strong);
+  background: var(--flow-surface-raised);
+}
+
+.flow-example-grid > input:focus-visible + label {
+  outline: 2px solid var(--flow-accent-strong);
+  outline-offset: 3px;
+}
+
+.flow-example-panel {
+  display: none;
+  grid-column: 1 / -1;
+}
+
+.flow-example-grid > input:checked + label + .flow-example-panel {
+  display: block;
+}
+
+.flow-demo-walkthrough {
+  margin-block-start: 1rem;
+  border-block-start: 1px solid var(--flow-border);
+}
+
+.flow-demo {
+  margin: 0;
+  padding: clamp(0.7rem, 3vw, 1.65rem);
+  border: 1px solid var(--flow-border);
+  border-radius: 18px;
+  background: var(--flow-surface);
+}
+
+.flow-demo-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.3rem;
+}
+
+.flow-demo-grid > label {
+  display: grid;
+  flex: 1 1 0;
+  place-items: center;
+  min-block-size: 2.75rem;
+  padding: 0.45rem 0.5rem;
+  border-radius: 999px;
+  color: var(--flow-muted);
+  cursor: pointer;
+  font-size: 0.9rem;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.flow-demo-grid > input:checked + label {
+  background: var(--flow-page);
+  color: var(--flow-text);
+  font-weight: 650;
+}
+
+.flow-demo-grid > input:focus-visible + label {
+  outline: 2px solid var(--flow-accent-strong);
+  outline-offset: 3px;
+}
+
+.flow-demo-state {
+  display: none;
+  order: 1;
+  flex: 0 0 100%;
+  gap: 0.8rem;
+  margin-block-start: 0.6rem;
+  padding: clamp(0.6rem, 2vw, 1.15rem);
+  border-radius: 14px;
+  background: var(--flow-page);
+}
+
+.flow-demo-grid > input:checked + label + .flow-demo-state {
+  display: grid;
+}
+
 .flow-editorial-grid {
   gap: 0 clamp(1.5rem, 4vw, 3rem);
 }
