@@ -446,6 +446,16 @@ ul {
   margin: 0;
 }
 
+.flow-demo-message,
+.flow-demo-reply > span:last-child,
+[data-example-story] .flow-conversation p {
+  white-space: pre-line;
+}
+
+.flow-demo-connector {
+  flex-wrap: wrap;
+}
+
 .flow-demo-message {
   justify-self: end;
   max-inline-size: 90%;
