@@ -378,6 +378,225 @@ ul {
   display: grid;
 }
 
+.flow-demo-chat,
+.flow-demo-record {
+  display: grid;
+  gap: 0.9rem;
+  padding: clamp(0.8rem, 2vw, 1.2rem);
+  border-radius: 13px;
+}
+
+.flow-demo-chat {
+  border: 1px solid var(--flow-border);
+  background: var(--flow-surface);
+}
+
+.flow-demo-heading {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin: 0;
+  padding-block-end: 0.8rem;
+  border-block-end: 1px solid var(--flow-border);
+  font-size: 1.04rem;
+  line-height: 1.3;
+}
+
+.flow-demo-heading h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin: 0;
+  font: inherit;
+  font-weight: 650;
+}
+
+.flow-demo-icon {
+  flex: 0 0 auto;
+  position: relative;
+  inline-size: 0.85rem;
+  block-size: 0.7rem;
+  border: 1.5px solid currentColor;
+}
+
+.flow-demo-icon-chat {
+  border-radius: 3px;
+}
+
+.flow-demo-icon-chat::after {
+  position: absolute;
+  inset: auto auto -0.22rem 0.15rem;
+  inline-size: 0.24rem;
+  block-size: 0.24rem;
+  border-inline-start: 1.5px solid currentColor;
+  background: var(--flow-surface);
+  content: "";
+  transform: skewY(-35deg);
+}
+
+.flow-demo-icon-pod {
+  block-size: 0.9rem;
+  border-radius: 50% / 25%;
+}
+
+.flow-demo-icon-pod::after {
+  position: absolute;
+  inset: 0 -1px auto;
+  block-size: 0.34rem;
+  border-block-end: 1.5px solid currentColor;
+  border-radius: 50%;
+  content: "";
+}
+
+.flow-demo-message,
+.flow-demo-reply,
+.flow-demo-connector,
+.flow-demo-record p,
+.flow-demo-flows,
+.flow-demo-caption {
+  margin: 0;
+}
+
+.flow-demo-message,
+.flow-demo-reply > span:last-child,
+[data-example-story] .flow-conversation p {
+  white-space: pre-line;
+}
+
+.flow-demo-connector {
+  flex-wrap: wrap;
+}
+
+.flow-demo-message {
+  justify-self: end;
+  max-inline-size: 90%;
+  padding: 0.65rem 0.9rem;
+  border-radius: 15px;
+  background: var(--flow-page);
+}
+
+.flow-demo-reply {
+  display: flex;
+  gap: 0.55rem;
+}
+
+.flow-demo-reply > span:first-child {
+  flex: 0 0 auto;
+  color: var(--flow-muted);
+}
+
+.flow-demo-connector {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  color: var(--flow-accent-strong);
+}
+
+.flow-demo-connector strong,
+.flow-demo-status {
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  line-height: 1.3;
+}
+
+.flow-demo-connector strong {
+  background: color-mix(in srgb, var(--flow-accent) 15%, var(--flow-surface));
+}
+
+.flow-demo-record {
+  background: #142820;
+  color: #e7f6ed;
+}
+
+.flow-demo-record .flow-demo-heading {
+  justify-content: space-between;
+  border-color: #3d574a;
+}
+
+.flow-demo-record a {
+  color: #b6d7c7;
+}
+
+.flow-demo-record-list {
+  display: grid;
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.flow-demo-record-list li {
+  border: 1px solid #3d574a;
+  border-radius: 0.6rem;
+  overflow-wrap: anywhere;
+}
+
+.flow-demo-record-list summary,
+.flow-demo-record-list li > a {
+  padding: 0.45rem 0.65rem;
+  font-weight: 650;
+}
+
+.flow-demo-record-list summary {
+  cursor: pointer;
+}
+
+.flow-demo-record-list li > a {
+  display: block;
+}
+
+.flow-demo-record-list details[open] > summary {
+  border-block-end: 1px solid #3d574a;
+}
+
+.flow-demo-record-list details > :not(summary) {
+  margin: 0.55rem 0.65rem;
+}
+
+.flow-demo-record-list details > a {
+  display: inline-block;
+  font-size: 0.875rem;
+}
+
+.flow-demo-record-list :where(a, summary, pre):focus-visible {
+  outline-color: #b6d7c7;
+  outline-offset: -2px;
+}
+
+.flow-demo-status {
+  background: #264636;
+  color: #a7e9bc;
+}
+
+.flow-demo-record pre {
+  max-block-size: min(24rem, 55vh);
+  overflow: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.flow-demo-caption {
+  order: 2;
+  flex: 0 0 100%;
+  margin-block-start: 0.5rem;
+}
+
+.flow-demo-caption,
+.flow-demo-flows {
+  color: var(--flow-muted);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 43rem) {
+  .flow-demo-grid > label {
+    flex: 0 0 calc((100% - 0.6rem) / 3);
+    padding-inline: 0.35rem;
+    font-size: 0.875rem;
+  }
+}
+
 .flow-editorial-grid {
   gap: 0 clamp(1.5rem, 4vw, 3rem);
 }
