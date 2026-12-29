@@ -1,0 +1,15 @@
+# Example RDF derived from the fictional story
+@prefix schema: <https://schema.org/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+<#family-update> a schema:Message ;
+    schema:name "Lyon weekend update" ;
+    schema:creativeWorkStatus "Approved copy" ;
+    schema:audience <#family> ;
+    dct:hasFormat <lyon-approved-family-update.md> ;
+    schema:about <../03/linked-records.ttl#replacement-train>, <../02/linked-records.ttl#family-meetup> ;
+    prov:wasDerivedFrom <lyon-weekend-itinerary.md>, <lyon-train-cancellation-notice.md> .
+
+<#family> a schema:Audience ;
+    schema:audienceType "Family" .
