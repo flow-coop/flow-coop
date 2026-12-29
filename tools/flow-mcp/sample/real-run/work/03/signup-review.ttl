@@ -1,0 +1,11 @@
+<#it-metadata> a <https://vocab.noeldemartin.com/crdt/Metadata>;
+    <https://vocab.noeldemartin.com/crdt/createdAt> "2026-12-29T17:06:07.267Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <https://vocab.noeldemartin.com/crdt/resource> <#it>;
+    <https://vocab.noeldemartin.com/crdt/updatedAt> "2026-12-29T17:06:58.493Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>.
+<#it> a <http://www.w3.org/2002/12/cal/ical#Vtodo>;
+    <http://www.w3.org/2002/12/cal/ical#due> "2027-07-19T13:00:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://www.w3.org/2002/12/cal/ical#summary> "Website signup review";
+    <http://www.w3.org/ns/solid/terms#focused> false;
+    <https://schema.org/additionalType> "Task";
+    <https://schema.org/creativeWorkStatus> "inbox";
+    <https://schema.org/url> <signup-review-brief.md>.
