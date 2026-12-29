@@ -1,0 +1,9 @@
+@prefix schema: <https://schema.org/> .
+
+<#it> schema:name "Make a decision you can revisit" ;
+    schema:description "Keep what you decided alongside the alternatives, evidence, and conditions that shaped the choice so you can reconsider it when something changes." ;
+    schema:mainEntityOfPage <./> ;
+    schema:creativeWorkStatus "draft" ;
+    schema:isPartOf </topics/personal_knowledge/index.ttl#it> ;
+    schema:mentions </topics/task_management/index.ttl#it>,
+                    </topics/communication/index.ttl#it> .

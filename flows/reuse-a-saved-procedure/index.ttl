@@ -1,0 +1,9 @@
+@prefix schema: <https://schema.org/> .
+
+<#it> schema:name "Turn a recurring job into a reusable procedure" ;
+    schema:description "Keep the steps, records, and judgement calls that make a job repeatable, then improve the procedure as you learn what works." ;
+    schema:mainEntityOfPage <./> ;
+    schema:creativeWorkStatus "draft" ;
+    schema:isPartOf </topics/personal_knowledge/index.ttl#it> ;
+    schema:mentions </topics/agency/index.ttl#it>,
+                    </topics/learning/index.ttl#it> .

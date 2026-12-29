@@ -5,7 +5,9 @@
     schema:mainEntityOfPage <./> ;
     schema:creativeWorkStatus "draft" ;
     schema:hasPart </flows/find-saved-information/index.ttl#it>,
+                   </flows/remember-a-decision/index.ttl#it>,
                    </flows/save-a-note-or-task/index.ttl#it> ;
     schema:mentions </topics/personal_knowledge/index.ttl#it>,
                     </topics/task_management/index.ttl#it>,
+                    </flows/reuse-a-saved-procedure/index.ttl#it>,
                     </topics/communication/index.ttl#it> .
