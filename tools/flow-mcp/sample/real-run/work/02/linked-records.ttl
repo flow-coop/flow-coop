@@ -1,0 +1,25 @@
+# Example RDF derived from the fictional story
+@prefix schema: <https://schema.org/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+<../01/linked-records.ttl#signup-project>
+    dct:hasPart <#label-decision>, <#review-brief>, <https://pod.example/workspace/things/flow-mcp-story-run-20261229/work/signup-review.ttl#it> ;
+    dct:relation <signup-review.ttl> .
+
+<#label-decision> a schema:ChooseAction ;
+    schema:actionStatus schema:CompletedActionStatus ;
+    schema:object <#change-label> ;
+    schema:description "Try the smaller copy change first. Test placement if another round still finds people scrolling past signup." ;
+    prov:wasDerivedFrom <../01/linked-records.ttl#phone-test>, <signup-decision.md> .
+
+<#change-label> a schema:ReplaceAction ;
+    schema:replacee <#old-label> ;
+    schema:replacer <#new-label> .
+
+<#old-label> schema:name "Get started" .
+<#new-label> schema:name "Create an account" .
+
+<#review-brief> a schema:DigitalDocument ;
+    schema:about <#label-decision> ;
+    dct:hasFormat <signup-review-brief.md> .

@@ -1,0 +1,22 @@
+# Example RDF derived from the fictional story
+@prefix schema: <https://schema.org/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+<#signup-project> a schema:Project ;
+    schema:name "Website signup review" ;
+    dct:hasPart <#launch-goal>, <#phone-test> .
+
+<#launch-goal> a schema:CreativeWork ;
+    schema:name "Launch goal" ;
+    schema:description "A first-time visitor on a phone can find signup on the first screen." ;
+    prov:wasDerivedFrom <signup-launch-brief.md> .
+
+<#phone-test> a schema:Observation ;
+    schema:name "Five-person signup test on phones" ;
+    schema:observationAbout <#launch-goal> ;
+    schema:measuredValue
+        [ a schema:PropertyValue ; schema:name "People tested" ; schema:value 5 ],
+        [ a schema:PropertyValue ; schema:name "Scrolled past the first screen" ; schema:value 2 ],
+        [ a schema:PropertyValue ; schema:name "Mistook the button for a help link" ; schema:value 1 ] ;
+    prov:wasDerivedFrom <signup-test-notes.md> .

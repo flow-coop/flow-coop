@@ -1,0 +1,20 @@
+# Example RDF derived from the fictional story
+@prefix schema: <https://schema.org/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+<../01/linked-records.ttl#lyon-weekend> a schema:Trip ;
+    dct:hasPart <#family-meetup> ;
+    schema:subjectOf <lyon-weekend-itinerary.md> .
+
+<#family-meetup> a schema:Event ;
+    schema:name "Meet Maya at the accommodation" ;
+    schema:startDate "2027-07-17T15:00:00+02:00"^^xsd:dateTime ;
+    schema:location [ a schema:Place ; schema:name "Lyon accommodation" ] ;
+    prov:wasDerivedFrom <lyon-accommodation-confirmation.md>, <lyon-maya-message.md> .
+
+<../01/linked-records.ttl#balance>
+    schema:paymentDueDate "2027-07-16"^^xsd:date ;
+    schema:potentialAction <https://pod.example/workspace/things/flow-mcp-story-run-20261229/personal/lyon-accommodation-payment.ttl#it> ;
+    dct:relation <lyon-accommodation-payment.ttl> .

@@ -1,0 +1,19 @@
+# Example RDF derived from the fictional story
+@prefix schema: <https://schema.org/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+<../01/linked-records.ttl#signup-project> a schema:Project ;
+    schema:name "Website signup review" ;
+    dct:hasPart <https://pod.example/workspace/things/flow-mcp-story-run-20261229/work/signup-review.ttl#it>,
+                <../02/linked-records.ttl#label-decision>,
+                <../02/linked-records.ttl#review-brief> ;
+    dct:relation <signup-review.ttl> .
+
+<../02/linked-records.ttl#label-decision> a schema:ChooseAction ;
+    schema:object <../02/linked-records.ttl#change-label> ;
+    prov:wasDerivedFrom <signup-decision.md>, <signup-test-notes.md> .
+
+<../02/linked-records.ttl#review-brief>
+    dct:hasFormat <signup-review-brief.md> ;
+    schema:about <../03/linked-records.ttl#first-choice-test> .
