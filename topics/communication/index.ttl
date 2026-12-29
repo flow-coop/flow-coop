@@ -6,6 +6,7 @@
     schema:creativeWorkStatus "draft" ;
     schema:hasPart </flows/prepare-an-update-from-shared-notes/index.ttl#it>,
                    </flows/remember-a-decision/index.ttl#it> ;
+    <#tools> </tools/flow-mcp/index.ttl#it> ;
     schema:mentions </flows/find-saved-information/index.ttl#it>,
                     </flows/remember-a-decision/index.ttl#it>,
                     </topics/agency/index.ttl#it>,

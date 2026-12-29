@@ -44,6 +44,19 @@
 
       <import-html src="/templates/topic-flows.html"></import-html>
 
+      <section>
+        <h2>Tools</h2>
+        <ul>
+          <pos-list data-page-rel="index.ttl#tools" fetch>
+            <template>
+              <li>
+                <pos-rich-link rel="https://schema.org/mainEntityOfPage"><pos-label></pos-label></pos-rich-link>
+              </li>
+            </template>
+          </pos-list>
+        </ul>
+      </section>
+
       <p><a href="/about/topics/">How Flow Coop topics are proposed and curated</a></p>
     </flow-page>
   </body>
