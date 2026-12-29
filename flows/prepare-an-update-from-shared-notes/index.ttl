@@ -1,0 +1,8 @@
+@prefix schema: <https://schema.org/> .
+
+<#it> schema:name "Prepare an update people can act on" ;
+    schema:description "Turn shared plans, decisions, and open questions into an update for a particular audience, with a record of what you told them." ;
+    schema:mainEntityOfPage <./> ;
+    schema:creativeWorkStatus "draft" ;
+    schema:isPartOf </topics/communication/index.ttl#it> ;
+    schema:mentions </topics/agency/index.ttl#it> .

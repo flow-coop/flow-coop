@@ -4,7 +4,8 @@
     schema:description "Give people the information they need to understand what happened, make a decision, or act, using sources you can check." ;
     schema:mainEntityOfPage <./> ;
     schema:creativeWorkStatus "draft" ;
-    schema:hasPart </flows/remember-a-decision/index.ttl#it> ;
+    schema:hasPart </flows/prepare-an-update-from-shared-notes/index.ttl#it>,
+                   </flows/remember-a-decision/index.ttl#it> ;
     schema:mentions </flows/find-saved-information/index.ttl#it>,
                     </flows/remember-a-decision/index.ttl#it>,
                     </topics/agency/index.ttl#it>,
