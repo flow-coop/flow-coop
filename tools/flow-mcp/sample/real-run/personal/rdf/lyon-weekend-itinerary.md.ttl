@@ -1,0 +1,19 @@
+@base <https://pod.example/workspace/things/flow-mcp-story-run-20261229/personal/lyon-weekend-itinerary.md.ttl> .
+@prefix schema: <https://schema.org/>.
+@prefix runtime: <https://solid-intents.dev/ns/runtime#>.
+@prefix crdt: <https://vocab.noeldemartin.com/crdt/>.
+@prefix solid: <http://www.w3.org/ns/solid/terms#>.
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#>.
+
+<#it-metadata> a crdt:Metadata;
+    crdt:createdAt "2026-12-29T17:06:22.576Z"^^xsd:dateTime;
+    crdt:resource <#it>;
+    crdt:updatedAt "2026-12-29T17:06:22.576Z"^^xsd:dateTime.
+<#it> a runtime:Document;
+    solid:focused false;
+    schema:additionalType "Document";
+    schema:contentUrl <lyon-weekend-itinerary.md>;
+    schema:creativeWorkStatus "active";
+    schema:encodingFormat "text/markdown";
+    schema:name "lyon-weekend-itinerary.md";
+    runtime:ownsContent <lyon-weekend-itinerary.md>.
