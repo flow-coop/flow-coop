@@ -508,13 +508,60 @@ ul {
   color: #b6d7c7;
 }
 
+.flow-demo-record-list {
+  display: grid;
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.flow-demo-record-list li {
+  border: 1px solid #3d574a;
+  border-radius: 0.6rem;
+  overflow-wrap: anywhere;
+}
+
+.flow-demo-record-list summary,
+.flow-demo-record-list li > a {
+  padding: 0.45rem 0.65rem;
+  font-weight: 650;
+}
+
+.flow-demo-record-list summary {
+  cursor: pointer;
+}
+
+.flow-demo-record-list li > a {
+  display: block;
+}
+
+.flow-demo-record-list details[open] > summary {
+  border-block-end: 1px solid #3d574a;
+}
+
+.flow-demo-record-list details > :not(summary) {
+  margin: 0.55rem 0.65rem;
+}
+
+.flow-demo-record-list details > a {
+  display: inline-block;
+  font-size: 0.875rem;
+}
+
+.flow-demo-record-list :where(a, summary, pre):focus-visible {
+  outline-color: #b6d7c7;
+  outline-offset: -2px;
+}
+
 .flow-demo-status {
   background: #264636;
   color: #a7e9bc;
 }
 
 .flow-demo-record pre {
-  margin: 0;
+  max-block-size: min(24rem, 55vh);
+  overflow: auto;
   white-space: pre-wrap;
   overflow-wrap: anywhere;
 }

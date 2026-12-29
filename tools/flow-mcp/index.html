@@ -98,7 +98,7 @@
 
       <section id="quick-example" aria-labelledby="quick-example-heading">
         <h2 id="quick-example-heading">Try a personal or work example</h2>
-        <p>Follow the prompts, the assistant’s replies, and the records Flow MCP actually saved or read back.</p>
+        <p>Follow the conversations and open any file to see its contents. Each step also includes a connected RDF example that uses the same facts to show how things like people, tasks, bookings and decisions can link to one another.</p>
         <fieldset class="flow-example-picker">
           <legend class="flow-visually-hidden">Choose an example</legend>
           <div class="flow-example-grid">
@@ -120,17 +120,17 @@
 <strong>What we’re still guessing about.</strong> The notes don’t establish why people scrolled, whether the person who misread the label was one of the two who scrolled, or how often either problem occurs among first-time visitors on phones. Placement and wording are both worth investigating, but the test doesn’t tell us which change would help.</span></p>
                       </article>
                       <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong><span>Saved brief and test notes</span></p>
-                      <article class="flow-demo-record" aria-label="Sample Solid Pod record">
+                      <article class="flow-demo-record">
                         <div class="flow-demo-heading">
-                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Record from the Pod run</h3>
+                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Solid Pod records</h3>
                         </div>
-                        <p><a href="sample/real-run/work/01/signup-test-notes.md"><code>signup-test-notes.md</code></a></p>
-                        <pre><code># Signup test notes
-
-Source: Priya
-
-&gt; Two of five people on phones scrolled past the first screen before they found signup. One mistook ‘Get started’ for a link to the help page.</code></pre>
-                        <p><a href="sample/real-run/work/01/signup-launch-brief.md">signup-launch-brief.md</a></p>
+                        <ul class="flow-demo-record-list">
+                          <li><a href="sample/real-run/work/01/linked-records.ttl">Connected RDF example</a></li>
+                          <li><a href="sample/real-run/work/01/signup-test-notes.md">signup-test-notes.md</a></li>
+                          <li><a href="sample/real-run/work/rdf/signup-test-notes.md.ttl">signup-test-notes.md · RDF description</a></li>
+                          <li><a href="sample/real-run/work/01/signup-launch-brief.md">signup-launch-brief.md</a></li>
+                          <li><a href="sample/real-run/work/rdf/signup-launch-brief.md.ttl">signup-launch-brief.md · RDF description</a></li>
+                        </ul>
                       </article>
                       <p class="flow-demo-flows"><a href="/flows/save-a-note-or-task/">Turn incoming information into records you can use</a> · <a href="/flows/find-saved-information/">Answer a question from your own records</a></p>
                     </div>
@@ -144,19 +144,20 @@ Source: Priya
 I created the review task and linked the brief. It’s due <strong>Friday, 16 July 2027 at 15:00 Paris time</strong>. <a href="sample/real-run/work/02/signup-review.ttl">Website signup review</a></span></p>
                       </article>
                       <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong><span>Saved decision, brief and task</span></p>
-                      <article class="flow-demo-record" aria-label="Sample Solid Pod record">
+                      <article class="flow-demo-record">
                         <div class="flow-demo-heading">
-                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Record from the Pod run</h3>
+                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Solid Pod records</h3>
                         </div>
-                        <p><a href="sample/real-run/work/02/signup-decision.md"><code>signup-decision.md</code></a></p>
-                        <pre><code># Signup decision
-
-Try changing “Get started” to “Create an account” first. It is the smaller change, and one participant in Priya’s phone test mistook “Get started” for a link to help.
-
-The other option is to move the signup button higher on the page. Test placement if another round still finds people scrolling past the first screen before finding signup.
-
-[Jules’s launch brief](signup-launch-brief.md) sets the goal of finding signup on the first screen on a phone. [Priya’s test notes](signup-test-notes.md) record that two of five participants scrolled past the first screen and one misread the label. The notes do not establish why participants scrolled.</code></pre>
-                        <p><a href="sample/real-run/work/02/signup-review-brief.md">signup-review-brief.md</a> · <a href="sample/real-run/work/02/signup-review.ttl">signup-review.ttl</a> · <a href="sample/real-run/work/02/signup-test-notes.md">signup-test-notes.md</a> · <a href="sample/real-run/work/02/signup-launch-brief.md">signup-launch-brief.md</a></p>
+                        <ul class="flow-demo-record-list">
+                          <li><a href="sample/real-run/work/02/linked-records.ttl">Connected RDF example</a></li>
+                          <li><a href="sample/real-run/work/02/signup-review.ttl">signup-review.ttl</a></li>
+                          <li><a href="sample/real-run/work/02/signup-decision.md">signup-decision.md</a></li>
+                          <li><a href="sample/real-run/work/rdf/signup-decision.md.ttl">signup-decision.md · RDF description</a></li>
+                          <li><a href="sample/real-run/work/02/signup-review-brief.md">signup-review-brief.md</a></li>
+                          <li><a href="sample/real-run/work/rdf/signup-review-brief.md.ttl">signup-review-brief.md · RDF description</a></li>
+                          <li><a href="sample/real-run/work/02/signup-test-notes.md">signup-test-notes.md</a></li>
+                          <li><a href="sample/real-run/work/02/signup-launch-brief.md">signup-launch-brief.md</a></li>
+                        </ul>
                       </article>
                       <p class="flow-demo-flows"><a href="/flows/remember-a-decision/">Make a decision you can revisit</a></p>
                     </div>
@@ -170,23 +171,18 @@ The other option is to move the signup button higher on the page. Test placement
 The brief now says to show a new visitor the first screen on a phone, ask where they’d go to open an account, and record their first choice before explaining anything. It still links to Jules’s launch goal and Priya’s original test notes. <a href="sample/real-run/work/03/signup-review-brief.md">Review brief</a></span></p>
                       </article>
                       <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong><span>Updated task and brief</span></p>
-                      <article class="flow-demo-record" aria-label="Sample Solid Pod record">
+                      <article class="flow-demo-record">
                         <div class="flow-demo-heading">
-                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Record from the Pod run</h3>
+                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Solid Pod records</h3>
                         </div>
-                        <p><a href="sample/real-run/work/03/signup-review-brief.md"><code>signup-review-brief.md</code></a></p>
-                        <pre><code># Signup review brief
-
-**Goal.** A first-time visitor on a phone should find signup without scrolling past the first screen. [Launch brief](signup-launch-brief.md)
-
-**What we saw.** Two of five phone testers scrolled past the first screen before finding signup. One mistook “Get started” for a link to help. [Test notes](signup-test-notes.md)
-
-**What we’ll try.** Change the label to “Create an account” first. It’s the smaller change and addresses the observed misunderstanding. If another round still finds people scrolling past the first screen before finding signup, test moving the button higher. [Decision and options](signup-decision.md)
-
-**Review.** Monday, 19 July 2027 at 15:00 Paris time. Check whether people understood the new label and whether they found signup on the first screen.
-
-**Test procedure.** Show the first screen on a phone to a new visitor. Ask where they’d go to open an account, and record their first choice before explaining anything.</code></pre>
-                        <p><a href="sample/real-run/work/03/signup-review.ttl">signup-review.ttl</a> · <a href="sample/real-run/work/03/signup-decision.md">signup-decision.md</a> · <a href="sample/real-run/work/03/signup-test-notes.md">signup-test-notes.md</a> · <a href="sample/real-run/work/03/signup-launch-brief.md">signup-launch-brief.md</a></p>
+                        <ul class="flow-demo-record-list">
+                          <li><a href="sample/real-run/work/03/linked-records.ttl">Connected RDF example</a></li>
+                          <li><a href="sample/real-run/work/03/signup-review.ttl">signup-review.ttl</a></li>
+                          <li><a href="sample/real-run/work/03/signup-review-brief.md">signup-review-brief.md</a></li>
+                          <li><a href="sample/real-run/work/03/signup-decision.md">signup-decision.md</a></li>
+                          <li><a href="sample/real-run/work/03/signup-test-notes.md">signup-test-notes.md</a></li>
+                          <li><a href="sample/real-run/work/03/signup-launch-brief.md">signup-launch-brief.md</a></li>
+                        </ul>
                       </article>
                       <p class="flow-demo-flows"><a href="/flows/revise-a-document/">Revise a document with its sources and feedback</a></p>
                     </div>
@@ -204,23 +200,19 @@ We’re starting with the button label. We’ll try “Create an account” beca
 Thanks!</span></p><p class="flow-demo-message">That’s the message I’d use. Save this copy beside the brief and label it as approved copy for the design team.</p><p class="flow-demo-reply"><span aria-hidden="true">✧</span><span>I saved the exact message beside the revised review brief, labeled it “Approved copy for the design team,” and linked it to the brief. <a href="sample/real-run/work/04/signup-design-team-approved-copy.md">Approved copy</a></span></p>
                       </article>
                       <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong><span>Approved copy saved</span></p>
-                      <article class="flow-demo-record" aria-label="Sample Solid Pod record">
+                      <article class="flow-demo-record">
                         <div class="flow-demo-heading">
-                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Record from the Pod run</h3>
+                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Solid Pod records</h3>
                         </div>
-                        <p><a href="sample/real-run/work/04/signup-design-team-approved-copy.md"><code>signup-design-team-approved-copy.md</code></a></p>
-                        <pre><code># Approved copy for the design team
-
-[Revised signup review brief](signup-review-brief.md)
-
-Hi team,
-
-Please bring one observation about how people find signup on a phone to our review on Monday, 19 July 2027 at 15:00 Paris time.
-
-We’re starting with the button label. We’ll try “Create an account” because one tester thought “Get started” led to help. In the next test, we’ll show a new visitor the first screen on a phone, ask where they’d go to open an account, and record their first choice before explaining anything.
-
-Thanks!</code></pre>
-                        <p><a href="sample/real-run/work/04/signup-review-brief.md">signup-review-brief.md</a></p>
+                        <ul class="flow-demo-record-list">
+                          <li><a href="sample/real-run/work/04/linked-records.ttl">Connected RDF example</a></li>
+                          <li><a href="sample/real-run/work/04/signup-design-team-approved-copy.md">signup-design-team-approved-copy.md</a></li>
+                          <li><a href="sample/real-run/work/rdf/signup-design-team-approved-copy.md.ttl">signup-design-team-approved-copy.md · RDF description</a></li>
+                          <li><a href="sample/real-run/work/04/signup-review-brief.md">signup-review-brief.md</a></li>
+                          <li><a href="sample/real-run/work/04/signup-decision.md">signup-decision.md</a></li>
+                          <li><a href="sample/real-run/work/04/signup-launch-brief.md">signup-launch-brief.md</a></li>
+                          <li><a href="sample/real-run/work/04/signup-test-notes.md">signup-test-notes.md</a></li>
+                        </ul>
                       </article>
                       <p class="flow-demo-flows"><a href="/flows/prepare-an-update-from-shared-notes/">Prepare an update people can act on</a></p>
                     </div>
@@ -238,19 +230,18 @@ We chose the label change first because it’s the smaller change and one of fiv
 <a href="sample/real-run/work/05/signup-review.ttl">Website signup review task</a> · <a href="sample/real-run/work/05/signup-review-brief.md">Signup review brief</a></span></p>
                       </article>
                       <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong><span>Read in a new session</span></p>
-                      <article class="flow-demo-record" aria-label="Sample Solid Pod record">
+                      <article class="flow-demo-record">
                         <div class="flow-demo-heading">
-                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Record from the Pod run</h3>
+                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Solid Pod records</h3>
                         </div>
-                        <p><a href="sample/real-run/work/05/signup-review.ttl"><code>signup-review.ttl</code></a></p>
-                        <pre><code>&lt;#it&gt; a ical:Vtodo;
-    ical:due &quot;2027-07-19T13:00:00.000Z&quot;^^xsd:dateTime;
-    ical:summary &quot;Website signup review&quot;;
-    solid:focused false;
-    schema:additionalType &quot;Task&quot;;
-    schema:creativeWorkStatus &quot;inbox&quot;;
-    schema:url &lt;signup-review-brief.md&gt;.</code></pre>
-                        <p><a href="sample/real-run/work/05/signup-review-brief.md">signup-review-brief.md</a> · <a href="sample/real-run/work/05/signup-decision.md">signup-decision.md</a></p>
+                        <ul class="flow-demo-record-list">
+                          <li><a href="sample/real-run/work/05/linked-records.ttl">Connected RDF example</a></li>
+                          <li><a href="sample/real-run/work/05/signup-review.ttl">signup-review.ttl</a></li>
+                          <li><a href="sample/real-run/work/05/signup-review-brief.md">signup-review-brief.md</a></li>
+                          <li><a href="sample/real-run/work/05/signup-decision.md">signup-decision.md</a></li>
+                          <li><a href="sample/real-run/work/05/signup-launch-brief.md">signup-launch-brief.md</a></li>
+                          <li><a href="sample/real-run/work/05/signup-test-notes.md">signup-test-notes.md</a></li>
+                        </ul>
                       </article>
                       <p class="flow-demo-flows"><a href="/flows/pick-up-a-project/">Pick up a project where you left off</a></p>
                     </div>
@@ -266,25 +257,25 @@ I saved the checklist and logged the missing observation as an open point for Au
 <a href="sample/real-run/work/06/signup-monthly-review-checklist.md">Monthly signup review checklist</a> · <a href="sample/real-run/work/06/signup-august-review.md">August signup review</a></span></p>
                       </article>
                       <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong><span>Checklist and next step saved</span></p>
-                      <article class="flow-demo-record" aria-label="Sample Solid Pod record">
+                      <article class="flow-demo-record">
                         <div class="flow-demo-heading">
-                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Record from the Pod run</h3>
+                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Solid Pod records</h3>
                         </div>
-                        <p><a href="sample/real-run/work/06/signup-august-review.md"><code>signup-august-review.md</code></a></p>
-                        <pre><code># August website signup review
-
-The review date and owner are set. No fresh tester note has arrived.
-
-- [x] Confirm the review date and owner.
-- [ ] First action: run a phone test with a first-time visitor. Show them the first screen with “Create an account,” ask where they’d go to open an account, and record their first choice before explaining anything. Note whether they understood the label and found signup without scrolling past the first screen.
-- [ ] Open point for the August review: did the tester understand the label and find signup on the first screen? Bring the observation and any proposed placement change to the person who requested the checklist. If the note is still missing at the review, carry this point forward. Keep the current placement until they decide whether to test moving the button.
-
-[Monthly signup review checklist](signup-monthly-review-checklist.md)</code></pre>
-                        <p><a href="sample/real-run/work/06/signup-monthly-review-checklist.md">signup-monthly-review-checklist.md</a> · <a href="sample/real-run/work/06/signup-review-brief.md">signup-review-brief.md</a></p>
+                        <ul class="flow-demo-record-list">
+                          <li><a href="sample/real-run/work/06/linked-records.ttl">Connected RDF example</a></li>
+                          <li><a href="sample/real-run/work/06/signup-august-review.md">signup-august-review.md</a></li>
+                          <li><a href="sample/real-run/work/rdf/signup-august-review.md.ttl">signup-august-review.md · RDF description</a></li>
+                          <li><a href="sample/real-run/work/06/signup-monthly-review-checklist.md">signup-monthly-review-checklist.md</a></li>
+                          <li><a href="sample/real-run/work/rdf/signup-monthly-review-checklist.md.ttl">signup-monthly-review-checklist.md · RDF description</a></li>
+                          <li><a href="sample/real-run/work/06/signup-review-brief.md">signup-review-brief.md</a></li>
+                          <li><a href="sample/real-run/work/06/signup-decision.md">signup-decision.md</a></li>
+                          <li><a href="sample/real-run/work/06/signup-launch-brief.md">signup-launch-brief.md</a></li>
+                          <li><a href="sample/real-run/work/06/signup-test-notes.md">signup-test-notes.md</a></li>
+                        </ul>
                       </article>
                       <p class="flow-demo-flows"><a href="/flows/keep-a-recurring-responsibility-going/">Keep a recurring responsibility going</a> · <a href="/flows/reuse-a-saved-procedure/">Turn a recurring job into a reusable procedure</a></p>
                     </div>
-                  <p class="flow-demo-caption">Scripted prompts run through Cairn on a Solid Pod. The reply is from the run. Open a file to see the full record with the Pod address anonymised.</p>
+                  <p class="flow-demo-caption">These conversations ran on a Solid Pod with fictional data. RDF descriptions are current Pod readbacks. The connected RDF examples show how the story’s facts can be linked. Pod addresses are anonymised.</p>
                 </div>
               </fieldset>
               <details class="flow-disclosures flow-demo-walkthrough" id="work-story" data-example-story="work">
@@ -359,17 +350,19 @@ I saved the checklist and logged the missing observation as an open point for Au
 - <strong>Meeting Maya</strong> — I’d suggest <strong>15:30 on Saturday</strong> at a café near where she arrives. That gives her an hour after her 14:30 arrival.</span></p>
                       </article>
                       <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong><span>Saved three sources</span></p>
-                      <article class="flow-demo-record" aria-label="Sample Solid Pod record">
+                      <article class="flow-demo-record">
                         <div class="flow-demo-heading">
-                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Record from the Pod run</h3>
+                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Solid Pod records</h3>
                         </div>
-                        <p><a href="sample/real-run/personal/01/lyon-accommodation-confirmation.md"><code>lyon-accommodation-confirmation.md</code></a></p>
-                        <pre><code># Lyon family weekend — accommodation confirmation
-
-Deposit received.
-Balance: €240 due Friday, 16 July 2027.
-Check-in: from 15:00 on Saturday, 17 July 2027.</code></pre>
-                        <p><a href="sample/real-run/personal/01/lyon-train-receipt.md">lyon-train-receipt.md</a> · <a href="sample/real-run/personal/01/lyon-maya-message.md">lyon-maya-message.md</a></p>
+                        <ul class="flow-demo-record-list">
+                          <li><a href="sample/real-run/personal/01/linked-records.ttl">Connected RDF example</a></li>
+                          <li><a href="sample/real-run/personal/01/lyon-accommodation-confirmation.md">lyon-accommodation-confirmation.md</a></li>
+                          <li><a href="sample/real-run/personal/rdf/lyon-accommodation-confirmation.md.ttl">lyon-accommodation-confirmation.md · RDF description</a></li>
+                          <li><a href="sample/real-run/personal/01/lyon-train-receipt.md">lyon-train-receipt.md</a></li>
+                          <li><a href="sample/real-run/personal/rdf/lyon-train-receipt.md.ttl">lyon-train-receipt.md · RDF description</a></li>
+                          <li><a href="sample/real-run/personal/01/lyon-maya-message.md">lyon-maya-message.md</a></li>
+                          <li><a href="sample/real-run/personal/rdf/lyon-maya-message.md.ttl">lyon-maya-message.md · RDF description</a></li>
+                        </ul>
                       </article>
                       <p class="flow-demo-flows"><a href="/flows/save-a-note-or-task/">Turn incoming information into records you can use</a> · <a href="/flows/find-saved-information/">Answer a question from your own records</a></p>
                     </div>
@@ -390,23 +383,19 @@ The €168 train fare is paid in full, and the accommodation deposit was receive
 I created a separate Cairn task to <strong>pay the €240 balance on Thursday, 15 July at 18:00 Lyon time</strong>.</span></p>
                       </article>
                       <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong><span>Saved itinerary and payment task</span></p>
-                      <article class="flow-demo-record" aria-label="Sample Solid Pod record">
+                      <article class="flow-demo-record">
                         <div class="flow-demo-heading">
-                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Record from the Pod run</h3>
+                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Solid Pod records</h3>
                         </div>
-                        <p><a href="sample/real-run/personal/02/lyon-weekend-itinerary.md"><code>lyon-weekend-itinerary.md</code></a></p>
-                        <pre><code># Lyon family weekend itinerary
-
-Saturday, 17 July 2027. All times are local to Lyon.
-
-- 09:10 — Train departs.
-- 11:35 — Train arrives in Lyon.
-- Lunch near the station after arrival.
-- 14:30 — Maya arrives in Lyon.
-- From 15:00 — Check in and meet Maya at the accommodation.
-
-The €168 train fare is paid in full. The accommodation deposit was received, and the €240 balance is due to the provider on Friday, 16 July 2027.</code></pre>
-                        <p><a href="sample/real-run/personal/02/lyon-accommodation-payment.ttl">lyon-accommodation-payment.ttl</a> · <a href="sample/real-run/personal/02/lyon-accommodation-confirmation.md">lyon-accommodation-confirmation.md</a> · <a href="sample/real-run/personal/02/lyon-train-receipt.md">lyon-train-receipt.md</a> · <a href="sample/real-run/personal/02/lyon-maya-message.md">lyon-maya-message.md</a></p>
+                        <ul class="flow-demo-record-list">
+                          <li><a href="sample/real-run/personal/02/linked-records.ttl">Connected RDF example</a></li>
+                          <li><a href="sample/real-run/personal/02/lyon-accommodation-payment.ttl">lyon-accommodation-payment.ttl</a></li>
+                          <li><a href="sample/real-run/personal/02/lyon-weekend-itinerary.md">lyon-weekend-itinerary.md</a></li>
+                          <li><a href="sample/real-run/personal/rdf/lyon-weekend-itinerary.md.ttl">lyon-weekend-itinerary.md · RDF description</a></li>
+                          <li><a href="sample/real-run/personal/02/lyon-accommodation-confirmation.md">lyon-accommodation-confirmation.md</a></li>
+                          <li><a href="sample/real-run/personal/02/lyon-train-receipt.md">lyon-train-receipt.md</a></li>
+                          <li><a href="sample/real-run/personal/02/lyon-maya-message.md">lyon-maya-message.md</a></li>
+                        </ul>
                       </article>
                       <p class="flow-demo-flows"><a href="/flows/save-a-note-or-task/">Turn incoming information into records you can use</a></p>
                     </div>
@@ -428,23 +417,18 @@ I recorded why you chose this plan. The 09:10 was cancelled, your existing ticke
 If you arrive after <strong>15:00</strong>, you’ll agree on a new meeting time with Maya at the accommodation.</span></p>
                       </article>
                       <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong><span>Notice saved and itinerary revised</span></p>
-                      <article class="flow-demo-record" aria-label="Sample Solid Pod record">
+                      <article class="flow-demo-record">
                         <div class="flow-demo-heading">
-                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Record from the Pod run</h3>
+                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Solid Pod records</h3>
                         </div>
-                        <p><a href="sample/real-run/personal/03/lyon-weekend-itinerary.md"><code>lyon-weekend-itinerary.md</code></a></p>
-                        <pre><code># Lyon family weekend itinerary
-
-Saturday, 17 July 2027. All times are local to Lyon.
-
-- 11:40 — Take the replacement train.
-- 14:05 — Arrive in Lyon and head straight to the accommodation.
-- 14:30 — Maya arrives in Lyon.
-- From 15:00 — Check in and meet Maya at the accommodation.
-- If we arrive after 15:00, agree on a new meeting time with Maya at the accommodation.
-
-We chose the 11:40 because the 09:10 was cancelled and our existing tickets are accepted at no extra fare. Going straight to the accommodation gives us up to 55 minutes from the scheduled arrival to the 15:00 check-in and meetup.</code></pre>
-                        <p><a href="sample/real-run/personal/03/lyon-train-cancellation-notice.md">lyon-train-cancellation-notice.md</a> · <a href="sample/real-run/personal/03/lyon-accommodation-confirmation.md">lyon-accommodation-confirmation.md</a> · <a href="sample/real-run/personal/03/lyon-maya-message.md">lyon-maya-message.md</a> · <a href="sample/real-run/personal/03/lyon-accommodation-payment.ttl">lyon-accommodation-payment.ttl</a></p>
+                        <ul class="flow-demo-record-list">
+                          <li><a href="sample/real-run/personal/03/linked-records.ttl">Connected RDF example</a></li>
+                          <li><a href="sample/real-run/personal/03/lyon-accommodation-payment.ttl">lyon-accommodation-payment.ttl</a></li>
+                          <li><a href="sample/real-run/personal/03/lyon-weekend-itinerary.md">lyon-weekend-itinerary.md</a></li>
+                          <li><a href="sample/real-run/personal/03/lyon-train-cancellation-notice.md">lyon-train-cancellation-notice.md</a></li>
+                          <li><a href="sample/real-run/personal/03/lyon-accommodation-confirmation.md">lyon-accommodation-confirmation.md</a></li>
+                          <li><a href="sample/real-run/personal/03/lyon-maya-message.md">lyon-maya-message.md</a></li>
+                        </ul>
                       </article>
                       <p class="flow-demo-flows"><a href="/flows/remember-a-decision/">Make a decision you can revisit</a> · <a href="/flows/revise-a-document/">Revise a document with its sources and feedback</a></p>
                     </div>
@@ -456,19 +440,16 @@ We chose the 11:40 because the 09:10 was cancelled and our existing tickets are 
                         <p class="flow-demo-message">Draft a short message from the updated itinerary. Give people the current train time and one clear place and time to meet. I’ll decide what to send.</p><p class="flow-demo-reply"><span aria-hidden="true">✧</span><span>&gt; Hi everyone! On Saturday, 17 July, we’re taking the 11:40 train and arriving in Lyon at 14:05. Let’s meet at the accommodation at 15:00. If we’re running late, we’ll agree on a new time.</span></p><p class="flow-demo-message">That’s the version I’d send. Save the exact copy with the trip as the approved family update.</p><p class="flow-demo-reply"><span aria-hidden="true">✧</span><span>I saved your exact wording as the <a href="sample/real-run/personal/04/lyon-approved-family-update.md">approved family update</a>, with Family as the audience and a link to the current Lyon itinerary. It’s ready to copy when you decide to send it.</span></p>
                       </article>
                       <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong><span>Approved copy saved</span></p>
-                      <article class="flow-demo-record" aria-label="Sample Solid Pod record">
+                      <article class="flow-demo-record">
                         <div class="flow-demo-heading">
-                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Record from the Pod run</h3>
+                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Solid Pod records</h3>
                         </div>
-                        <p><a href="sample/real-run/personal/04/lyon-approved-family-update.md"><code>lyon-approved-family-update.md</code></a></p>
-                        <pre><code># Approved family update — Lyon weekend
-
-Audience: Family.
-
-Trip: [Lyon weekend itinerary](lyon-weekend-itinerary.md)
-
-Hi everyone! On Saturday, 17 July, we’re taking the 11:40 train and arriving in Lyon at 14:05. Let’s meet at the accommodation at 15:00. If we’re running late, we’ll agree on a new time.</code></pre>
-                        <p><a href="sample/real-run/personal/04/lyon-weekend-itinerary.md">lyon-weekend-itinerary.md</a> · <a href="sample/real-run/personal/04/lyon-train-cancellation-notice.md">lyon-train-cancellation-notice.md</a></p>
+                        <ul class="flow-demo-record-list">
+                          <li><a href="sample/real-run/personal/04/linked-records.ttl">Connected RDF example</a></li>
+                          <li><a href="sample/real-run/personal/04/lyon-approved-family-update.md">lyon-approved-family-update.md</a></li>
+                          <li><a href="sample/real-run/personal/04/lyon-weekend-itinerary.md">lyon-weekend-itinerary.md</a></li>
+                          <li><a href="sample/real-run/personal/04/lyon-train-cancellation-notice.md">lyon-train-cancellation-notice.md</a></li>
+                        </ul>
                       </article>
                       <p class="flow-demo-flows"><a href="/flows/prepare-an-update-from-shared-notes/">Prepare an update people can act on</a></p>
                     </div>
@@ -482,23 +463,19 @@ Hi everyone! On Saturday, 17 July, we’re taking the 11:40 train and arriving i
 The original <strong>09:10 train</strong>, which was due in Lyon at <strong>11:35</strong>, was cancelled. Your existing tickets are accepted on the 11:40 at no extra fare. <a href="sample/real-run/personal/05/lyon-train-cancellation-notice.md">Cancellation notice</a></span></p>
                       </article>
                       <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong><span>Read in a new session</span></p>
-                      <article class="flow-demo-record" aria-label="Sample Solid Pod record">
+                      <article class="flow-demo-record">
                         <div class="flow-demo-heading">
-                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Record from the Pod run</h3>
+                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Solid Pod records</h3>
                         </div>
-                        <p><a href="sample/real-run/personal/05/lyon-weekend-itinerary.md"><code>lyon-weekend-itinerary.md</code></a></p>
-                        <pre><code># Lyon family weekend itinerary
-
-Saturday, 17 July 2027. All times are local to Lyon.
-
-- 11:40 — Take the replacement train.
-- 14:05 — Arrive in Lyon and head straight to the accommodation.
-- 14:30 — Maya arrives in Lyon.
-- From 15:00 — Check in and meet Maya at the accommodation.
-- If we arrive after 15:00, agree on a new meeting time with Maya at the accommodation.
-
-We chose the 11:40 because the 09:10 was cancelled and our existing tickets are accepted at no extra fare. Going straight to the accommodation gives us up to 55 minutes from the scheduled arrival to the 15:00 check-in and meetup.</code></pre>
-                        <p><a href="sample/real-run/personal/05/lyon-train-cancellation-notice.md">lyon-train-cancellation-notice.md</a> · <a href="sample/real-run/personal/05/lyon-train-receipt.md">lyon-train-receipt.md</a> · <a href="sample/real-run/personal/05/lyon-accommodation-confirmation.md">lyon-accommodation-confirmation.md</a> · <a href="sample/real-run/personal/05/lyon-maya-message.md">lyon-maya-message.md</a> · <a href="sample/real-run/personal/05/lyon-approved-family-update.md">lyon-approved-family-update.md</a></p>
+                        <ul class="flow-demo-record-list">
+                          <li><a href="sample/real-run/personal/05/linked-records.ttl">Connected RDF example</a></li>
+                          <li><a href="sample/real-run/personal/05/lyon-weekend-itinerary.md">lyon-weekend-itinerary.md</a></li>
+                          <li><a href="sample/real-run/personal/05/lyon-train-cancellation-notice.md">lyon-train-cancellation-notice.md</a></li>
+                          <li><a href="sample/real-run/personal/05/lyon-train-receipt.md">lyon-train-receipt.md</a></li>
+                          <li><a href="sample/real-run/personal/05/lyon-accommodation-confirmation.md">lyon-accommodation-confirmation.md</a></li>
+                          <li><a href="sample/real-run/personal/05/lyon-maya-message.md">lyon-maya-message.md</a></li>
+                          <li><a href="sample/real-run/personal/05/lyon-approved-family-update.md">lyon-approved-family-update.md</a></li>
+                        </ul>
                       </article>
                       <p class="flow-demo-flows"><a href="/flows/pick-up-a-project/">Pick up a project where you left off</a></p>
                     </div>
@@ -514,22 +491,21 @@ We chose the 11:40 because the 09:10 was cancelled and our existing tickets are 
 For Annecy, the <strong>€180 is due Friday, 8 October 2027</strong>. Check the train operator’s live status that Friday and again on Saturday before leaving for the station.</span></p>
                       </article>
                       <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong><span>Checklist saved and applied</span></p>
-                      <article class="flow-demo-record" aria-label="Sample Solid Pod record">
+                      <article class="flow-demo-record">
                         <div class="flow-demo-heading">
-                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Record from the Pod run</h3>
+                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Solid Pod records</h3>
                         </div>
-                        <p><a href="sample/real-run/personal/06/family-weekend-checklist.md"><code>family-weekend-checklist.md</code></a></p>
-                        <pre><code># Family weekend checklist
-
-- Save the booking confirmation and note the payment deadline, check-in time, and address.
-- Ask the accommodation whether it can hold bags before check-in. Record the drop-off location, earliest drop-off time, and any fee or reservation requirement. If it cannot hold bags, confirm a station locker or another luggage-storage location and its hours.
-- Record the train and everyone’s arrival times. Recheck the train operator’s live status the day before travel and again before leaving for the station. If the train changes, verify the replacement and ticket validity, then update the itinerary.
-- Give everyone the meeting place and time, plus what to do if someone is delayed.</code></pre>
-                        <p><a href="sample/real-run/personal/06/annecy-weekend-confirmation.md">annecy-weekend-confirmation.md</a> · <a href="sample/real-run/personal/06/lyon-weekend-itinerary.md">lyon-weekend-itinerary.md</a></p>
+                        <ul class="flow-demo-record-list">
+                          <li><a href="sample/real-run/personal/06/linked-records.ttl">Connected RDF example</a></li>
+                          <li><a href="sample/real-run/personal/06/family-weekend-checklist.md">family-weekend-checklist.md</a></li>
+                          <li><a href="sample/real-run/personal/06/annecy-weekend-confirmation.md">annecy-weekend-confirmation.md</a></li>
+                          <li><a href="sample/real-run/personal/rdf/annecy-weekend-confirmation.md.ttl">annecy-weekend-confirmation.md · RDF description</a></li>
+                          <li><a href="sample/real-run/personal/06/lyon-weekend-itinerary.md">lyon-weekend-itinerary.md</a></li>
+                        </ul>
                       </article>
                       <p class="flow-demo-flows"><a href="/flows/keep-a-recurring-responsibility-going/">Keep a recurring responsibility going</a> · <a href="/flows/reuse-a-saved-procedure/">Turn a recurring job into a reusable procedure</a></p>
                     </div>
-                  <p class="flow-demo-caption">Scripted prompts run through Cairn on a Solid Pod. The reply is from the run. Open a file to see the full record with the Pod address anonymised.</p>
+                  <p class="flow-demo-caption">These conversations ran on a Solid Pod with fictional data. RDF descriptions are current Pod readbacks. The connected RDF examples show how the story’s facts can be linked. Pod addresses are anonymised.</p>
                 </div>
               </fieldset>
               <details class="flow-disclosures flow-demo-walkthrough" id="sample" data-example-story="personal">
