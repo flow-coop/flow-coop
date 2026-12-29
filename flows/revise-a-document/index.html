@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Revise a document with its sources and feedback</title>
+    <meta charset="UTF-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; connect-src 'self' https:; img-src 'self' data: https:; font-src 'self' data: https:; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    <link rel="stylesheet" href="/styles/flow.css" />
+    <script type="module" src="/components/load.js"></script>
+  </head>
+  <body>
+    <flow-page>
+      <header>
+        <h1><pos-label></pos-label></h1>
+        <p><pos-description></pos-description></p>
+      </header>
+
+      <section>
+        <h2>Why?</h2>
+        <p>
+          The right edit depends on what the document is trying to do and who
+          it’s for. Keeping the draft linked to the brief, evidence, and
+          feedback makes it easier to weigh suggestions and carry the reasons
+          for an edit into the next version.
+        </p>
+      </section>
+
+      <section>
+        <h2>Example</h2>
+        <p>
+          Volunteers say that first-time visitors struggle with the
+          introduction to your exhibition. Look at their feedback beside the
+          current text and the exhibition brief. Try moving the key idea
+          earlier, then check whether the new introduction still reflects the
+          evidence and sounds like you.
+        </p>
+        <p>
+          Compare the versions, choose the changes to keep, and save the
+          revision with the feedback that prompted it. If a collaborator has
+          edited the draft since you started, review their version before you
+          settle on yours.
+        </p>
+      </section>
+
+      <import-html src="/templates/related-pages.html"></import-html>
+    </flow-page>
+  </body>
+</html>

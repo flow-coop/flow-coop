@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Prepare an update people can act on</title>
+    <meta charset="UTF-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; connect-src 'self' https:; img-src 'self' data: https:; font-src 'self' data: https:; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    <link rel="stylesheet" href="/styles/flow.css" />
+    <script type="module" src="/components/load.js"></script>
+  </head>
+  <body>
+    <flow-page>
+      <header>
+        <h1><pos-label></pos-label></h1>
+        <p><pos-description></pos-description></p>
+      </header>
+
+      <section>
+        <h2>Why?</h2>
+        <p>
+          People can act on an update when they know what’s settled, what they
+          need to do, and what’s still open. Working from shared records lets
+          you check the details and choose what belongs with each audience.
+        </p>
+      </section>
+
+      <section>
+        <h2>Example</h2>
+        <p>
+          You’re updating volunteers before an event. Bring together the
+          booking, rota, and notes from the last meeting. Confirm the arrival
+          time and who is opening up, flag the unfilled shift, and leave the
+          organisers’ private contact details out of the shared version.
+        </p>
+        <p>
+          Review what the group has permission to see, then share the version
+          you choose. Keep a copy with the plan and its sources. If a shift
+          changes later, you can see who needs a follow-up and which
+          instructions they already received.
+        </p>
+      </section>
+
+      <import-html src="/templates/related-pages.html"></import-html>
+    </flow-page>
+  </body>
+</html>
