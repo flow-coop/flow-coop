@@ -1,0 +1,9 @@
+@prefix schema: <https://schema.org/> .
+
+<#it> schema:name "Pick up a project where you left off" ;
+    schema:description "Resume work from the latest draft, decisions, and open commitments, even if time has passed or someone else is taking over." ;
+    schema:mainEntityOfPage <./> ;
+    schema:creativeWorkStatus "draft" ;
+    schema:isPartOf </topics/personal_knowledge/index.ttl#it> ;
+    schema:mentions </topics/task_management/index.ttl#it>,
+                    </topics/creative_work/index.ttl#it> .
