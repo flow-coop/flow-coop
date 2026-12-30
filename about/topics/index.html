@@ -11,7 +11,6 @@
     <meta name="color-scheme" content="dark light" />
     <link rel="stylesheet" href="/styles/flow.css" />
     <script type="module" src="/components/load.js"></script>
-    <script type="module" src="/components/FlowDirectoryResource.js"></script>
   </head>
   <body>
     <flow-page>
@@ -32,20 +31,22 @@
       </p>
       <h2>Creating a new topic page</h2>
       <p>
-        New topics can be proposed. Post a message via the Fediverse to
-        @flow_topics@flowcoop.eu. The topic will be added as a "proposed topic"
-        with an optional initial short description.
+        To propose a topic, create a folder under <code>/topics/</code> with
+        an <code>index.html</code> for the draft. In <code>index.ttl</code>,
+        give <code>&lt;#it&gt;</code> a <code>schema:name</code>, a
+        <code>schema:description</code> and a <code>schema:creativeWorkStatus</code>
+        of <code>draft</code>. You can share the draft via the Fediverse at
+        @flow_topics@flowcoop.eu.
       </p>
       <p>
-        Topic pages are created if they are aligned with the co-op's mission and
+        Topics are published if they are aligned with the co-op's mission and
         a commitment is made by two coop members to active moderation and
         curation.
       </p>
       <p>
-        The coop members will draft a first version of the page. Once it is
-        sufficiently complete, it will be given a discussion page on the
-        Fediverse for anybody to comment. The coop members will moderate
-        comments and make edits to the page.
+        Once the draft is sufficiently complete, it will be given a discussion
+        page on the Fediverse for anybody to comment. The coop members will
+        moderate comments and make edits to the page.
       </p>
       <p>
         Pages with fewer than two active curators are marked as under
@@ -59,22 +60,34 @@
           <pos-list rel="http://www.w3.org/ns/ldp#contains">
             <template>
               <li>
-                <pos-rich-link><flow-directory-resource><pos-label></pos-label></flow-directory-resource></pos-rich-link>
+                <pos-rich-link>
+                  <flow-directory-resource>
+                    <pos-switch>
+                      <pos-case if-property="https://schema.org/name">
+                        <template>
+                          <pos-value predicate="https://schema.org/name"></pos-value>
+                        </template>
+                      </pos-case>
+                      <pos-case else>
+                        <template>Open topic</template>
+                      </pos-case>
+                    </pos-switch>
+                  </flow-directory-resource>
+                </pos-rich-link>
+                <flow-directory-resource>
+                  <pos-switch>
+                    <pos-case if-property="https://schema.org/creativeWorkStatus">
+                      <template>
+                        <span class="flow-pill"><pos-value predicate="https://schema.org/creativeWorkStatus"></pos-value></span>
+                      </template>
+                    </pos-case>
+                  </pos-switch>
+                  <div><pos-description></pos-description></div>
+                </flow-directory-resource>
               </li>
             </template>
           </pos-list>
         </relative-pos-resource>
-      </ul>
-      <h2>Proposed topics</h2>
-      <ul>
-        <pos-list rel="https://flowcoop.eu/about/topics/index.ttl#proposed" fetch>
-          <template>
-            <li>
-              <strong><pos-rich-link rel="https://schema.org/mainEntityOfPage"><flow-directory-resource><pos-label></pos-label></flow-directory-resource></pos-rich-link></strong>
-              <pos-description></pos-description>
-            </li>
-          </template>
-        </pos-list>
       </ul>
     </flow-page>
   </body>
