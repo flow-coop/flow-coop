@@ -11,6 +11,24 @@ const subjectLookup = {
   },
 };
 
+const pendingPageRequests = new WeakMap();
+
+function fetchPageRecord(store, documentUri) {
+  let requests = pendingPageRequests.get(store);
+  if (!requests) {
+    requests = new Map();
+    pendingPageRequests.set(store, requests);
+  }
+  let request = requests.get(documentUri);
+  if (!request) {
+    request = store.fetch(documentUri).finally(() => {
+      requests.delete(documentUri);
+    });
+    requests.set(documentUri, request);
+  }
+  return request;
+}
+
 class FlowDirectoryResource extends ReceiveResourceOS {
   constructor() {
     super();
@@ -61,7 +79,7 @@ class FlowDirectoryResource extends ReceiveResourceOS {
     const record = documentUri + "#it";
     let uri = sourceUri;
     try {
-      await store.fetch(documentUri);
+      await fetchPageRecord(store, documentUri);
       if (store.loadModule(subjectLookup).has(record, documentUri)) uri = record;
     } catch {
       // A folder without an available page record still has its original resource.
