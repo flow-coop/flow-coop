@@ -4,5 +4,10 @@
     schema:description "Build and revisit an understanding by connecting questions, sources, experiments, and what you conclude from them." ;
     schema:mainEntityOfPage <./> ;
     schema:creativeWorkStatus "draft" ;
-    schema:mentions </topics/personal_knowledge/index.ttl#it>,
+    schema:hasPart </flows/find-saved-information/index.ttl#it>,
+                   </flows/reuse-a-saved-procedure/index.ttl#it> ;
+    schema:mentions </flows/find-saved-information/index.ttl#it>,
+                    </flows/save-a-note-or-task/index.ttl#it>,
+                    </flows/reuse-a-saved-procedure/index.ttl#it>,
+                    </topics/personal_knowledge/index.ttl#it>,
                     </topics/creative_work/index.ttl#it> .
