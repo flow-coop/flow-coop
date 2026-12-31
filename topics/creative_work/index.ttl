@@ -4,6 +4,10 @@
     schema:description "Develop an idea across drafts, experiments, and feedback while keeping track of the choices that give the work its character." ;
     schema:mainEntityOfPage <./> ;
     schema:creativeWorkStatus "draft" ;
+    schema:hasPart </flows/revise-a-document/index.ttl#it>,
+                   </flows/pick-up-a-project/index.ttl#it> ;
     schema:mentions </flows/find-saved-information/index.ttl#it>,
+                    </flows/revise-a-document/index.ttl#it>,
+                    </flows/pick-up-a-project/index.ttl#it>,
                     </topics/learning/index.ttl#it>,
                     </topics/personal_knowledge/index.ttl#it> .
