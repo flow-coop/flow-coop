@@ -14,6 +14,8 @@
   --flow-warm: #b56b00;
   --flow-error: #a42d2d;
   --flow-shadow: 0 10px 24px rgb(20 40 36 / 8%);
+  --flow-section-space: clamp(1.75rem, 4vw, 3rem);
+  --flow-text-measure: 68ch;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -77,7 +79,7 @@ flow-if-open {
 }
 
 header {
-  margin-block-end: 2.75rem;
+  margin-block-end: var(--flow-section-space);
 }
 
 .flow-site-footer {
@@ -88,12 +90,24 @@ header {
 }
 
 h1 {
-  max-width: 14ch;
-  margin: 0 0 1rem;
+  max-inline-size: 30ch;
+  margin: 0 0 0.8rem;
   color: var(--flow-text);
-  font-size: 3rem;
-  line-height: 1.05;
-  letter-spacing: 0;
+  font-size: clamp(2.1rem, 4.5vw, 3rem);
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+main p {
+  max-inline-size: var(--flow-text-measure);
+}
+
+main h1 + p {
+  margin-block: 0.6rem 0.75rem;
+  font-size: clamp(1.12rem, 2.65vw, 1.42rem);
+  line-height: 1.4;
+  font-weight: 600;
 }
 
 blockquote {
@@ -105,15 +119,40 @@ blockquote {
 }
 
 section {
-  margin-block: 2.5rem;
+  margin-block: var(--flow-section-space);
+}
+
+main :where(section + section) {
+  padding-block-start: calc(var(--flow-section-space) / 2);
+  border-block-start: 1px solid var(--flow-border);
 }
 
 h2 {
   margin: 0 0 0.65rem;
   color: var(--flow-text);
-  font-size: 1.75rem;
+  font-size: clamp(1.45rem, 3vw, 1.85rem);
   line-height: 1.2;
-  letter-spacing: 0;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+main :where(p, ul, ol, dl, blockquote, import-html) + h2 {
+  margin-block-start: var(--flow-section-space);
+}
+
+a {
+  color: var(--flow-accent-strong);
+  text-decoration-thickness: 0.075em;
+  text-underline-offset: 0.16em;
+}
+
+:where(a, button, summary, input, select, textarea):focus-visible {
+  outline: 2px solid var(--flow-accent-strong);
+  outline-offset: 3px;
+}
+
+main :where(a, code) {
+  overflow-wrap: anywhere;
 }
 
 ul {
@@ -176,8 +215,7 @@ ul {
   color: var(--flow-accent-strong);
 }
 
-.flow-button:hover,
-.flow-button:focus-visible {
+.flow-button:hover {
   outline: 2px solid var(--flow-accent);
   outline-offset: 2px;
 }
@@ -189,6 +227,7 @@ ul {
 
 .flow-link-button {
   align-self: center;
+  min-block-size: 2.75rem;
   padding: 0.4rem;
   border: 0;
   background: transparent;
@@ -198,8 +237,7 @@ ul {
   cursor: pointer;
 }
 
-.flow-link-button:hover,
-.flow-link-button:focus-visible {
+.flow-link-button:hover {
   outline: 2px solid var(--flow-accent);
   outline-offset: 2px;
 }
@@ -280,10 +318,15 @@ ul {
   background: var(--flow-surface-raised);
 }
 
+.flow-link-row,
 .flow-interaction-actions {
   display: flex;
   flex-wrap: wrap;
   gap: 0.65rem;
+}
+
+.flow-link-row {
+  align-items: center;
 }
 
 .flow-interaction-copied {
@@ -403,16 +446,21 @@ flow-collection-pages > [data-load-more] {
   margin-block-start: 1.25rem;
 }
 
+.flow-panel,
 .flow-change-card,
 .flow-change-resource {
-  width: 100%;
   margin: 0;
   padding: 1.15rem;
-  overflow: hidden;
   border: 1px solid var(--flow-border);
   border-radius: 8px;
   background: var(--flow-surface-raised);
   color: var(--flow-text);
+}
+
+.flow-change-card,
+.flow-change-resource {
+  width: 100%;
+  overflow: hidden;
 }
 
 .flow-change-card h3,
@@ -459,10 +507,6 @@ flow-collection-pages > [data-load-more] {
 @media (max-width: 40rem) {
   body {
     padding: 1.5rem 1rem 3.5rem;
-  }
-
-  h1 {
-    font-size: 2.25rem;
   }
 
   .flow-discussion-header {

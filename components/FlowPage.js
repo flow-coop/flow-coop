@@ -33,6 +33,11 @@ class FlowPage extends HTMLElement {
     const template = document.createElement("template");
     template.innerHTML = html;
 
+    const omitted = this.getAttribute("omit")?.split(/\s+/) ?? [];
+    for (const part of template.content.querySelectorAll("[data-flow-part]")) {
+      if (omitted.includes(part.dataset.flowPart)) part.remove();
+    }
+
     const content = template.content.querySelector("[data-flow-content]");
 
     if (!content) {
