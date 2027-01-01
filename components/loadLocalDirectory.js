@@ -1,7 +1,8 @@
 export const LDP_CONTAINS = "http://www.w3.org/ns/ldp#contains";
 
-export async function loadLocalDirectory(os, directory) {
+export async function loadLocalDirectory(os, directory, optional = false) {
   const response = await fetch(directory, { redirect: "error" });
+  if (optional && response.status === 404) return true;
   if (!response.ok || !response.headers.get("content-type")?.startsWith("text/html")) {
     return false;
   }

@@ -43,7 +43,8 @@ class RelativePOSResource extends ReceiveResourceOS {
   }
 
   async renderDirectory() {
-    const loaded = await loadLocalDirectory(this.os, this.resourceUri)
+    const optional = this.hasAttribute("optional-directory");
+    const loaded = await loadLocalDirectory(this.os, this.resourceUri, optional)
       .catch(() => false);
     this.renderResource(loaded);
   }
