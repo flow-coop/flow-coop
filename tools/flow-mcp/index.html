@@ -26,7 +26,7 @@
           <p>Connect an AI assistant to your Solid Pod. Use your own sources to answer questions and get work done, then keep the draft, decision, or instructions for next time.</p>
           <div class="flow-link-row">
             <a class="flow-button flow-button-primary" href="#uses">Explore uses</a>
-            <a class="flow-button flow-button-secondary" href="#quick-example">Try the example</a>
+            <a class="flow-button flow-button-secondary" href="#quick-example">Try the examples</a>
           </div>
           <p class="flow-note">Hosted launch pending.</p>
         </div>
@@ -97,7 +97,7 @@
       </section>
 
       <section id="quick-example" aria-labelledby="quick-example-heading">
-        <h2 id="quick-example-heading">Try the work example</h2>
+        <h2 id="quick-example-heading">Try a personal or work example</h2>
         <p>Follow the conversations and open any file to see its contents. Each step also includes a connected RDF example that uses the same facts to show how things like people, tasks, bookings and decisions can link to one another.</p>
         <fieldset class="flow-example-picker">
           <legend class="flow-visually-hidden">Choose an example</legend>
@@ -329,6 +329,243 @@ I saved the checklist and logged the missing observation as an open point for Au
 
 <a href="sample/real-run/work/06/signup-monthly-review-checklist.md">Monthly signup review checklist</a> · <a href="sample/real-run/work/06/signup-august-review.md">August signup review</a></p></li>
 <li data-break><strong>Checklist and next step saved via Flow MCP</strong><p><a href="sample/real-run/work/06/signup-august-review.md">signup-august-review.md</a></p></li>
+                </ol>
+              </details>
+            </div>
+            <input class="flow-visually-hidden" type="radio" name="flow-demo-example" id="example-personal">
+            <label for="example-personal"><strong>Personal</strong><span>Family weekend in Lyon</span></label>
+            <div class="flow-example-panel">
+              <fieldset class="flow-demo">
+                <legend class="flow-visually-hidden">Family weekend in Lyon steps</legend>
+                <div class="flow-demo-grid">
+                    <input class="flow-visually-hidden" type="radio" name="personal-story-steps" id="personal-turn-1" checked>
+                    <label for="personal-turn-1">Gather the details</label>
+                    <div class="flow-demo-state">
+                      <article class="flow-demo-chat" aria-label="Your AI assistant">
+                        <h3 class="flow-demo-heading"><span class="flow-demo-icon flow-demo-icon-chat" aria-hidden="true"></span>Your AI assistant</h3>
+                        <p class="flow-demo-message">I’m organising a family weekend in Lyon for Saturday, 17 July 2027. Here’s what I want to keep. Train receipt: “09:10 departure, 11:35 arrival in Lyon. €168 paid in full.” Accommodation confirmation: “Deposit received. €240 still due Friday, 16 July. Check-in from 15:00 on Saturday.” Maya’s message: “I get in at 14:30 on Saturday. Can we meet somewhere I won’t have to rush to?” Save those details and show me what’s paid, what I still owe, and when Maya could comfortably join us.</p><p class="flow-demo-reply"><span aria-hidden="true">✧</span><span>I saved the train receipt, accommodation confirmation, and Maya’s message in Cairn for the Lyon weekend on <strong>Saturday, 17 July 2027</strong>.
+
+- <strong>Paid</strong> — The €168 train fare is paid in full, and the accommodation deposit was received. The train departs at 09:10 and arrives in Lyon at 11:35.
+- <strong>Still due</strong> — The €240 accommodation balance is due <strong>Friday, 16 July</strong>. Check-in opens at 15:00 on Saturday.
+- <strong>Meeting Maya</strong> — I’d suggest <strong>15:30 on Saturday</strong> at a café near where she arrives. That gives her an hour after her 14:30 arrival.</span></p>
+                      </article>
+                      <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong><span>Saved three sources</span></p>
+                      <article class="flow-demo-record">
+                        <div class="flow-demo-heading">
+                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Solid Pod records</h3>
+                        </div>
+                        <ul class="flow-demo-record-list">
+                          <li><a href="sample/real-run/personal/01/linked-records.ttl">Connected RDF example</a></li>
+                          <li><a href="sample/real-run/personal/01/lyon-accommodation-confirmation.md">lyon-accommodation-confirmation.md</a></li>
+                          <li><a href="sample/real-run/personal/rdf/lyon-accommodation-confirmation.md.ttl">lyon-accommodation-confirmation.md · RDF description</a></li>
+                          <li><a href="sample/real-run/personal/01/lyon-train-receipt.md">lyon-train-receipt.md</a></li>
+                          <li><a href="sample/real-run/personal/rdf/lyon-train-receipt.md.ttl">lyon-train-receipt.md · RDF description</a></li>
+                          <li><a href="sample/real-run/personal/01/lyon-maya-message.md">lyon-maya-message.md</a></li>
+                          <li><a href="sample/real-run/personal/rdf/lyon-maya-message.md.ttl">lyon-maya-message.md · RDF description</a></li>
+                        </ul>
+                      </article>
+                      <p class="flow-demo-flows"><a href="/flows/save-a-note-or-task/">Turn incoming information into records you can use</a> · <a href="/flows/find-saved-information/">Answer a question from your own records</a></p>
+                    </div>
+                    <input class="flow-visually-hidden" type="radio" name="personal-story-steps" id="personal-turn-2">
+                    <label for="personal-turn-2">Make a plan</label>
+                    <div class="flow-demo-state">
+                      <article class="flow-demo-chat" aria-label="Your AI assistant">
+                        <h3 class="flow-demo-heading"><span class="flow-demo-icon flow-demo-icon-chat" aria-hidden="true"></span>Your AI assistant</h3>
+                        <p class="flow-demo-message">We’ll eat near the station, then meet Maya at the accommodation from 15:00. Put that in one itinerary with the train and booking details. Give me a task to pay the €240 balance on Thursday, 15 July at 18:00 Lyon time. Keep that reminder separate from the provider’s Friday deadline.</p><p class="flow-demo-reply"><span aria-hidden="true">✧</span><span>I saved the <a href="sample/real-run/personal/02/lyon-weekend-itinerary.md">Lyon weekend itinerary</a> for <strong>Saturday, 17 July 2027</strong>, with the itinerary times treated as Lyon local time.
+
+- <strong>09:10</strong> — Train departs.
+- <strong>11:35</strong> — Arrive in Lyon, then have lunch near the station.
+- <strong>14:30</strong> — Maya arrives.
+- <strong>From 15:00</strong> — Check in and meet Maya at the accommodation.
+
+The €168 train fare is paid in full, and the accommodation deposit was received. The <strong>€240 balance is due to the provider Friday, 16 July</strong>.
+
+I created a separate Cairn task to <strong>pay the €240 balance on Thursday, 15 July at 18:00 Lyon time</strong>.</span></p>
+                      </article>
+                      <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong><span>Saved itinerary and payment task</span></p>
+                      <article class="flow-demo-record">
+                        <div class="flow-demo-heading">
+                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Solid Pod records</h3>
+                        </div>
+                        <ul class="flow-demo-record-list">
+                          <li><a href="sample/real-run/personal/02/linked-records.ttl">Connected RDF example</a></li>
+                          <li><a href="sample/real-run/personal/02/lyon-accommodation-payment.ttl">lyon-accommodation-payment.ttl</a></li>
+                          <li><a href="sample/real-run/personal/02/lyon-weekend-itinerary.md">lyon-weekend-itinerary.md</a></li>
+                          <li><a href="sample/real-run/personal/rdf/lyon-weekend-itinerary.md.ttl">lyon-weekend-itinerary.md · RDF description</a></li>
+                          <li><a href="sample/real-run/personal/02/lyon-accommodation-confirmation.md">lyon-accommodation-confirmation.md</a></li>
+                          <li><a href="sample/real-run/personal/02/lyon-train-receipt.md">lyon-train-receipt.md</a></li>
+                          <li><a href="sample/real-run/personal/02/lyon-maya-message.md">lyon-maya-message.md</a></li>
+                        </ul>
+                      </article>
+                      <p class="flow-demo-flows"><a href="/flows/save-a-note-or-task/">Turn incoming information into records you can use</a></p>
+                    </div>
+                    <input class="flow-visually-hidden" type="radio" name="personal-story-steps" id="personal-turn-3">
+                    <label for="personal-turn-3">Handle a change</label>
+                    <div class="flow-demo-state">
+                      <article class="flow-demo-chat" aria-label="Your AI assistant">
+                        <h3 class="flow-demo-heading"><span class="flow-demo-icon flow-demo-icon-chat" aria-hidden="true"></span>Your AI assistant</h3>
+                        <p class="flow-demo-message">New train notice: “The 09:10 on 17 July is cancelled. Your existing tickets are accepted on the 11:40, arriving in Lyon at 14:05. No extra fare.” Keep the notice and tell me which parts of our plan still work.</p><p class="flow-demo-reply"><span aria-hidden="true">✧</span><span>I saved the <a href="sample/real-run/personal/03/lyon-train-cancellation-notice.md">train notice</a>. The <strong>09:10 on Saturday, 17 July is cancelled</strong>. Your existing tickets cover the <strong>11:40</strong>, which arrives in Lyon at <strong>14:05</strong>, with no extra fare.
+
+- <strong>Meeting Maya from 15:00 can still work.</strong> Check-in opens then, and Maya arrives at 14:30. You’ll have 55 minutes from your arrival to get to the accommodation, and she’ll have 30 minutes.
+- <strong>Lunch near the station is tighter.</strong> A quick bite or takeaway could fit if the trip to the accommodation is short. A sit-down lunch could make the 15:00 meetup rushed.
+- <strong>The €240 accommodation balance is still due Friday, 16 July.</strong>
+
+Would you like to keep lunch near the station as a quick stop, or move it until after you meet Maya?</span></p><p class="flow-demo-message">Let’s take the 11:40 and keep the accommodation as the meeting point. Drop lunch near the station. Note why we chose this and that we’ll agree a new meeting time if we arrive after 15:00. Update the same itinerary.</p><p class="flow-demo-reply"><span aria-hidden="true">✧</span><span>I updated the <a href="sample/real-run/personal/03/lyon-weekend-itinerary.md">Lyon weekend itinerary</a>. On Saturday, 17 July, you’ll take the <strong>11:40</strong> train, arrive in Lyon at <strong>14:05</strong>, and go straight to the accommodation to check in and meet Maya from <strong>15:00</strong>.
+
+I recorded why you chose this plan. The 09:10 was cancelled, your existing tickets cover the 11:40 at no extra fare, and dropping lunch near the station gives you up to 55 minutes to reach the accommodation.
+
+If you arrive after <strong>15:00</strong>, you’ll agree on a new meeting time with Maya at the accommodation.</span></p>
+                      </article>
+                      <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong><span>Notice saved and itinerary revised</span></p>
+                      <article class="flow-demo-record">
+                        <div class="flow-demo-heading">
+                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Solid Pod records</h3>
+                        </div>
+                        <ul class="flow-demo-record-list">
+                          <li><a href="sample/real-run/personal/03/linked-records.ttl">Connected RDF example</a></li>
+                          <li><a href="sample/real-run/personal/03/lyon-accommodation-payment.ttl">lyon-accommodation-payment.ttl</a></li>
+                          <li><a href="sample/real-run/personal/03/lyon-weekend-itinerary.md">lyon-weekend-itinerary.md</a></li>
+                          <li><a href="sample/real-run/personal/03/lyon-train-cancellation-notice.md">lyon-train-cancellation-notice.md</a></li>
+                          <li><a href="sample/real-run/personal/03/lyon-accommodation-confirmation.md">lyon-accommodation-confirmation.md</a></li>
+                          <li><a href="sample/real-run/personal/03/lyon-maya-message.md">lyon-maya-message.md</a></li>
+                        </ul>
+                      </article>
+                      <p class="flow-demo-flows"><a href="/flows/remember-a-decision/">Make a decision you can revisit</a> · <a href="/flows/revise-a-document/">Revise a document with its sources and feedback</a></p>
+                    </div>
+                    <input class="flow-visually-hidden" type="radio" name="personal-story-steps" id="personal-turn-4">
+                    <label for="personal-turn-4">Tell the family</label>
+                    <div class="flow-demo-state">
+                      <article class="flow-demo-chat" aria-label="Your AI assistant">
+                        <h3 class="flow-demo-heading"><span class="flow-demo-icon flow-demo-icon-chat" aria-hidden="true"></span>Your AI assistant</h3>
+                        <p class="flow-demo-message">Draft a short message from the updated itinerary. Give people the current train time and one clear place and time to meet. I’ll decide what to send.</p><p class="flow-demo-reply"><span aria-hidden="true">✧</span><span>&gt; Hi everyone! On Saturday, 17 July, we’re taking the 11:40 train and arriving in Lyon at 14:05. Let’s meet at the accommodation at 15:00. If we’re running late, we’ll agree on a new time.</span></p><p class="flow-demo-message">That’s the version I’d send. Save the exact copy with the trip as the approved family update.</p><p class="flow-demo-reply"><span aria-hidden="true">✧</span><span>I saved your exact wording as the <a href="sample/real-run/personal/04/lyon-approved-family-update.md">approved family update</a>, with Family as the audience and a link to the current Lyon itinerary. It’s ready to copy when you decide to send it.</span></p>
+                      </article>
+                      <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong><span>Approved copy saved</span></p>
+                      <article class="flow-demo-record">
+                        <div class="flow-demo-heading">
+                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Solid Pod records</h3>
+                        </div>
+                        <ul class="flow-demo-record-list">
+                          <li><a href="sample/real-run/personal/04/linked-records.ttl">Connected RDF example</a></li>
+                          <li><a href="sample/real-run/personal/04/lyon-approved-family-update.md">lyon-approved-family-update.md</a></li>
+                          <li><a href="sample/real-run/personal/04/lyon-weekend-itinerary.md">lyon-weekend-itinerary.md</a></li>
+                          <li><a href="sample/real-run/personal/04/lyon-train-cancellation-notice.md">lyon-train-cancellation-notice.md</a></li>
+                        </ul>
+                      </article>
+                      <p class="flow-demo-flows"><a href="/flows/prepare-an-update-from-shared-notes/">Prepare an update people can act on</a></p>
+                    </div>
+                    <input class="flow-visually-hidden" type="radio" name="personal-story-steps" id="personal-turn-5">
+                    <label for="personal-turn-5">Pick it up</label>
+                    <div class="flow-demo-state">
+                      <article class="flow-demo-chat" aria-label="Another AI assistant">
+                        <h3 class="flow-demo-heading"><span class="flow-demo-icon flow-demo-icon-chat" aria-hidden="true"></span>Another AI assistant</h3>
+                        <p class="flow-demo-message">I’m in a new chat. I’m heading to Lyon with my family. Which train are we taking, where are we meeting, and which original detail changed? Use the saved records in the example folder. Point me to the notice and current itinerary.</p><p class="flow-demo-reply"><span aria-hidden="true">✧</span><span>On Saturday, 17 July 2027, you’re taking the <strong>11:40 train</strong>, arriving in Lyon at <strong>14:05</strong>. Meet Maya and the family <strong>at the accommodation at 15:00</strong>, when check-in opens. If you’re running late, agree on a new time with Maya at the same place. <a href="sample/real-run/personal/05/lyon-weekend-itinerary.md">Current itinerary</a>
+
+The original <strong>09:10 train</strong>, which was due in Lyon at <strong>11:35</strong>, was cancelled. Your existing tickets are accepted on the 11:40 at no extra fare. <a href="sample/real-run/personal/05/lyon-train-cancellation-notice.md">Cancellation notice</a></span></p>
+                      </article>
+                      <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong><span>Read in a new session</span></p>
+                      <article class="flow-demo-record">
+                        <div class="flow-demo-heading">
+                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Solid Pod records</h3>
+                        </div>
+                        <ul class="flow-demo-record-list">
+                          <li><a href="sample/real-run/personal/05/linked-records.ttl">Connected RDF example</a></li>
+                          <li><a href="sample/real-run/personal/05/lyon-weekend-itinerary.md">lyon-weekend-itinerary.md</a></li>
+                          <li><a href="sample/real-run/personal/05/lyon-train-cancellation-notice.md">lyon-train-cancellation-notice.md</a></li>
+                          <li><a href="sample/real-run/personal/05/lyon-train-receipt.md">lyon-train-receipt.md</a></li>
+                          <li><a href="sample/real-run/personal/05/lyon-accommodation-confirmation.md">lyon-accommodation-confirmation.md</a></li>
+                          <li><a href="sample/real-run/personal/05/lyon-maya-message.md">lyon-maya-message.md</a></li>
+                          <li><a href="sample/real-run/personal/05/lyon-approved-family-update.md">lyon-approved-family-update.md</a></li>
+                        </ul>
+                      </article>
+                      <p class="flow-demo-flows"><a href="/flows/pick-up-a-project/">Pick up a project where you left off</a></p>
+                    </div>
+                    <input class="flow-visually-hidden" type="radio" name="personal-story-steps" id="personal-turn-6">
+                    <label for="personal-turn-6">Use it again</label>
+                    <div class="flow-demo-state">
+                      <article class="flow-demo-chat" aria-label="Another AI assistant">
+                        <h3 class="flow-demo-heading"><span class="flow-demo-icon flow-demo-icon-chat" aria-hidden="true"></span>Another AI assistant</h3>
+                        <p class="flow-demo-message">I organise these weekends every few months. Save a short checklist for the next one, including where people can leave bags and when to check the train again. Here’s the next confirmation: “Annecy, Saturday, 9 October 2027. €180 due Friday, 8 October. Check-in opens at 16:00. The booking does not mention bag drop.” Keep the confirmation, use the checklist, and tell me the first question I need to ask.</p><p class="flow-demo-reply"><span aria-hidden="true">✧</span><span>I saved the <a href="sample/real-run/personal/06/annecy-weekend-confirmation.md">Annecy confirmation</a> and a reusable <a href="sample/real-run/personal/06/family-weekend-checklist.md">family weekend checklist</a>.
+
+<strong>First, ask the accommodation:</strong> “Can we leave our bags before the 16:00 check-in on Saturday, 9 October? If so, where and from what time?” If they can’t hold bags, confirm a nearby luggage-storage option and its hours.
+
+For Annecy, the <strong>€180 is due Friday, 8 October 2027</strong>. Check the train operator’s live status that Friday and again on Saturday before leaving for the station.</span></p>
+                      </article>
+                      <p class="flow-demo-connector"><span aria-hidden="true">↕</span><strong>Flow MCP</strong><span>Checklist saved and applied</span></p>
+                      <article class="flow-demo-record">
+                        <div class="flow-demo-heading">
+                          <h3><span class="flow-demo-icon flow-demo-icon-pod" aria-hidden="true"></span>Solid Pod records</h3>
+                        </div>
+                        <ul class="flow-demo-record-list">
+                          <li><a href="sample/real-run/personal/06/linked-records.ttl">Connected RDF example</a></li>
+                          <li><a href="sample/real-run/personal/06/family-weekend-checklist.md">family-weekend-checklist.md</a></li>
+                          <li><a href="sample/real-run/personal/06/annecy-weekend-confirmation.md">annecy-weekend-confirmation.md</a></li>
+                          <li><a href="sample/real-run/personal/rdf/annecy-weekend-confirmation.md.ttl">annecy-weekend-confirmation.md · RDF description</a></li>
+                          <li><a href="sample/real-run/personal/06/lyon-weekend-itinerary.md">lyon-weekend-itinerary.md</a></li>
+                        </ul>
+                      </article>
+                      <p class="flow-demo-flows"><a href="/flows/keep-a-recurring-responsibility-going/">Keep a recurring responsibility going</a> · <a href="/flows/reuse-a-saved-procedure/">Turn a recurring job into a reusable procedure</a></p>
+                    </div>
+                  <p class="flow-demo-caption">These conversations ran on a Solid Pod with fictional data. RDF descriptions are current Pod readbacks. The connected RDF examples show how the story’s facts can be linked. Pod addresses are anonymised.</p>
+                </div>
+              </fieldset>
+              <details class="flow-disclosures flow-demo-walkthrough" id="sample" data-example-story="personal">
+                <summary>Read or play the full personal conversation</summary>
+                <div class="flow-link-row flow-panel-actions" data-story-controls hidden>
+                  <button type="button" class="flow-button flow-button-primary" data-story-play>Play conversation</button>
+                  <button type="button" class="flow-link-button" data-story-read>Read conversation</button>
+                </div>
+                <ol class="flow-conversation" aria-label="Family weekend in Lyon conversation" tabindex="0">
+                  <li data-speaker="person"><strong>You</strong><p>I’m organising a family weekend in Lyon for Saturday, 17 July 2027. Here’s what I want to keep. Train receipt: “09:10 departure, 11:35 arrival in Lyon. €168 paid in full.” Accommodation confirmation: “Deposit received. €240 still due Friday, 16 July. Check-in from 15:00 on Saturday.” Maya’s message: “I get in at 14:30 on Saturday. Can we meet somewhere I won’t have to rush to?” Save those details and show me what’s paid, what I still owe, and when Maya could comfortably join us.</p></li>
+<li><strong>Your AI assistant</strong><p>I saved the train receipt, accommodation confirmation, and Maya’s message in Cairn for the Lyon weekend on <strong>Saturday, 17 July 2027</strong>.
+
+- <strong>Paid</strong> — The €168 train fare is paid in full, and the accommodation deposit was received. The train departs at 09:10 and arrives in Lyon at 11:35.
+- <strong>Still due</strong> — The €240 accommodation balance is due <strong>Friday, 16 July</strong>. Check-in opens at 15:00 on Saturday.
+- <strong>Meeting Maya</strong> — I’d suggest <strong>15:30 on Saturday</strong> at a café near where she arrives. That gives her an hour after her 14:30 arrival.</p></li>
+<li data-break><strong>Saved three sources via Flow MCP</strong><p><a href="sample/real-run/personal/01/lyon-accommodation-confirmation.md">lyon-accommodation-confirmation.md</a></p></li>
+<li data-speaker="person"><strong>You</strong><p>We’ll eat near the station, then meet Maya at the accommodation from 15:00. Put that in one itinerary with the train and booking details. Give me a task to pay the €240 balance on Thursday, 15 July at 18:00 Lyon time. Keep that reminder separate from the provider’s Friday deadline.</p></li>
+<li><strong>Your AI assistant</strong><p>I saved the <a href="sample/real-run/personal/02/lyon-weekend-itinerary.md">Lyon weekend itinerary</a> for <strong>Saturday, 17 July 2027</strong>, with the itinerary times treated as Lyon local time.
+
+- <strong>09:10</strong> — Train departs.
+- <strong>11:35</strong> — Arrive in Lyon, then have lunch near the station.
+- <strong>14:30</strong> — Maya arrives.
+- <strong>From 15:00</strong> — Check in and meet Maya at the accommodation.
+
+The €168 train fare is paid in full, and the accommodation deposit was received. The <strong>€240 balance is due to the provider Friday, 16 July</strong>.
+
+I created a separate Cairn task to <strong>pay the €240 balance on Thursday, 15 July at 18:00 Lyon time</strong>.</p></li>
+<li data-break id="chapter-plan"><strong>Saved itinerary and payment task via Flow MCP</strong><p><a href="sample/real-run/personal/02/lyon-weekend-itinerary.md">lyon-weekend-itinerary.md</a></p></li>
+<li data-speaker="person"><strong>You</strong><p>New train notice: “The 09:10 on 17 July is cancelled. Your existing tickets are accepted on the 11:40, arriving in Lyon at 14:05. No extra fare.” Keep the notice and tell me which parts of our plan still work.</p></li>
+<li><strong>Your AI assistant</strong><p>I saved the <a href="sample/real-run/personal/03/lyon-train-cancellation-notice.md">train notice</a>. The <strong>09:10 on Saturday, 17 July is cancelled</strong>. Your existing tickets cover the <strong>11:40</strong>, which arrives in Lyon at <strong>14:05</strong>, with no extra fare.
+
+- <strong>Meeting Maya from 15:00 can still work.</strong> Check-in opens then, and Maya arrives at 14:30. You’ll have 55 minutes from your arrival to get to the accommodation, and she’ll have 30 minutes.
+- <strong>Lunch near the station is tighter.</strong> A quick bite or takeaway could fit if the trip to the accommodation is short. A sit-down lunch could make the 15:00 meetup rushed.
+- <strong>The €240 accommodation balance is still due Friday, 16 July.</strong>
+
+Would you like to keep lunch near the station as a quick stop, or move it until after you meet Maya?</p></li>
+<li data-speaker="person"><strong>You</strong><p>Let’s take the 11:40 and keep the accommodation as the meeting point. Drop lunch near the station. Note why we chose this and that we’ll agree a new meeting time if we arrive after 15:00. Update the same itinerary.</p></li>
+<li><strong>Your AI assistant</strong><p>I updated the <a href="sample/real-run/personal/03/lyon-weekend-itinerary.md">Lyon weekend itinerary</a>. On Saturday, 17 July, you’ll take the <strong>11:40</strong> train, arrive in Lyon at <strong>14:05</strong>, and go straight to the accommodation to check in and meet Maya from <strong>15:00</strong>.
+
+I recorded why you chose this plan. The 09:10 was cancelled, your existing tickets cover the 11:40 at no extra fare, and dropping lunch near the station gives you up to 55 minutes to reach the accommodation.
+
+If you arrive after <strong>15:00</strong>, you’ll agree on a new meeting time with Maya at the accommodation.</p></li>
+<li data-break id="chapter-adapt"><strong>Notice saved and itinerary revised via Flow MCP</strong><p><a href="sample/real-run/personal/03/lyon-weekend-itinerary.md">lyon-weekend-itinerary.md</a></p></li>
+<li data-speaker="person"><strong>You</strong><p>Draft a short message from the updated itinerary. Give people the current train time and one clear place and time to meet. I’ll decide what to send.</p></li>
+<li><strong>Your AI assistant</strong><p>&gt; Hi everyone! On Saturday, 17 July, we’re taking the 11:40 train and arriving in Lyon at 14:05. Let’s meet at the accommodation at 15:00. If we’re running late, we’ll agree on a new time.</p></li>
+<li data-speaker="person"><strong>You</strong><p>That’s the version I’d send. Save the exact copy with the trip as the approved family update.</p></li>
+<li><strong>Your AI assistant</strong><p>I saved your exact wording as the <a href="sample/real-run/personal/04/lyon-approved-family-update.md">approved family update</a>, with Family as the audience and a link to the current Lyon itinerary. It’s ready to copy when you decide to send it.</p></li>
+<li data-break><strong>Approved copy saved via Flow MCP</strong><p><a href="sample/real-run/personal/04/lyon-approved-family-update.md">lyon-approved-family-update.md</a></p></li>
+<li data-speaker="person"><strong>You</strong><p>I’m in a new chat. I’m heading to Lyon with my family. Which train are we taking, where are we meeting, and which original detail changed? Use the saved records in the example folder. Point me to the notice and current itinerary.</p></li>
+<li><strong>Another AI assistant</strong><p>On Saturday, 17 July 2027, you’re taking the <strong>11:40 train</strong>, arriving in Lyon at <strong>14:05</strong>. Meet Maya and the family <strong>at the accommodation at 15:00</strong>, when check-in opens. If you’re running late, agree on a new time with Maya at the same place. <a href="sample/real-run/personal/05/lyon-weekend-itinerary.md">Current itinerary</a>
+
+The original <strong>09:10 train</strong>, which was due in Lyon at <strong>11:35</strong>, was cancelled. Your existing tickets are accepted on the 11:40 at no extra fare. <a href="sample/real-run/personal/05/lyon-train-cancellation-notice.md">Cancellation notice</a></p></li>
+<li data-break><strong>Read in a new session via Flow MCP</strong><p><a href="sample/real-run/personal/05/lyon-weekend-itinerary.md">lyon-weekend-itinerary.md</a></p></li>
+<li data-speaker="person"><strong>You</strong><p>I organise these weekends every few months. Save a short checklist for the next one, including where people can leave bags and when to check the train again. Here’s the next confirmation: “Annecy, Saturday, 9 October 2027. €180 due Friday, 8 October. Check-in opens at 16:00. The booking does not mention bag drop.” Keep the confirmation, use the checklist, and tell me the first question I need to ask.</p></li>
+<li><strong>Another AI assistant</strong><p>I saved the <a href="sample/real-run/personal/06/annecy-weekend-confirmation.md">Annecy confirmation</a> and a reusable <a href="sample/real-run/personal/06/family-weekend-checklist.md">family weekend checklist</a>.
+
+<strong>First, ask the accommodation:</strong> “Can we leave our bags before the 16:00 check-in on Saturday, 9 October? If so, where and from what time?” If they can’t hold bags, confirm a nearby luggage-storage option and its hours.
+
+For Annecy, the <strong>€180 is due Friday, 8 October 2027</strong>. Check the train operator’s live status that Friday and again on Saturday before leaving for the station.</p></li>
+<li data-break id="chapter-reuse"><strong>Checklist saved and applied via Flow MCP</strong><p><a href="sample/real-run/personal/06/family-weekend-checklist.md">family-weekend-checklist.md</a></p></li>
                 </ol>
               </details>
             </div>
