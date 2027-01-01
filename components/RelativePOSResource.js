@@ -1,5 +1,4 @@
 import { ReceiveResourceOS } from "./ReceiveResourceOS.js";
-import { getPageUri, isLoopback } from "./getPageUri.js";
 import { LDP_CONTAINS, loadLocalDirectory } from "./loadLocalDirectory.js";
 
 class RelativePOSResource extends ReceiveResourceOS {
@@ -17,11 +16,12 @@ class RelativePOSResource extends ReceiveResourceOS {
       throw new Error("<relative-pos-resource> requires a uri");
     }
 
-    const pageUri = getPageUri(this.baseURI);
+    const pageUri = new URL(this.baseURI);
+    const isLoopback = pageUri.hostname === "localhost" || pageUri.hostname === "127.0.0.1";
     this.resourceUri = new URL(uri, pageUri);
 
     this.localDirectory =
-      isLoopback(pageUri) &&
+      isLoopback &&
       this.resourceUri.origin === pageUri.origin &&
       this.resourceUri.pathname.endsWith("/") &&
       this.querySelector(`:scope > pos-list[rel="${LDP_CONTAINS}"]`) !== null;

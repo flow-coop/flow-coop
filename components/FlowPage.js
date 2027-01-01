@@ -1,5 +1,3 @@
-import { getPageUri } from "./getPageUri.js";
-
 const flowPageTemplatePromise = fetch("/templates/pages/flow-page.html")
   .then(response => {
     if (!response.ok) {
@@ -27,7 +25,7 @@ class FlowPage extends HTMLElement {
 
     // PodOS matches list predicates by their absolute IRI.
     for (const list of pageContent.querySelectorAll("pos-list[data-page-rel]")) {
-      const predicate = new URL(list.dataset.pageRel, getPageUri(this.baseURI));
+      const predicate = new URL(list.dataset.pageRel, this.baseURI);
       list.setAttribute("rel", predicate.href);
     }
 
