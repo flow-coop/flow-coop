@@ -1,0 +1,16 @@
+# Example RDF derived from the fictional story
+@prefix schema: <https://schema.org/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+<../02/linked-records.ttl#review-brief> a schema:DigitalDocument ;
+    dct:hasFormat <signup-review-brief.md> ;
+    schema:about <#first-choice-test> ;
+    prov:wasDerivedFrom <signup-launch-brief.md>, <signup-test-notes.md> .
+
+<#first-choice-test> a schema:HowTo ;
+    schema:name "Test the signup label on a phone" ;
+    schema:step
+        [ a schema:HowToStep ; schema:position 1 ; schema:text "Show a first-time visitor the first screen." ],
+        [ a schema:HowToStep ; schema:position 2 ; schema:text "Ask where they would go to open an account." ],
+        [ a schema:HowToStep ; schema:position 3 ; schema:text "Record their first choice before explaining anything." ] .

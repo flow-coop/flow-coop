@@ -1,0 +1,22 @@
+# Example RDF derived from the fictional story
+@prefix schema: <https://schema.org/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+<#monthly-review> a schema:HowTo ;
+    schema:name "Monthly signup review" ;
+    schema:step <#collect-observation>, <#review-placement> ;
+    prov:wasDerivedFrom <signup-monthly-review-checklist.md>, <signup-review-brief.md> .
+
+<#collect-observation> a schema:HowToStep ;
+    schema:position 1 ;
+    schema:text "Collect a first-time visitor’s first choice on a phone before explaining anything." .
+
+<#review-placement> a schema:HowToStep ;
+    schema:position 2 ;
+    schema:text "Bring the observation and any proposed placement change to the review owner." .
+
+<#august-review> a schema:Action ;
+    schema:actionStatus schema:PotentialActionStatus ;
+    schema:instrument <#monthly-review> ;
+    schema:description "The date and owner are set. A fresh observation is still due." ;
+    prov:wasDerivedFrom <signup-august-review.md> .

@@ -1,0 +1,15 @@
+# Example RDF derived from the fictional story
+@prefix schema: <https://schema.org/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+<#design-team-update> a schema:Message ;
+    schema:name "Monday signup review" ;
+    schema:creativeWorkStatus "Approved copy" ;
+    schema:recipient <#design-team> ;
+    dct:hasFormat <signup-design-team-approved-copy.md> ;
+    schema:about <../01/linked-records.ttl#signup-project> ;
+    prov:wasDerivedFrom <signup-review-brief.md> .
+
+<#design-team> a schema:Organization ;
+    schema:name "Design team" .
