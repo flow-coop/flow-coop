@@ -1,0 +1,32 @@
+# Example RDF derived from the fictional story
+@prefix schema: <https://schema.org/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+<#weekend-checklist> a schema:HowTo ;
+    schema:name "Prepare the next family weekend" ;
+    schema:step <#bag-drop>, <#train-status> ;
+    prov:wasDerivedFrom <family-weekend-checklist.md>, <lyon-weekend-itinerary.md> .
+
+<#bag-drop> a schema:HowToStep ;
+    schema:position 1 ;
+    schema:text "Find out where and from when you can leave luggage before check-in." .
+
+<#train-status> a schema:HowToStep ;
+    schema:position 2 ;
+    schema:text "Check live train status the evening before and again before leaving." .
+
+<#annecy-booking> a schema:LodgingReservation ;
+    schema:checkinTime "2027-10-09T16:00:00+02:00"^^xsd:dateTime ;
+    schema:potentialAction <#ask-about-bags> ;
+    dct:relation <#annecy-balance> ;
+    prov:wasDerivedFrom <annecy-weekend-confirmation.md> .
+
+<#ask-about-bags> a schema:AskAction ;
+    schema:instrument <#bag-drop> ;
+    schema:description "Can we leave our bags before check-in? Where and from what time?" .
+
+<#annecy-balance> a schema:Invoice ;
+    schema:paymentDueDate "2027-10-08"^^xsd:date ;
+    schema:totalPaymentDue [ a schema:MonetaryAmount ; schema:value 180 ; schema:currency "EUR" ] .

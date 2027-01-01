@@ -1,0 +1,26 @@
+# Example RDF derived from the fictional story
+@prefix schema: <https://schema.org/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+<#lyon-weekend> a schema:Trip ;
+    schema:name "Family weekend in Lyon" ;
+    schema:subTrip <#original-train> ;
+    dct:relation <#balance>, <lyon-maya-message.md> .
+
+<#original-train> a schema:TrainTrip ;
+    schema:departureTime "2027-07-17T09:10:00+02:00"^^xsd:dateTime ;
+    schema:arrivalTime "2027-07-17T11:35:00+02:00"^^xsd:dateTime ;
+    prov:wasDerivedFrom <lyon-train-receipt.md> .
+
+<#paid-tickets> a schema:TrainReservation ;
+    schema:reservationFor <#original-train> ;
+    schema:totalPrice 168 ;
+    schema:priceCurrency "EUR" ;
+    schema:description "Paid in full." .
+
+<#balance> a schema:Invoice ;
+    schema:paymentDueDate "2027-07-16"^^xsd:date ;
+    schema:totalPaymentDue [ a schema:MonetaryAmount ; schema:value 240 ; schema:currency "EUR" ] ;
+    prov:wasDerivedFrom <lyon-accommodation-confirmation.md> .
