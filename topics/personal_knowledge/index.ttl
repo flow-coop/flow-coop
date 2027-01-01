@@ -1,0 +1,11 @@
+@prefix schema: <https://schema.org/> .
+
+<#it> schema:name "Personal knowledge" ;
+    schema:description "Keep what you’ve learned, made, and decided connected to its sources so you can build on it with tools you choose." ;
+    schema:mainEntityOfPage <./> ;
+    schema:creativeWorkStatus "draft" ;
+    schema:mentions </topics/agency/index.ttl#it>,
+                    </topics/task_management/index.ttl#it>,
+                    </topics/learning/index.ttl#it>,
+                    </topics/creative_work/index.ttl#it>,
+                    </topics/communication/index.ttl#it> .

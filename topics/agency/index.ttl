@@ -1,0 +1,9 @@
+@prefix schema: <https://schema.org/> .
+
+<#it> schema:name "Agency" ;
+    schema:description "Decide what information a tool can use, which changes you want to make, and how to carry your work forward when your needs change." ;
+    schema:mainEntityOfPage <./> ;
+    schema:creativeWorkStatus "draft" ;
+    schema:mentions </topics/personal_knowledge/index.ttl#it>,
+                    </topics/task_management/index.ttl#it>,
+                    </topics/communication/index.ttl#it> .

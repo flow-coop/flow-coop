@@ -2,6 +2,7 @@
 @prefix schema: <https://schema.org/>.
 
 <#it> <https://schema.org/name> "Task management";
+    schema:mainEntityOfPage <./>;
     <https://schema.org/description> "When managing tasks, flows can support you in controlling or coordinating a set of activities and their outcomes.";
     <https://flowcoop.eu/topics/task_management/index.ttl#flows> <#task_manager>, <#booking_appointments>, <#kanban>, <#event_reminders>, <#task_capture_from_email>, <#task_capture_from_pod_data>;
     <https://flowcoop.eu/topics/task_management/index.ttl#contribution> <contribution.md>;

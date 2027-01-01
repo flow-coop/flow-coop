@@ -27,17 +27,33 @@
         <template>
           <section>
             <h2>Why?</h2>
+            <p>
+              Seeing what’s due, who’s carrying it, and which tasks depend on
+              each other helps you decide what deserves attention. It can
+              also make it easier to share work and set aside things that
+              can wait.
+            </p>
             <pos-list
               rel="https://flowcoop.eu/topics/task_management/index.ttl#contribution"
             >
               <template>
-                <pos-app-document-viewer
-                ></pos-app-document-viewer>
+                <p><pos-rich-link>Read the original contribution</pos-rich-link></p>
               </template>
             </pos-list>
           </section>
         </template>
       </pos-case>
+    </pos-switch>
+    <section>
+      <h2>Example</h2>
+      <p>
+        A contractor changes the date of a repair. Update the appointment,
+        move the task to clear the room, and check who needs to be told.
+        Keep the new date and next actions with the original message so
+        everyone helping can see what’s due and what has already been done.
+      </p>
+    </section>
+    <pos-switch>
       <pos-case
         if-property="https://flowcoop.eu/topics/task_management/index.ttl#flows"
       >
