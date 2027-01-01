@@ -89,22 +89,6 @@ export async function resolveVersionContext(os, versionUri) {
   };
 }
 
-function getBaseUri(pageBaseURI) {
-  const url = new URL(pageBaseURI);
-
-  if (
-    url.hostname === "localhost" ||
-    url.hostname === "127.0.0.1"
-  ) {
-    return new URL(
-      `${url.pathname}${url.search}${url.hash}`,
-      "https://flowcoop.eu"
-    ).href;
-  }
-
-  return url.href;
-}
-
 export class FlowVersionContext extends ReceiveResourceOS {
   constructor() {
     super();
@@ -139,8 +123,8 @@ export class FlowVersionContext extends ReceiveResourceOS {
 
   update() {
     const value = this.getAttribute("uri") || this.resource?.uri;
-    const versionUri = new URL(value, getBaseUri(this.baseURI)).href
-    if (!this.os || !versionUri) return false;
+    if (!this.os || !value) return false;
+    const versionUri = new URL(value, this.baseURI).href;
 
     const generation = ++this._generation;
     this.removeAttribute("ready");

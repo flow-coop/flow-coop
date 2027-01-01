@@ -1,37 +1,59 @@
-function getBaseUri(pageBaseURI) {
-  const url = new URL(pageBaseURI);
+import { ReceiveResourceOS } from "./ReceiveResourceOS.js";
+import { LDP_CONTAINS, loadLocalDirectory } from "./loadLocalDirectory.js";
 
-  if (
-    url.hostname === "localhost" ||
-    url.hostname === "127.0.0.1"
-  ) {
-    return new URL(
-      `${url.pathname}${url.search}${url.hash}`,
-      "https://flowcoop.eu"
-    ).href;
+class RelativePOSResource extends ReceiveResourceOS {
+  connectedCallback() {
+    if (!this.initialized) this.initialize();
+    if (this.localDirectory && !this.loadingDirectory) super.connectedCallback();
   }
 
-  return url.href;
-}
-
-class RelativePOSResource extends HTMLElement {
-  connectedCallback() {
-    if (this.initialized) return;
+  initialize() {
     this.initialized = true;
-    
+
     const uri = this.getAttribute("uri");
 
     if (!uri) {
       throw new Error("<relative-pos-resource> requires a uri");
     }
 
-    const resource = document.createElement("pos-resource");
-    resource.setAttribute(
-      "uri",
-      new URL(uri, getBaseUri(this.baseURI)).href
-    );
+    const pageUri = new URL(this.baseURI);
+    const isLoopback = pageUri.hostname === "localhost" || pageUri.hostname === "127.0.0.1";
+    this.resourceUri = new URL(uri, pageUri);
 
-    resource.append(...this.childNodes);
+    this.localDirectory =
+      isLoopback &&
+      this.resourceUri.origin === pageUri.origin &&
+      this.resourceUri.pathname.endsWith("/") &&
+      this.querySelector(`:scope > pos-list[rel="${LDP_CONTAINS}"]`) !== null;
+
+    this.content = document.createDocumentFragment();
+    this.content.append(...this.childNodes);
+    if (!this.localDirectory) this.renderResource();
+  }
+
+  disconnectedCallback() {
+    clearTimeout(this._osTimer);
+  }
+
+  update() {
+    if (!this.os || this.loadingDirectory) return false;
+    this.loadingDirectory = true;
+    void this.renderDirectory();
+    return true;
+  }
+
+  async renderDirectory() {
+    const loaded = await loadLocalDirectory(this.os, this.resourceUri)
+      .catch(() => false);
+    this.renderResource(loaded);
+  }
+
+  renderResource(lazy = false) {
+    const resource = document.createElement("pos-resource");
+    resource.setAttribute("uri", this.resourceUri.href);
+    if (lazy) resource.setAttribute("lazy", "");
+
+    resource.append(this.content);
     this.replaceChildren(resource);
   }
 }
