@@ -1,5 +1,5 @@
 import { ReceiveResourceOS } from "./ReceiveResourceOS.js";
-import { getPageUri, getVersionContextUri, isLoopback } from "./getPageUri.js";
+import { getPageUri, isLoopback } from "./getPageUri.js";
 import { LDP_CONTAINS, loadLocalDirectory } from "./loadLocalDirectory.js";
 
 class RelativePOSResource extends ReceiveResourceOS {
@@ -18,10 +18,7 @@ class RelativePOSResource extends ReceiveResourceOS {
     }
 
     const pageUri = getPageUri(this.baseURI);
-    const baseUri = this.hasAttribute("version-context")
-      ? getVersionContextUri(this)
-      : pageUri;
-    this.resourceUri = new URL(uri, baseUri);
+    this.resourceUri = new URL(uri, pageUri);
 
     this.localDirectory =
       isLoopback(pageUri) &&

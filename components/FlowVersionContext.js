@@ -1,5 +1,5 @@
 import { ReceiveResourceOS } from "./ReceiveResourceOS.js";
-import { getVersionContextUri } from "./getPageUri.js";
+import { getPageUri } from "./getPageUri.js";
 
 const PROV_USED = "http://www.w3.org/ns/prov#used";
 const PROV_WAS_GENERATED_BY = "http://www.w3.org/ns/prov#wasGeneratedBy";
@@ -124,8 +124,8 @@ export class FlowVersionContext extends ReceiveResourceOS {
 
   update() {
     const value = this.getAttribute("uri") || this.resource?.uri;
-    const versionUri = new URL(value, getVersionContextUri(this)).href;
-    if (!this.os || !versionUri) return false;
+    if (!this.os || !value) return false;
+    const versionUri = new URL(value, getPageUri(this.baseURI)).href;
 
     const generation = ++this._generation;
     this.removeAttribute("ready");
