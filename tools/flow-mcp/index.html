@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Flow MCP</title>
+    <meta charset="UTF-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; connect-src 'self' https:; img-src 'self' data: https:; font-src 'self' data: https:; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    <link rel="stylesheet" href="/styles/flow.css" />
+    <script type="module" src="/components/load.js"></script>
+  </head>
+  <body>
+    <flow-page omit="changes member-login">
+      <nav class="flow-link-row" aria-label="Breadcrumb">
+        <a href="/">Flow Coop</a><span aria-hidden="true">/</span><a href="/about/tools/">Tools</a>
+      </nav>
+
+      <header class="flow-feature flow-grid flow-grid-wide">
+        <div>
+          <h1><pos-label></pos-label></h1>
+          <p><pos-description></pos-description></p>
+          <p>Connect an AI assistant to your Solid Pod. Use your own sources to answer questions and get work done, then keep the draft, decision, or instructions for next time.</p>
+          <div class="flow-link-row">
+            <a class="flow-button flow-button-primary" href="#uses">Explore uses</a>
+          </div>
+          <p class="flow-note">Hosted launch pending.</p>
+        </div>
+        <figure class="flow-record-stage">
+          <figcaption class="flow-record-caption">Example Pod records</figcaption>
+          <div class="flow-record-sheet">
+            <h2>Community exhibition</h2>
+            <dl class="flow-record-list">
+              <div><dt>Volunteer notes</dt><dd>Source</dd></div>
+              <div><dt>Saturday setup</dt><dd>Decision</dd></div>
+              <div><dt>Send the volunteer brief</dt><dd>Task</dd></div>
+            </dl>
+          </div>
+          <div class="flow-record-prompt">
+            <p><strong>In your next AI session</strong></p>
+            <p>“Pick up the exhibition. What can we tell the volunteers today?”</p>
+          </div>
+        </figure>
+      </header>
+
+      <section id="uses" aria-labelledby="uses-heading">
+        <h2 id="uses-heading">What you can do</h2>
+        <div class="flow-grid flow-grid-wide flow-editorial-grid">
+          <article>
+            <h3>Learn and make decisions</h3>
+            <p>Compare what you’ve read with the notes you’ve kept. See which sources support an answer and save why you chose an option, so you can revisit it later.</p>
+            <a href="/flows/remember-a-decision/">Make a decision you can revisit</a> · <a href="/topics/learning/">Learning</a>
+          </article>
+          <article>
+            <h3>Create and share</h3>
+            <p>Bring research and feedback into a draft, or turn a shared plan into <a href="/flows/prepare-an-update-from-shared-notes/">an update people can act on</a>. Keep the report or message with the records behind it.</p>
+            <a href="/flows/revise-a-document/">Revise a document</a> · <a href="/topics/creative_work/">Creative work</a>
+          </article>
+          <article>
+            <h3>Pick up work in progress</h3>
+            <p>Come back to a project after a break. Use the latest draft, what you decided, and what’s still open to work out where to start.</p>
+            <a href="/flows/pick-up-a-project/">Pick up a project</a> · <a href="/topics/personal_knowledge/">Personal knowledge</a>
+          </article>
+          <article>
+            <h3>Make recurring work easier</h3>
+            <p>Save a checklist for running a monthly review, or a standing brief that says what needs looking after and when to ask you for a decision.</p>
+            <a href="/flows/keep-a-recurring-responsibility-going/">Keep a recurring responsibility going</a> · <a href="/flows/reuse-a-saved-procedure/">Save a reusable procedure</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="what" aria-labelledby="what-heading">
+        <h2 id="what-heading">How it works</h2>
+        <p>Flow MCP uses the Model Context Protocol (MCP) to connect to a compatible AI client and Solid to work with the records in your Pod.</p>
+        <dl class="flow-facts">
+          <div>
+            <dt>Choose what comes in</dt>
+            <dd>A <a href="https://solidproject.org/about">Solid Pod</a> is online storage you can give compatible apps access to. Bring in excerpts, exports, or information from a separate tool with access to your email, calendar, or other sources. <a href="/flows/save-a-note-or-task/">Choose how to keep what comes in</a>.</dd>
+          </div>
+          <div>
+            <dt>Give the information a shape you can reuse</dt>
+            <dd>Keep a payment deadline as a task linked to the booking it came from. Flow MCP can work with records such as tasks, people, events, and projects. It can read compatible records from other apps, and supported edits can preserve details those apps added.</dd>
+          </div>
+          <div>
+            <dt>Keep what comes out</dt>
+            <dd>Save a report, a takeaway with its source, or instructions you can run again. A Pod can also hold an HTML page or small web tool. Opening it at a URL depends on how your Pod provider serves HTML and how you share it.</dd>
+          </div>
+          <div>
+            <dt>Carry the work into the next session</dt>
+            <dd>Grant access to another compatible client and it can use the same records, skills, and standing briefs. In a system like ADS, the Agent Development System, a person can ask an assistant to pick up work by stage, record its progress, and bring decisions back for review. Unattended work needs separate setup.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section id="connect" aria-labelledby="launch-heading">
+        <h2 id="launch-heading">What you’ll need at launch</h2>
+        <p>A Solid identity, access to a Pod, and an AI client that supports authenticated remote MCP connections. New to Solid? <a href="https://solidproject.org/get_a_pod">See how to get a Pod</a>.</p>
+        <p>The planned hosted address is <code>mcp.flowcoop.eu</code>. The connector URL, tested clients and Pod providers, pricing, privacy terms, and support details are pending.</p>
+        <p>The first hosted checks cover reading an allowed record and saving a reviewed note or task.</p>
+
+        <div id="access" class="flow-disclosures" aria-label="Access and approvals" role="group">
+          <details>
+            <summary>Who can see my data?</summary>
+            <p>The hosted service processes records you’ve granted it access to. The AI provider can receive records returned to its client. The current build stores account and connection details, including encrypted credentials. It logs request IDs, route types, timing, and status. Operator access and retention details are pending.</p>
+          </details>
+          <details>
+            <summary>How are changes approved?</summary>
+            <p>The server requires a saved plan and separate confirmation from your client before applying a change. Whether you see a confirmation prompt depends on your client. Preparing a plan can save a private review record.</p>
+          </details>
+          <details>
+            <summary>How do I stop access or fix a change?</summary>
+            <p>Remove the connector in your AI client where supported and manage permissions with your Pod provider. To correct a saved change, prepare a new reviewed edit or restore a prior version if your tools keep one.</p>
+          </details>
+        </div>
+
+      </section>
+    </flow-page>
+  </body>
+</html>
